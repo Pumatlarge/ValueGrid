@@ -232,7 +232,7 @@ class LocalHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = self._relative_request_path()
         if path == "/api/health":
-            self._json({"ok": True, "status": "ok", "appId": "valuegrid", "version": "2.2.2", "workspace": WORKSPACE_FILE})
+            self._json({"ok": True, "status": "ok", "appId": "valuegrid", "version": "2.2.3", "workspace": WORKSPACE_FILE})
             return
         if path == "/api/workspace":
             self._json({"ok": True, "workspace": read_workspace(self.data_root)})

@@ -1,6 +1,6 @@
 {
   "name": "valuegrid",
-  "version": "2.2.2",
+  "version": "2.2.3",
   "private": true,
   "type": "module",
   "scripts": {
@@ -16,6 +16,7 @@
     "verify:diagnostic-benchmarks": "node scripts/verify-diagnostic-benchmarks.mjs",
     "verify": "node scripts/verify-system.mjs",
     "verify:a-share-ui": "node scripts/verify-a-share-ui.mjs",
+    "verify:industry-images": "node scripts/verify-industry-card-images.mjs",
     "verify:global-universe": "node scripts/verify-global-company-universe.mjs",
     "verify:i18n": "node scripts/verify-i18n.mjs"
   }
