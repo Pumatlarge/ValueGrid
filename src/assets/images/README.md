@@ -18,5 +18,6 @@ These images are local, offline copies of photographs downloaded from Unsplash i
 - Healthcare: `photo-1576091160399-112ba8d25d1d`
 - Energy/industry: `photo-1513828583688-c52646db42da`
 - Mining/materials: `photo-1578319439584-104c94d37305`
+- Agriculture: Ivan Bandura, `photo-1662967551799-88cfeaa7f21d`, <https://unsplash.com/photos/UIcxKsUwNjo>
 
 Source service: <https://unsplash.com/>. Review the current Unsplash license before redistributing the photographs outside this local project.

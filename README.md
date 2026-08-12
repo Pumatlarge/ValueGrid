@@ -1,4 +1,4 @@
-# ValueGrid / 估值矩阵 v2.2.1
+# ValueGrid / 估值矩阵 v2.2.2
 
 ValueGrid 是一套面向行业研究、估值方法选择、Excel 建模和证据复盘的本地研究应用。系统不会把行业分类机械等同于估值方法，而是结合商业模式、生命周期、资产结构和业务分部，生成可解释的估值路径。
 
@@ -122,16 +122,16 @@ npm.cmd run verify
 
 ## Windows 发布
 
-构建 v2.2.1 安装版和便携版：
+构建 v2.2.2 安装版和便携版：
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File packaging\build-release.ps1 -Version 2.2.1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File packaging\build-release.ps1 -Version 2.2.2
 ```
 
 发布产物：
 
-- `../Release/ValueGrid-v2.2.1-Setup.exe`
-- `../Release/ValueGrid-v2.2.1-portable.zip`
+- `../Release/ValueGrid-v2.2.2-Setup.exe`
+- `../Release/ValueGrid-v2.2.2-portable.zip`
 - `../Release/SHA256SUMS.txt`
 
 ## 使用提示
