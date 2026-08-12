@@ -1,4 +1,4 @@
-param([string]$Version = "2.2.0", [int]$Port = 4198)
+param([string]$Version = "2.2.1", [int]$Port = 4198)
 
 $ErrorActionPreference = "Stop"
 $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
@@ -27,7 +27,7 @@ if ($install.ExitCode -ne 0) { throw "Installer failed with exit code $($install
 $executable = Join-Path $installRoot "ValueGrid.exe"
 $uninstaller = Join-Path $installRoot "unins000.exe"
 if (-not (Test-Path -LiteralPath $executable)) { throw "Installed executable is missing." }
-$serverArguments = '--data-root "{0}" --port {1}' -f $dataRoot, $Port
+$serverArguments = '--data-root "{0}" --port {1} --no-open-browser' -f $dataRoot, $Port
 $process = Start-Process -FilePath $executable -ArgumentList $serverArguments -WindowStyle Hidden -PassThru
 try {
     $health = $null

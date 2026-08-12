@@ -11,6 +11,7 @@ import shutil
 import socket
 import sys
 import tempfile
+import traceback
 import uuid
 import webbrowser
 from copy import deepcopy
@@ -231,7 +232,7 @@ class LocalHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = self._relative_request_path()
         if path == "/api/health":
-            self._json({"ok": True, "status": "ok", "appId": "valuegrid", "version": "2.2.0", "workspace": WORKSPACE_FILE})
+            self._json({"ok": True, "status": "ok", "appId": "valuegrid", "version": "2.2.1", "workspace": WORKSPACE_FILE})
             return
         if path == "/api/workspace":
             self._json({"ok": True, "workspace": read_workspace(self.data_root)})
@@ -457,14 +458,55 @@ def available_port(start: int = 4173, end: int = 4183) -> int:
     raise RuntimeError(f"No available local port was found in the {start}-{end} range.")
 
 
+def open_application_url(url: str) -> None:
+    marker = os.environ.get("VALUEGRID_BROWSER_OPEN_MARKER", "").strip()
+    if marker:
+        marker_path = Path(marker).resolve()
+        marker_path.parent.mkdir(parents=True, exist_ok=True)
+        marker_path.write_text(url, encoding="utf-8")
+        return
+    if webbrowser.open(url, new=2):
+        return
+    if os.name == "nt":
+        os.startfile(url)  # type: ignore[attr-defined]
+
+
+def report_packaged_startup_error(error: Exception) -> None:
+    local_app_data = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData" / "Local"))
+    log_path = local_app_data / "ValueGrid" / "logs" / "startup-error.log"
+    try:
+        log_path.parent.mkdir(parents=True, exist_ok=True)
+        with log_path.open("a", encoding="utf-8", newline="\n") as handle:
+            handle.write(f"[{now_iso()}] {type(error).__name__}: {error}\n")
+            handle.write(traceback.format_exc())
+            handle.write("\n")
+    except OSError:
+        pass
+    try:
+        import ctypes
+
+        ctypes.windll.user32.MessageBoxW(
+            0,
+            f"ValueGrid 启动失败：{error}\n\n错误日志：{log_path}",
+            "ValueGrid",
+            0x10,
+        )
+    except Exception:
+        pass
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Local offline research workspace server")
     parser.add_argument("--root", help="Read-only application root. Defaults to the executable folder when packaged.")
     parser.add_argument("--data-root", help="Writable user-data root. Defaults to --root for development compatibility.")
     parser.add_argument("--port", type=int, default=0, help="Local port. Use 0 to select from 4173-4183 automatically.")
-    parser.add_argument("--open-browser", action="store_true", help="Open the application in the default browser after startup.")
+    browser_group = parser.add_mutually_exclusive_group()
+    browser_group.add_argument("--open-browser", dest="open_browser", action="store_true", help="Open the application in the default browser after startup.")
+    browser_group.add_argument("--no-open-browser", dest="open_browser", action="store_false", help="Do not open a browser after startup.")
+    parser.set_defaults(open_browser=None)
     args = parser.parse_args()
     frozen = bool(getattr(sys, "frozen", False))
+    open_browser = frozen if args.open_browser is None else args.open_browser
     default_root = Path(getattr(sys, "_MEIPASS", Path(sys.executable).resolve().parent)) if frozen else Path(__file__).resolve().parent.parent
     app_root = Path(args.root).resolve() if args.root else default_root
     static_candidate = app_root / "src"
@@ -482,8 +524,8 @@ def main() -> None:
     if args.port == 0:
         existing_port = running_app_port()
         if existing_port is not None:
-            if args.open_browser:
-                webbrowser.open(f"http://127.0.0.1:{existing_port}/index.html")
+            if open_browser:
+                open_application_url(f"http://127.0.0.1:{existing_port}/index.html")
             return
         port = available_port()
     else:
@@ -497,8 +539,8 @@ def main() -> None:
     LocalHandler.data_root = data_root
     server = ThreadingHTTPServer(("127.0.0.1", port), LocalHandler)
     print(json.dumps({"status": "ready", "port": port, "root": str(app_root), "staticRoot": str(static_root), "dataRoot": str(data_root)}, ensure_ascii=False), flush=True)
-    if args.open_browser:
-        webbrowser.open(f"http://127.0.0.1:{port}/index.html")
+    if open_browser:
+        open_application_url(f"http://127.0.0.1:{port}/index.html")
     try:
         server.serve_forever()
     except KeyboardInterrupt:
@@ -508,4 +550,10 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception as exc:
+        if bool(getattr(sys, "frozen", False)):
+            report_packaged_startup_error(exc)
+            raise SystemExit(1) from exc
+        raise

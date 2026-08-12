@@ -1,5 +1,5 @@
 #ifndef AppVersion
-  #define AppVersion "2.2.0"
+  #define AppVersion "2.2.1"
 #endif
 #ifndef SourceDir
   #error SourceDir must point to the PyInstaller application directory.
@@ -24,7 +24,7 @@ PrivilegesRequired=lowest
 ArchitecturesAllowed=x64compatible
 ArchitecturesInstallIn64BitMode=x64compatible
 OutputDir={#OutputDir}
-OutputBaseFilename=ValueGrid-估值矩阵-v{#AppVersion}-Setup
+OutputBaseFilename=ValueGrid-v{#AppVersion}-Setup
 SetupIconFile={#SourceDir}\_internal\valuation-desk.ico
 UninstallDisplayIcon={app}\ValueGrid.exe
 Compression=lzma2/ultra64

@@ -20,6 +20,8 @@ qa/
 .tmp/
 build/
 coverage/
+__pycache__/
+*.py[cod]
 *.log
 packaging/valuation-desk.ico
 .baoyu-skills/
