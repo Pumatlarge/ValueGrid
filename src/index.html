@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ValueGrid · 估值矩阵</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <button class="brand" data-nav="home" aria-label="返回首页" data-i18n-aria="brand.home">
+      <span class="brand-mark">V<i></i></span>
+      <span class="brand-copy"><b>VALUEGRID</b><small>Industry Valuation Intelligence</small></span>
+    </button>
+    <nav>
+      <button data-nav="home"><span>01</span><i data-i18n="nav.diagnose">开始诊断</i></button>
+      <button data-nav="map"><span>02</span><i data-i18n="nav.map">行业地图</i></button>
+      <button data-nav="archetypes"><span>03</span><i data-i18n="nav.archetypes">估值原型</i></button>
+      <button data-nav="models"><span>04</span><i data-i18n="nav.models">模型库</i></button>
+      <button data-nav="workspace"><span>05</span><i data-i18n="nav.research">我的研究</i></button>
+      <button data-nav="about"><span>06</span><i data-i18n="nav.guide">使用说明</i></button>
+    </nav>
+    <button class="language-toggle" id="languageToggle" type="button" aria-label="切换为英文" data-i18n-aria="language.toggle">
+      <span>中</span><i></i><b>EN</b>
+    </button>
+  </header>
+  <div class="market-strip" aria-label="系统范围">
+    <span class="market-strip-title">VALUEGRID · INDUSTRY VALUATION INTELLIGENCE</span>
+    <div><span>A-SHARE <b id="marketACount">5,533</b></span><span>HK <b id="marketHKCount">2,778</b></span><span>US <b id="marketUSCount">5,909</b></span><span>MODELS <b id="marketModelCount">—</b></span><span>STATUS <b class="live-status">OFFLINE READY</b></span></div>
+  </div>
+  <main id="app" aria-live="polite"></main>
+  <footer><span>VALUEGRID · LOCAL RESEARCH ENVIRONMENT</span><span data-i18n="footer.disclaimer">教学与研究工具，不构成投资建议。示例数据不代表最新公司事实。</span></footer>
+  <script src="i18n.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

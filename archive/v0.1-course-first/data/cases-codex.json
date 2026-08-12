@@ -1,0 +1,15 @@
+{
+  "version":"0.1.0",
+  "cases":[
+    {"id":"midea","name":"美的集团","market":"A股/H股","family":"制造与消费耐用品","methods":["FCFF DCF","PE","EV/EBITDA"],"status":"illustrative","source":"https://www.midea.com/global/news/midea-group-reports-q1-2025-results-revenue-hits-rmb-128-4b-with-38-0-net-profit-growth","brief":"用销量、ASP、海外收入、ToB业务和利润率拆解成熟制造企业。"},
+    {"id":"tencent","name":"腾讯","market":"港股","family":"互联网平台与SOTP","methods":["SOTP","DCF","EV/GMV"],"status":"illustrative","source":"https://www.tencent.com.cn/en-us/investors/financial-reports.html","brief":"练习多业务分部估值、平台变现和投资资产处理。"},
+    {"id":"microsoft","name":"Microsoft","market":"美股","family":"软件与云","methods":["DCF","EV/Revenue","FCF Yield"],"status":"illustrative","source":"https://www.microsoft.com/en-us/investor/annual-reports","brief":"练习分部收入、云业务利润率、资本开支与现金流质量。"},
+    {"id":"cmb","name":"招商银行","market":"A股/H股","family":"银行","methods":["P/B-ROE","Residual Income","DDM"],"status":"illustrative","source":"https://english.cmbchina.com/CmbIR/intro.aspx?type=report","brief":"理解金融企业为什么优先使用资本回报和账面价值。"},
+    {"id":"aia","name":"友邦保险","market":"港股","family":"保险","methods":["P/EV","VNB Multiple","DDM"],"status":"illustrative","source":"https://www.aia.com/en/investor-relations/overview/results-presentations","brief":"从新业务价值、内含价值和资本回报理解保险估值。"},
+    {"id":"exxon","name":"Exxon Mobil","market":"美股","family":"能源与资源","methods":["NAV","Mid-cycle DCF","EV/EBITDA"],"status":"illustrative","source":"https://investor.exxonmobil.com/sec-filings/annual-reports","brief":"练习商品周期、中周期现金流、分部资产与资本回报。"},
+    {"id":"linkreit","name":"领展REIT","market":"港股","family":"REIT与地产","methods":["NAV","Cap Rate","P/FFO"],"status":"illustrative","source":"https://www.linkreit.com/en/investor-relations/financial-reports/","brief":"练习资产估值、租金、出租率、FFO/AFFO和利率敏感性。"},
+    {"id":"vertex","name":"Vertex Pharmaceuticals","market":"美股","family":"医药与生物科技","methods":["rNPV","SOTP","DCF"],"status":"illustrative","source":"https://investors.vrtx.com/","brief":"练习产品生命周期、管线成功概率和风险调整现金流。"},
+    {"id":"tsmc-capstone","name":"台积电（结业案例）","market":"台股/美股ADR","family":"半导体周期","methods":["DCF","Mid-cycle","EV/EBITDA"],"status":"capstone","source":"https://investor.tsmc.com/english/financial-reports","brief":"用未见案例完成资本开支、利用率、周期中枢与估值交叉验证。"},
+    {"id":"transaction-capstone","name":"Atlas Components（仿真）","market":"Private","family":"交易估值综合","methods":["Merger Model","PPA","LBO"],"status":"synthetic","source":"internal training dataset","brief":"比较战略买家与Sponsor LBO两条路径，输出交易建议与回报敏感性。"}
+  ]
+}

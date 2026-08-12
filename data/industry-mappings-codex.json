@@ -1,0 +1,954 @@
+[
+  {
+    "industryId": "SW-01-01",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-01-02",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-01-03",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-01-04",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-01-05",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-02-01",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：化学原料以产能、开工率和产品—原料价差驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-02-02",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：化学制品需拆分产品结构、收率与配方溢价；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-02-03",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：农化品受产能周期、原料价差和库存影响；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-02-04",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：塑料属于典型流程材料与价差业务；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-02-05",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：橡胶受原料、加工价差和开工率驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-03-01",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-03-02",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-03-03",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-04-01",
+    "archetypeIds": [
+      "mining"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-04-02",
+    "archetypeIds": [
+      "mining"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-04-03",
+    "archetypeIds": [
+      "mining"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-04-04",
+    "archetypeIds": [
+      "mining"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-04-05",
+    "archetypeIds": [
+      "mining"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-05-01",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-05-02",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-05-03",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-05-04",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-05-05",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：电子化学品兼具流程产能和客户认证壁垒；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-06-01",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-06-02",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-06-03",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-06-04",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-06-05",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-07-01",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-07-02",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-07-03",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-07-04",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-07-05",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-08-01",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-08-02",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-08-03",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-09-01",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-09-02",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-09-03",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-09-04",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-10-01",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-10-02",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-10-03",
+    "archetypeIds": [
+      "innovativepharma"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-10-04",
+    "archetypeIds": [
+      "meddevice"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-10-05",
+    "archetypeIds": [
+      "healthservice"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-10-06",
+    "archetypeIds": [
+      "distribution"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：医药商业为低毛利、高周转、强合规的分销业务；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-11-01",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-11-02",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-11-03",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-11-04",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-12-01",
+    "archetypeIds": [
+      "airline"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-12-02",
+    "archetypeIds": [
+      "shipping"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-12-03",
+    "archetypeIds": [
+      "logisticsinfra"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：物流价值来自货量、单票收入、网络利用率和周转效率；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-12-04",
+    "archetypeIds": [
+      "logisticsinfra"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：铁路公路以车流/货流、收费和经营期限驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-13-01",
+    "archetypeIds": [
+      "developer"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-13-02",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-14-01",
+    "archetypeIds": [
+      "retail"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-14-02",
+    "archetypeIds": [
+      "retail"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-14-03",
+    "archetypeIds": [
+      "platform"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-14-04",
+    "archetypeIds": [
+      "retail"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-15-01",
+    "archetypeIds": [
+      "hospitality"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：旅游景区以客流、客单价、容量和季节性驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-15-02",
+    "archetypeIds": [
+      "hospitality"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：酒店餐饮以单体数量、利用率、价格和成熟期驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-15-03",
+    "archetypeIds": [
+      "educationservices"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：教育以学员、续费、客单价和交付资源驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-15-04",
+    "archetypeIds": [
+      "educationservices"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：专业服务以合同留存、费率和专业人员利用率驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-15-05",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-16-01",
+    "archetypeIds": [
+      "holding"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-17-01",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：水泥为产能、开工、区域价格和能源成本驱动的流程材料；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-17-02",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：玻璃玻纤需按产线、价差、良率和能源成本建模；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-17-03",
+    "archetypeIds": [
+      "processmaterials"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：装修建材需识别产能、产品结构、渠道与原料成本；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-18-01",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-18-02",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-18-03",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-18-04",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-19-01",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-19-02",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-19-03",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-19-04",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-19-05",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-20-01",
+    "archetypeIds": [
+      "defense"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：航空装备以型号、订单、交付和验收驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-20-02",
+    "archetypeIds": [
+      "defense"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：航海装备受军工订单、项目周期和验收回款驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-20-03",
+    "archetypeIds": [
+      "defense"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：地面兵装以型号列装和批产学习曲线驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-20-04",
+    "archetypeIds": [
+      "defense"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：军工电子以型号配套、订单和研发投入驱动；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-21-01",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-21-02",
+    "archetypeIds": [
+      "saas"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-21-03",
+    "archetypeIds": [
+      "saas"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-22-01",
+    "archetypeIds": [
+      "media"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-22-02",
+    "archetypeIds": [
+      "media"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-22-03",
+    "archetypeIds": [
+      "media"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-22-04",
+    "archetypeIds": [
+      "media"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-22-05",
+    "archetypeIds": [
+      "media"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-23-01",
+    "archetypeIds": [
+      "telecom"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-23-02",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-24-01",
+    "archetypeIds": [
+      "bank"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-24-02",
+    "archetypeIds": [
+      "bank"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-24-03",
+    "archetypeIds": [
+      "bank"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-24-04",
+    "archetypeIds": [
+      "bank"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-25-01",
+    "archetypeIds": [
+      "broker"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-25-02",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-25-03",
+    "archetypeIds": [
+      "fintech"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：多元金融需拆分支付、科技、信贷和资管业务；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-26-01",
+    "archetypeIds": [
+      "auto"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-26-02",
+    "archetypeIds": [
+      "auto"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-26-03",
+    "archetypeIds": [
+      "auto"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-26-04",
+    "archetypeIds": [
+      "auto"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-26-05",
+    "archetypeIds": [
+      "auto"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-27-01",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-27-02",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-27-03",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-27-04",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-27-05",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-28-01",
+    "archetypeIds": [
+      "mining"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-28-02",
+    "archetypeIds": [
+      "mining"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-29-01",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-29-02",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-29-03",
+    "archetypeIds": [
+      "midstreamrefining"
+    ],
+    "weight": 1,
+    "rule": "行业经营特征初筛：炼化及贸易需分拆加工价差、贸易周转和中游资产；仍需结合商业模式、生命周期和业务分部问卷确认。"
+  },
+  {
+    "industryId": "SW-30-01",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-30-02",
+    "archetypeIds": [
+      "utility"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-31-01",
+    "archetypeIds": [
+      "brand"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-31-02",
+    "archetypeIds": [
+      "healthservice"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  },
+  {
+    "industryId": "SW-31-03",
+    "archetypeIds": [
+      "stable"
+    ],
+    "weight": 1,
+    "rule": "行业初筛；仍需结合商业模式与生命周期问卷"
+  }
+]

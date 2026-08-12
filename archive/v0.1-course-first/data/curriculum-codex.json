@@ -1,0 +1,29 @@
+{
+  "version": "0.1.0",
+  "weeks": [
+    {"week":1,"track":"public","title":"估值地图与诊断","focus":"EV、Equity Value、价值驱动与方法选择树","methods":["DCF","Trading Comps","SOTP"],"case":"foundation","status":"published"},
+    {"week":2,"track":"public","title":"财报正常化与预测","focus":"历史数据、经营驱动、资本结构和估值口径","methods":["Normalized Earnings","Three-statement"],"case":"foundation","status":"published"},
+    {"week":3,"track":"public","title":"DCF与反向估值","focus":"FCFF、WACC、终值、敏感性和市场隐含预期","methods":["FCFF DCF","Reverse DCF"],"case":"foundation","status":"published"},
+    {"week":4,"track":"public","title":"制造与消费耐用品","focus":"销量、价格、份额、利润率与资本回报","methods":["DCF","PE","EV/EBITDA"],"case":"midea","status":"published"},
+    {"week":5,"track":"public","title":"零售与餐饮","focus":"同店、门店回收期、库存和租赁负担","methods":["EV/EBITDA","EV/EBITDAR","DCF"],"case":"mini-retail","status":"published"},
+    {"week":6,"track":"public","title":"互联网平台与SOTP","focus":"分部估值、变现率、用户和资本配置","methods":["SOTP","DCF","EV/GMV"],"case":"tencent","status":"published"},
+    {"week":7,"track":"public","title":"软件与SaaS","focus":"ARR、NRR、毛利率、Rule of 40与现金流","methods":["EV/Revenue","DCF","FCF Yield"],"case":"microsoft","status":"published"},
+    {"week":8,"track":"public","title":"半导体与硬件周期","focus":"产能、利用率、周期中枢和资本开支","methods":["Mid-cycle","EV/EBITDA","DCF"],"case":"mini-semiconductor","status":"published"},
+    {"week":9,"track":"public","title":"银行","focus":"ROE、信用成本、资本充足率和账面价值","methods":["P/B-ROE","Residual Income","DDM"],"case":"cmb","status":"published"},
+    {"week":10,"track":"public","title":"保险","focus":"Embedded Value、VNB、投资收益和偿付能力","methods":["P/EV","VNB Multiple","DDM"],"case":"aia","status":"published"},
+    {"week":11,"track":"public","title":"能源与资源","focus":"商品价格、中周期现金流、储量和资产NAV","methods":["NAV","Mid-cycle DCF","EV/Reserves"],"case":"exxon","status":"published"},
+    {"week":12,"track":"public","title":"地产与REIT","focus":"资产重估、Cap Rate、FFO/AFFO和融资成本","methods":["NAV","Cap Rate","P/FFO"],"case":"linkreit","status":"published"},
+    {"week":13,"track":"public","title":"医药与生物科技","focus":"管线、成功概率、专利期限和rNPV","methods":["rNPV","SOTP","DCF"],"case":"vertex","status":"published"},
+    {"week":14,"track":"public","title":"公用事业、基建与电信","focus":"监管回报、稳定现金流、资本密集度和股息","methods":["DDM","DCF","EV/EBITDA"],"case":"mini-infrastructure","status":"published"},
+    {"week":15,"track":"public","title":"亏损成长与估值失效","focus":"何时不能用PE、何时使用期权/情景和反向估值","methods":["Scenario","EV/Revenue","Real Options"],"case":"mini-growth","status":"published"},
+    {"week":16,"track":"public","title":"上市公司结业项目","focus":"台积电：周期、资本开支、DCF与中周期估值","methods":["DCF","Mid-cycle","EV/EBITDA"],"case":"tsmc-capstone","status":"published"},
+    {"week":17,"track":"transaction","title":"成熟私企估值","focus":"正常化EBITDA、控制权、流动性折价与交易可比","methods":["DCF","Trading Comps","Precedent Transactions"],"case":"private-core","status":"published"},
+    {"week":18,"track":"transaction","title":"创业公司与VC法","focus":"融资轮、稀释、退出情景和风险调整回报","methods":["VC Method","Scenario","Option Pool"],"case":"startup-vc","status":"published"},
+    {"week":19,"track":"transaction","title":"IPO估值","focus":"发行结构、定价区间、稀释和募集资金","methods":["IPO Comps","DCF","Dilution"],"case":"ipo","status":"published"},
+    {"week":20,"track":"transaction","title":"并购增厚摊薄","focus":"Sources & Uses、换股、协同、备考利润和EPS","methods":["Merger Model","SOTP","Accretion/Dilution"],"case":"merger","status":"published"},
+    {"week":21,"track":"transaction","title":"PPA与商誉","focus":"可辨认无形资产、递延税、商誉与摊销","methods":["PPA","Purchase Accounting"],"case":"ppa","status":"published"},
+    {"week":22,"track":"transaction","title":"LBO结构与债务","focus":"Sources & Uses、杠杆、现金清偿和债务容量","methods":["LBO","Debt Schedule"],"case":"lbo","status":"published"},
+    {"week":23,"track":"transaction","title":"LBO回报与敏感性","focus":"IRR、MOIC、退出倍数、经营改善和下行保护","methods":["LBO","Scenario","Sensitivity"],"case":"lbo","status":"published"},
+    {"week":24,"track":"transaction","title":"交易估值结业项目","focus":"战略出售与Sponsor LBO双路径比较","methods":["Merger Model","PPA","LBO"],"case":"transaction-capstone","status":"published"}
+  ]
+}

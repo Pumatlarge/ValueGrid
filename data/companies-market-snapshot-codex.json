@@ -1,0 +1,6302 @@
+[
+  {
+    "id": "CN-001",
+    "ticker": "688825",
+    "name": "长鑫科技",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-002",
+    "ticker": "601398",
+    "name": "工商银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-003",
+    "ticker": "601939",
+    "name": "建设银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-004",
+    "ticker": "601288",
+    "name": "农业银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-005",
+    "ticker": "600941",
+    "name": "中国移动",
+    "market": "A股",
+    "industryLabel": "通信服务",
+    "archetypeIds": [
+      "telecom"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "telecom",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-006",
+    "ticker": "601857",
+    "name": "中国石油",
+    "market": "A股",
+    "industryLabel": "炼化及贸易",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-007",
+    "ticker": "601988",
+    "name": "中国银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-008",
+    "ticker": "300750",
+    "name": "宁德时代",
+    "market": "A股",
+    "industryLabel": "电池",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-009",
+    "ticker": "600519",
+    "name": "贵州茅台",
+    "market": "A股",
+    "industryLabel": "白酒Ⅱ",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-010",
+    "ticker": "600938",
+    "name": "中国海油",
+    "market": "A股",
+    "industryLabel": "油气开采Ⅱ",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-011",
+    "ticker": "601138",
+    "name": "工业富联",
+    "market": "A股",
+    "industryLabel": "消费电子",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-012",
+    "ticker": "688981",
+    "name": "中芯国际",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-013",
+    "ticker": "601628",
+    "name": "中国人寿",
+    "market": "A股",
+    "industryLabel": "保险Ⅱ",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-014",
+    "ticker": "300308",
+    "name": "中际旭创",
+    "market": "A股",
+    "industryLabel": "通信设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-015",
+    "ticker": "600036",
+    "name": "招商银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-016",
+    "ticker": "601088",
+    "name": "中国神华",
+    "market": "A股",
+    "industryLabel": "煤炭开采",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-017",
+    "ticker": "601318",
+    "name": "中国平安",
+    "market": "A股",
+    "industryLabel": "保险Ⅱ",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-018",
+    "ticker": "601899",
+    "name": "紫金矿业",
+    "market": "A股",
+    "industryLabel": "工业金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-019",
+    "ticker": "002594",
+    "name": "比亚迪",
+    "market": "A股",
+    "industryLabel": "乘用车",
+    "archetypeIds": [
+      "auto"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "auto",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-020",
+    "ticker": "600900",
+    "name": "长江电力",
+    "market": "A股",
+    "industryLabel": "电力",
+    "archetypeIds": [
+      "utility"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "utility",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-021",
+    "ticker": "688256",
+    "name": "寒武纪",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-022",
+    "ticker": "688041",
+    "name": "海光信息",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-023",
+    "ticker": "000333",
+    "name": "美的集团",
+    "market": "A股",
+    "industryLabel": "白色家电",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-024",
+    "ticker": "600028",
+    "name": "中国石化",
+    "market": "A股",
+    "industryLabel": "炼化及贸易",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-025",
+    "ticker": "601328",
+    "name": "交通银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-026",
+    "ticker": "601658",
+    "name": "邮储银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-027",
+    "ticker": "300502",
+    "name": "新易盛",
+    "market": "A股",
+    "industryLabel": "通信设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-028",
+    "ticker": "601728",
+    "name": "中国电信",
+    "market": "A股",
+    "industryLabel": "通信服务",
+    "archetypeIds": [
+      "telecom"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "telecom",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-029",
+    "ticker": "002371",
+    "name": "北方华创",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-030",
+    "ticker": "603259",
+    "name": "药明康德",
+    "market": "A股",
+    "industryLabel": "医疗服务",
+    "archetypeIds": [
+      "crocmo"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "crocmo",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-031",
+    "ticker": "688235",
+    "name": "百济神州",
+    "market": "A股",
+    "industryLabel": "化学制药",
+    "archetypeIds": [
+      "innovativepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "innovativepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-032",
+    "ticker": "688347",
+    "name": "华虹宏力",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-033",
+    "ticker": "600030",
+    "name": "中信证券",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-034",
+    "ticker": "002475",
+    "name": "立讯精密",
+    "market": "A股",
+    "industryLabel": "消费电子",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-035",
+    "ticker": "601998",
+    "name": "中信银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-036",
+    "ticker": "603993",
+    "name": "洛阳钼业",
+    "market": "A股",
+    "industryLabel": "工业金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-037",
+    "ticker": "601166",
+    "name": "兴业银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-038",
+    "ticker": "600276",
+    "name": "恒瑞医药",
+    "market": "A股",
+    "industryLabel": "化学制药",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-039",
+    "ticker": "002384",
+    "name": "东山精密",
+    "market": "A股",
+    "industryLabel": "元件",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-040",
+    "ticker": "688012",
+    "name": "中微公司",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-041",
+    "ticker": "002415",
+    "name": "海康威视",
+    "market": "A股",
+    "industryLabel": "计算机设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-042",
+    "ticker": "600183",
+    "name": "生益科技",
+    "market": "A股",
+    "industryLabel": "元件",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-043",
+    "ticker": "601211",
+    "name": "国泰海通",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-044",
+    "ticker": "300059",
+    "name": "东方财富",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-045",
+    "ticker": "601319",
+    "name": "中国人保",
+    "market": "A股",
+    "industryLabel": "保险Ⅱ",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-046",
+    "ticker": "600000",
+    "name": "浦发银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-047",
+    "ticker": "601601",
+    "name": "中国太保",
+    "market": "A股",
+    "industryLabel": "保险Ⅱ",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-048",
+    "ticker": "000858",
+    "name": "五 粮 液",
+    "market": "A股",
+    "industryLabel": "白酒Ⅱ",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-049",
+    "ticker": "603986",
+    "name": "兆易创新",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-050",
+    "ticker": "688802",
+    "name": "沐曦股份-U",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-051",
+    "ticker": "601869",
+    "name": "长飞光纤",
+    "market": "A股",
+    "industryLabel": "通信设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-052",
+    "ticker": "300476",
+    "name": "胜宏科技",
+    "market": "A股",
+    "industryLabel": "元件",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-053",
+    "ticker": "000338",
+    "name": "潍柴动力",
+    "market": "A股",
+    "industryLabel": "汽车零部件",
+    "archetypeIds": [
+      "auto"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "auto",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-054",
+    "ticker": "688795",
+    "name": "摩尔线程-U",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-055",
+    "ticker": "300408",
+    "name": "三环集团",
+    "market": "A股",
+    "industryLabel": "元件",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-056",
+    "ticker": "002916",
+    "name": "深南电路",
+    "market": "A股",
+    "industryLabel": "元件",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-057",
+    "ticker": "688820",
+    "name": "盛合晶微",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-058",
+    "ticker": "600150",
+    "name": "中国船舶",
+    "market": "A股",
+    "industryLabel": "航海装备Ⅱ",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-059",
+    "ticker": "002379",
+    "name": "宏桥控股",
+    "market": "A股",
+    "industryLabel": "工业金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-060",
+    "ticker": "688008",
+    "name": "澜起科技",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-061",
+    "ticker": "601225",
+    "name": "陕西煤业",
+    "market": "A股",
+    "industryLabel": "煤炭开采",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-062",
+    "ticker": "300274",
+    "name": "阳光电源",
+    "market": "A股",
+    "industryLabel": "光伏设备",
+    "archetypeIds": [
+      "renewable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "renewable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-063",
+    "ticker": "601816",
+    "name": "XD京沪高",
+    "market": "A股",
+    "industryLabel": "铁路公路",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-064",
+    "ticker": "300394",
+    "name": "天孚通信",
+    "market": "A股",
+    "industryLabel": "通信设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-065",
+    "ticker": "600309",
+    "name": "万华化学",
+    "market": "A股",
+    "industryLabel": "化学制品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-066",
+    "ticker": "601919",
+    "name": "中远海控",
+    "market": "A股",
+    "industryLabel": "航运港口",
+    "archetypeIds": [
+      "shipping"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "shipping",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-067",
+    "ticker": "002463",
+    "name": "沪电股份",
+    "market": "A股",
+    "industryLabel": "元件",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-068",
+    "ticker": "002714",
+    "name": "牧原股份",
+    "market": "A股",
+    "industryLabel": "养殖业",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-069",
+    "ticker": "000651",
+    "name": "格力电器",
+    "market": "A股",
+    "industryLabel": "白色家电",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-070",
+    "ticker": "002938",
+    "name": "鹏鼎控股",
+    "market": "A股",
+    "industryLabel": "元件",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-071",
+    "ticker": "600188",
+    "name": "兖矿能源",
+    "market": "A股",
+    "industryLabel": "煤炭开采",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-072",
+    "ticker": "000725",
+    "name": "京东方Ａ",
+    "market": "A股",
+    "industryLabel": "光学光电子",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-073",
+    "ticker": "000001",
+    "name": "平安银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-074",
+    "ticker": "600919",
+    "name": "江苏银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-075",
+    "ticker": "002142",
+    "name": "宁波银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-076",
+    "ticker": "688808",
+    "name": "联讯仪器",
+    "market": "A股",
+    "industryLabel": "通用设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-077",
+    "ticker": "603288",
+    "name": "海天味业",
+    "market": "A股",
+    "industryLabel": "调味发酵品Ⅱ",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-078",
+    "ticker": "600690",
+    "name": "海尔智家",
+    "market": "A股",
+    "industryLabel": "白色家电",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-079",
+    "ticker": "688072",
+    "name": "拓荆科技",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-080",
+    "ticker": "003816",
+    "name": "中国广核",
+    "market": "A股",
+    "industryLabel": "电力",
+    "archetypeIds": [
+      "utility"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "utility",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-081",
+    "ticker": "601066",
+    "name": "中信建投",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-082",
+    "ticker": "600406",
+    "name": "国电南瑞",
+    "market": "A股",
+    "industryLabel": "电网设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-083",
+    "ticker": "601898",
+    "name": "中煤能源",
+    "market": "A股",
+    "industryLabel": "煤炭开采",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-084",
+    "ticker": "301666",
+    "name": "大普微-UW",
+    "market": "A股",
+    "industryLabel": "计算机设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-085",
+    "ticker": "601668",
+    "name": "中国建筑",
+    "market": "A股",
+    "industryLabel": "房屋建设Ⅱ",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "engineering",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-086",
+    "ticker": "300760",
+    "name": "迈瑞医疗",
+    "market": "A股",
+    "industryLabel": "医疗器械",
+    "archetypeIds": [
+      "meddevice"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "meddevice",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-087",
+    "ticker": "300433",
+    "name": "蓝思科技",
+    "market": "A股",
+    "industryLabel": "消费电子",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-088",
+    "ticker": "601985",
+    "name": "中国核电",
+    "market": "A股",
+    "industryLabel": "电力",
+    "archetypeIds": [
+      "utility"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "utility",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-089",
+    "ticker": "600025",
+    "name": "华能水电",
+    "market": "A股",
+    "industryLabel": "电力",
+    "archetypeIds": [
+      "utility"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "utility",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-090",
+    "ticker": "601336",
+    "name": "新华保险",
+    "market": "A股",
+    "industryLabel": "保险Ⅱ",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-091",
+    "ticker": "301377",
+    "name": "鼎泰高科",
+    "market": "A股",
+    "industryLabel": "通用设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-092",
+    "ticker": "300604",
+    "name": "长川科技",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-093",
+    "ticker": "601818",
+    "name": "光大银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-094",
+    "ticker": "001399",
+    "name": "惠科股份",
+    "market": "A股",
+    "industryLabel": "光学光电子",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-095",
+    "ticker": "300033",
+    "name": "同花顺",
+    "market": "A股",
+    "industryLabel": "软件开发",
+    "archetypeIds": [
+      "saas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "saas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-096",
+    "ticker": "002352",
+    "name": "顺丰控股",
+    "market": "A股",
+    "industryLabel": "物流",
+    "archetypeIds": [
+      "shipping"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "shipping",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-097",
+    "ticker": "301308",
+    "name": "江波龙",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-098",
+    "ticker": "603268",
+    "name": "松发股份",
+    "market": "A股",
+    "industryLabel": "航海装备Ⅱ",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-099",
+    "ticker": "600930",
+    "name": "华电新能",
+    "market": "A股",
+    "industryLabel": "电力",
+    "archetypeIds": [
+      "utility"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "utility",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-100",
+    "ticker": "600031",
+    "name": "三一重工",
+    "market": "A股",
+    "industryLabel": "工程机械",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "engineering",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-101",
+    "ticker": "001248",
+    "name": "华润新能",
+    "market": "A股",
+    "industryLabel": "电力",
+    "archetypeIds": [
+      "utility"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "utility",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-102",
+    "ticker": "600989",
+    "name": "宝丰能源",
+    "market": "A股",
+    "industryLabel": "化学原料",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-103",
+    "ticker": "601688",
+    "name": "华泰证券",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-104",
+    "ticker": "300124",
+    "name": "汇川技术",
+    "market": "A股",
+    "industryLabel": "自动化设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-105",
+    "ticker": "601766",
+    "name": "中国中车",
+    "market": "A股",
+    "industryLabel": "轨交设备Ⅱ",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-106",
+    "ticker": "600176",
+    "name": "中国巨石",
+    "market": "A股",
+    "industryLabel": "玻璃玻纤",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-107",
+    "ticker": "601995",
+    "name": "中金公司",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-108",
+    "ticker": "601600",
+    "name": "中国铝业",
+    "market": "A股",
+    "industryLabel": "工业金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-109",
+    "ticker": "688498",
+    "name": "源杰科技",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-110",
+    "ticker": "002050",
+    "name": "三花智控",
+    "market": "A股",
+    "industryLabel": "家电零部件Ⅱ",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-111",
+    "ticker": "600887",
+    "name": "伊利股份",
+    "market": "A股",
+    "industryLabel": "饮料乳品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-112",
+    "ticker": "688146",
+    "name": "中船特气",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-113",
+    "ticker": "000063",
+    "name": "中兴通讯",
+    "market": "A股",
+    "industryLabel": "通信设备",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-114",
+    "ticker": "000776",
+    "name": "广发证券",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-115",
+    "ticker": "688702",
+    "name": "盛科通信-U",
+    "market": "A股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-116",
+    "ticker": "600362",
+    "name": "江西铜业",
+    "market": "A股",
+    "industryLabel": "工业金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-117",
+    "ticker": "600999",
+    "name": "招商证券",
+    "market": "A股",
+    "industryLabel": "证券Ⅱ",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-118",
+    "ticker": "302132",
+    "name": "中航成飞",
+    "market": "A股",
+    "industryLabel": "航空装备Ⅱ",
+    "archetypeIds": [
+      "airline"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "airline",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-119",
+    "ticker": "000657",
+    "name": "中钨高新",
+    "market": "A股",
+    "industryLabel": "小金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "CN-120",
+    "ticker": "600016",
+    "name": "民生银行",
+    "market": "A股",
+    "industryLabel": "银行Ⅱ",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-001",
+    "ticker": "00700",
+    "name": "腾讯控股",
+    "market": "港股",
+    "industryLabel": "软件服务",
+    "archetypeIds": [
+      "saas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "saas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-002",
+    "ticker": "03750",
+    "name": "宁德时代",
+    "market": "港股",
+    "industryLabel": "工业工程",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "engineering",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-003",
+    "ticker": "00005",
+    "name": "汇丰控股",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-004",
+    "ticker": "01398",
+    "name": "工商银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-005",
+    "ticker": "09988",
+    "name": "阿里巴巴-W",
+    "market": "港股",
+    "industryLabel": "专业零售",
+    "archetypeIds": [
+      "platform"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "platform",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-006",
+    "ticker": "00939",
+    "name": "建设银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-007",
+    "ticker": "01288",
+    "name": "农业银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-008",
+    "ticker": "00857",
+    "name": "中国石油股份",
+    "market": "港股",
+    "industryLabel": "石油及天然气",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-009",
+    "ticker": "00941",
+    "name": "中国移动",
+    "market": "港股",
+    "industryLabel": "电讯",
+    "archetypeIds": [
+      "telecom"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "telecom",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-010",
+    "ticker": "03988",
+    "name": "中国银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-011",
+    "ticker": "06288",
+    "name": "FAST RETAIL-DRS",
+    "market": "港股",
+    "industryLabel": "纺织及服饰",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-012",
+    "ticker": "03968",
+    "name": "招商银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-013",
+    "ticker": "03308",
+    "name": "中际旭创",
+    "market": "港股",
+    "industryLabel": "资讯科技器材",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-014",
+    "ticker": "00883",
+    "name": "中国海洋石油",
+    "market": "港股",
+    "industryLabel": "石油及天然气",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-015",
+    "ticker": "02318",
+    "name": "中国平安",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-016",
+    "ticker": "01088",
+    "name": "中国神华",
+    "market": "港股",
+    "industryLabel": "煤炭",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-017",
+    "ticker": "02899",
+    "name": "紫金矿业",
+    "market": "港股",
+    "industryLabel": "黄金及贵金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-018",
+    "ticker": "01211",
+    "name": "比亚迪股份",
+    "market": "港股",
+    "industryLabel": "汽车",
+    "archetypeIds": [
+      "auto"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "auto",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-019",
+    "ticker": "02628",
+    "name": "中国人寿",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-020",
+    "ticker": "01299",
+    "name": "友邦保险",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-021",
+    "ticker": "00300",
+    "name": "美的集团",
+    "market": "港股",
+    "industryLabel": "家庭电器及用品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-022",
+    "ticker": "01810",
+    "name": "小米集团-W",
+    "market": "港股",
+    "industryLabel": "资讯科技器材",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-023",
+    "ticker": "09999",
+    "name": "网易",
+    "market": "港股",
+    "industryLabel": "软件服务",
+    "archetypeIds": [
+      "saas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "saas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-024",
+    "ticker": "03328",
+    "name": "交通银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-025",
+    "ticker": "02359",
+    "name": "药明康德",
+    "market": "港股",
+    "industryLabel": "药品及生物科技",
+    "archetypeIds": [
+      "crocmo"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "crocmo",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-026",
+    "ticker": "01658",
+    "name": "邮储银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-027",
+    "ticker": "03690",
+    "name": "美团-W",
+    "market": "港股",
+    "industryLabel": "专业零售",
+    "archetypeIds": [
+      "platform"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "platform",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-028",
+    "ticker": "00945",
+    "name": "宏利金融-S",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-029",
+    "ticker": "00981",
+    "name": "中芯国际",
+    "market": "港股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-030",
+    "ticker": "02513",
+    "name": "智谱",
+    "market": "港股",
+    "industryLabel": "软件服务",
+    "archetypeIds": [
+      "saas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "saas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-031",
+    "ticker": "02388",
+    "name": "中银香港",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-032",
+    "ticker": "00386",
+    "name": "中国石油化工股份",
+    "market": "港股",
+    "industryLabel": "石油及天然气",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-033",
+    "ticker": "00388",
+    "name": "香港交易所",
+    "market": "港股",
+    "industryLabel": "其他金融",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-034",
+    "ticker": "02888",
+    "name": "渣打集团",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-035",
+    "ticker": "06228",
+    "name": "MERDEKAGOLD-DRS",
+    "market": "港股",
+    "industryLabel": "黄金及贵金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-036",
+    "ticker": "09633",
+    "name": "农夫山泉",
+    "market": "港股",
+    "industryLabel": "食物饮品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-037",
+    "ticker": "02475",
+    "name": "立讯精密",
+    "market": "港股",
+    "industryLabel": "资讯科技器材",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-038",
+    "ticker": "06030",
+    "name": "中信证券",
+    "market": "港股",
+    "industryLabel": "其他金融",
+    "archetypeIds": [
+      "broker"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "broker",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-039",
+    "ticker": "00728",
+    "name": "中国电信",
+    "market": "港股",
+    "industryLabel": "电讯",
+    "archetypeIds": [
+      "telecom"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "telecom",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-040",
+    "ticker": "00998",
+    "name": "中信银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-041",
+    "ticker": "03993",
+    "name": "洛阳钼业",
+    "market": "港股",
+    "industryLabel": "一般金属及矿石",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-042",
+    "ticker": "01276",
+    "name": "恒瑞医药",
+    "market": "港股",
+    "industryLabel": "药品及生物科技",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-043",
+    "ticker": "02259",
+    "name": "紫金黄金国际",
+    "market": "港股",
+    "industryLabel": "黄金及贵金属",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-044",
+    "ticker": "09618",
+    "name": "京东集团-SW",
+    "market": "港股",
+    "industryLabel": "专业零售",
+    "archetypeIds": [
+      "retail"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "retail",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-045",
+    "ticker": "00992",
+    "name": "联想集团",
+    "market": "港股",
+    "industryLabel": "资讯科技器材",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-046",
+    "ticker": "00267",
+    "name": "中信股份",
+    "market": "港股",
+    "industryLabel": "综合企业",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-047",
+    "ticker": "02328",
+    "name": "中国财险",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-048",
+    "ticker": "03986",
+    "name": "兆易创新",
+    "market": "港股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-049",
+    "ticker": "06160",
+    "name": "百济神州",
+    "market": "港股",
+    "industryLabel": "药品及生物科技",
+    "archetypeIds": [
+      "innovativepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "innovativepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-050",
+    "ticker": "00016",
+    "name": "新鸿基地产",
+    "market": "港股",
+    "industryLabel": "地产",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-051",
+    "ticker": "06809",
+    "name": "澜起科技",
+    "market": "港股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-052",
+    "ticker": "02338",
+    "name": "潍柴动力",
+    "market": "港股",
+    "industryLabel": "工业工程",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "engineering",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-053",
+    "ticker": "09888",
+    "name": "百度集团-SW",
+    "market": "港股",
+    "industryLabel": "媒体及娱乐",
+    "archetypeIds": [
+      "media"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "media",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-054",
+    "ticker": "00001",
+    "name": "长和",
+    "market": "港股",
+    "industryLabel": "综合企业",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-055",
+    "ticker": "02601",
+    "name": "中国太保",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-056",
+    "ticker": "02378",
+    "name": "保诚",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-057",
+    "ticker": "00669",
+    "name": "创科实业",
+    "market": "港股",
+    "industryLabel": "家庭电器及用品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-058",
+    "ticker": "09961",
+    "name": "携程集团-S",
+    "market": "港股",
+    "industryLabel": "旅游及消闲设施",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-059",
+    "ticker": "02611",
+    "name": "国泰海通",
+    "market": "港股",
+    "industryLabel": "其他金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-060",
+    "ticker": "02476",
+    "name": "胜宏科技",
+    "market": "港股",
+    "industryLabel": "工业工程",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "engineering",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-061",
+    "ticker": "01378",
+    "name": "中国宏桥",
+    "market": "港股",
+    "industryLabel": "一般金属及矿石",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-062",
+    "ticker": "01919",
+    "name": "中远海控",
+    "market": "港股",
+    "industryLabel": "工用运输",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-063",
+    "ticker": "06951",
+    "name": "三环集团",
+    "market": "港股",
+    "industryLabel": "工业工程",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "engineering",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-064",
+    "ticker": "01109",
+    "name": "华润置地",
+    "market": "港股",
+    "industryLabel": "地产",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-065",
+    "ticker": "01347",
+    "name": "华虹宏力",
+    "market": "港股",
+    "industryLabel": "半导体",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-066",
+    "ticker": "01339",
+    "name": "中国人民保险集团",
+    "market": "港股",
+    "industryLabel": "保险",
+    "archetypeIds": [
+      "insurance"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "insurance",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-067",
+    "ticker": "03692",
+    "name": "翰森制药",
+    "market": "港股",
+    "industryLabel": "药品及生物科技",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-068",
+    "ticker": "02020",
+    "name": "安踏体育",
+    "market": "港股",
+    "industryLabel": "纺织及服饰",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-069",
+    "ticker": "09992",
+    "name": "泡泡玛特",
+    "market": "港股",
+    "industryLabel": "家庭电器及用品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-070",
+    "ticker": "00066",
+    "name": "港铁公司",
+    "market": "港股",
+    "industryLabel": "旅游及消闲设施",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-071",
+    "ticker": "06690",
+    "name": "海尔智家",
+    "market": "港股",
+    "industryLabel": "家庭电器及用品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-072",
+    "ticker": "02714",
+    "name": "牧原股份",
+    "market": "港股",
+    "industryLabel": "农业产品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-073",
+    "ticker": "00002",
+    "name": "中电控股",
+    "market": "港股",
+    "industryLabel": "公用事业",
+    "archetypeIds": [
+      "utility"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "utility",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-074",
+    "ticker": "00175",
+    "name": "吉利汽车",
+    "market": "港股",
+    "industryLabel": "汽车",
+    "archetypeIds": [
+      "auto"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "auto",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-075",
+    "ticker": "00762",
+    "name": "中国联通",
+    "market": "港股",
+    "industryLabel": "电讯",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-076",
+    "ticker": "02269",
+    "name": "药明生物",
+    "market": "港股",
+    "industryLabel": "药品及生物科技",
+    "archetypeIds": [
+      "crocmo"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "crocmo",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-077",
+    "ticker": "03288",
+    "name": "海天味业",
+    "market": "港股",
+    "industryLabel": "食物饮品",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-078",
+    "ticker": "01024",
+    "name": "快手-W",
+    "market": "港股",
+    "industryLabel": "媒体及娱乐",
+    "archetypeIds": [
+      "media"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "media",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-079",
+    "ticker": "06818",
+    "name": "中国光大银行",
+    "market": "港股",
+    "industryLabel": "银行",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "HK-080",
+    "ticker": "06031",
+    "name": "三一重工",
+    "market": "港股",
+    "industryLabel": "工业工程",
+    "archetypeIds": [
+      "engineering"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "engineering",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-001",
+    "ticker": "NVDA",
+    "name": "英伟达",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-002",
+    "ticker": "AAPL",
+    "name": "苹果",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-003",
+    "ticker": "GOOGL",
+    "name": "谷歌-A",
+    "market": "美股",
+    "industryLabel": "通讯服务",
+    "archetypeIds": [
+      "media"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "media",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-004",
+    "ticker": "MSFT",
+    "name": "微软",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "saas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "saas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-005",
+    "ticker": "AMZN",
+    "name": "亚马逊",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "platform"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "platform",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-006",
+    "ticker": "TSM",
+    "name": "台积电",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-007",
+    "ticker": "AVGO",
+    "name": "博通",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-008",
+    "ticker": "SPCX",
+    "name": "SpaceX",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-009",
+    "ticker": "META",
+    "name": "Meta Platforms Inc-A",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "media"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "media",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-010",
+    "ticker": "TSLA",
+    "name": "特斯拉",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "auto"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "auto",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-011",
+    "ticker": "LLY",
+    "name": "礼来",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-012",
+    "ticker": "BRK_B",
+    "name": "伯克希尔哈撒韦-B",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-013",
+    "ticker": "SKHY",
+    "name": "SK海力士",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-014",
+    "ticker": "MU",
+    "name": "美光科技",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-015",
+    "ticker": "JPM",
+    "name": "摩根大通",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-016",
+    "ticker": "WMT",
+    "name": "沃尔玛",
+    "market": "美股",
+    "industryLabel": "日常消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-017",
+    "ticker": "AMD",
+    "name": "超威半导体",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-018",
+    "ticker": "ASML",
+    "name": "阿斯麦",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-019",
+    "ticker": "XOM",
+    "name": "埃克森美孚",
+    "market": "美股",
+    "industryLabel": "能源",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-020",
+    "ticker": "V",
+    "name": "维萨",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-021",
+    "ticker": "JNJ",
+    "name": "强生",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-022",
+    "ticker": "MA",
+    "name": "万事达",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "platform"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "platform",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-023",
+    "ticker": "INTC",
+    "name": "英特尔",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-024",
+    "ticker": "CSCO",
+    "name": "思科",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-025",
+    "ticker": "BAC",
+    "name": "美国银行",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-026",
+    "ticker": "ABBV",
+    "name": "艾伯维",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-027",
+    "ticker": "PLTR",
+    "name": "Palantir Technologies Inc-A",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-028",
+    "ticker": "AMAT",
+    "name": "应用材料",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "semiconductor"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "semiconductor",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-029",
+    "ticker": "ORCL",
+    "name": "甲骨文",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "saas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "saas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-030",
+    "ticker": "COST",
+    "name": "开市客",
+    "market": "美股",
+    "industryLabel": "日常消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-031",
+    "ticker": "CAT",
+    "name": "卡特彼勒",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-032",
+    "ticker": "LRCX",
+    "name": "拉姆研究",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-033",
+    "ticker": "CVX",
+    "name": "雪佛龙",
+    "market": "美股",
+    "industryLabel": "能源",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-034",
+    "ticker": "GE",
+    "name": "GE航空航天",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "airline"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "airline",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-035",
+    "ticker": "KO",
+    "name": "可口可乐",
+    "market": "美股",
+    "industryLabel": "日常消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-036",
+    "ticker": "UNH",
+    "name": "联合健康",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-037",
+    "ticker": "HSBC",
+    "name": "汇丰控股",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-038",
+    "ticker": "HD",
+    "name": "家得宝",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "retail"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "retail",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-039",
+    "ticker": "MS",
+    "name": "摩根士丹利",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-040",
+    "ticker": "PG",
+    "name": "宝洁",
+    "market": "美股",
+    "industryLabel": "日常消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-041",
+    "ticker": "MRK",
+    "name": "默沙东",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-042",
+    "ticker": "NFLX",
+    "name": "奈飞",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-043",
+    "ticker": "PANW",
+    "name": "派拓网络",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-044",
+    "ticker": "BABA",
+    "name": "阿里巴巴",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "platform"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "platform",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-045",
+    "ticker": "RTX",
+    "name": "雷神技术",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-046",
+    "ticker": "GS",
+    "name": "高盛",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-047",
+    "ticker": "NVS",
+    "name": "诺华制药",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "maturepharma"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "maturepharma",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-048",
+    "ticker": "RY",
+    "name": "加拿大皇家银行",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-049",
+    "ticker": "MLPR",
+    "name": "ETRACS Quarterly Pay 1.5X Lever",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-050",
+    "ticker": "PM",
+    "name": "菲利普莫里斯国际",
+    "market": "美股",
+    "industryLabel": "日常消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-051",
+    "ticker": "DGP",
+    "name": "二倍做多黄金ETN-DB",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "mining"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "mining",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-052",
+    "ticker": "ARM",
+    "name": "Arm Holdings plc ADR",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-053",
+    "ticker": "DELL",
+    "name": "戴尔科技",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-054",
+    "ticker": "QULL",
+    "name": "ETRACS 2x Leveraged MSCI US Qua",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-055",
+    "ticker": "IWDL",
+    "name": "ETRACS 2x Leveraged US Value Fa",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-056",
+    "ticker": "GEV",
+    "name": "GE Vernova Inc",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-057",
+    "ticker": "WFC",
+    "name": "富国银行",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-058",
+    "ticker": "KLAC",
+    "name": "科磊",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-059",
+    "ticker": "TXN",
+    "name": "德州仪器",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-060",
+    "ticker": "SHEL",
+    "name": "壳牌",
+    "market": "美股",
+    "industryLabel": "能源",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-061",
+    "ticker": "MUFG",
+    "name": "三菱日联金融",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-062",
+    "ticker": "AZN",
+    "name": "阿斯利康",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-063",
+    "ticker": "ANET",
+    "name": "Arista Networks Inc",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-064",
+    "ticker": "SAP",
+    "name": "思爱普",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-065",
+    "ticker": "SCDL",
+    "name": "ETRACS 2x Leveraged US Dividend",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-066",
+    "ticker": "IWFL",
+    "name": "ETRACS 2x Leveraged US Growth F",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-067",
+    "ticker": "AXP",
+    "name": "美国运通",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-068",
+    "ticker": "BHP",
+    "name": "必和必拓(ADR)",
+    "market": "美股",
+    "industryLabel": "原材料",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-069",
+    "ticker": "C",
+    "name": "花旗集团",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-070",
+    "ticker": "CRWD",
+    "name": "CrowdStrike Holdings Inc-A",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-071",
+    "ticker": "LIN",
+    "name": "Linde plc",
+    "market": "美股",
+    "industryLabel": "原材料",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-072",
+    "ticker": "IBM",
+    "name": "IBM国际商业机器",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-073",
+    "ticker": "TM",
+    "name": "丰田汽车(ADR)",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "auto"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "auto",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-074",
+    "ticker": "AMGN",
+    "name": "安进",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-075",
+    "ticker": "TMO",
+    "name": "赛默飞世尔科技",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-076",
+    "ticker": "SAN",
+    "name": "桑坦德银行",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-077",
+    "ticker": "APH",
+    "name": "安费诺",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-078",
+    "ticker": "MTUL",
+    "name": "ETRACS 2x Leveraged MSCI US Mom",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-079",
+    "ticker": "NVO",
+    "name": "诺和诺德",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-080",
+    "ticker": "TD",
+    "name": "道明银行",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "bank"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "bank",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-081",
+    "ticker": "SHOP",
+    "name": "Shopify Inc-A",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-082",
+    "ticker": "TTE",
+    "name": "TotalEnergies SE",
+    "market": "美股",
+    "industryLabel": "能源",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-083",
+    "ticker": "VZ",
+    "name": "威瑞森通讯(Verizon)",
+    "market": "美股",
+    "industryLabel": "通讯服务",
+    "archetypeIds": [
+      "telecom"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "telecom",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-084",
+    "ticker": "TMUS",
+    "name": "T-Mobile US Inc",
+    "market": "美股",
+    "industryLabel": "通讯服务",
+    "archetypeIds": [
+      "media"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "media",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-085",
+    "ticker": "MCD",
+    "name": "麦当劳",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-086",
+    "ticker": "ABT",
+    "name": "雅培",
+    "market": "美股",
+    "industryLabel": "医疗保健",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-087",
+    "ticker": "ADI",
+    "name": "亚德诺",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-088",
+    "ticker": "SNDK",
+    "name": "闪迪",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-089",
+    "ticker": "PEP",
+    "name": "百事",
+    "market": "美股",
+    "industryLabel": "日常消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-090",
+    "ticker": "SCHW",
+    "name": "嘉信理财",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-091",
+    "ticker": "BA",
+    "name": "波音",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-092",
+    "ticker": "STX",
+    "name": "希捷科技",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-093",
+    "ticker": "MRVL",
+    "name": "迈威尔科技",
+    "market": "美股",
+    "industryLabel": "信息技术",
+    "archetypeIds": [
+      "hardware"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "hardware",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-094",
+    "ticker": "KOF",
+    "name": "可口可乐凡萨瓶装",
+    "market": "美股",
+    "industryLabel": "日常消费品",
+    "archetypeIds": [
+      "brand"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "brand",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-095",
+    "ticker": "USML",
+    "name": "ETRACS 2x Leveraged MSCI US Min",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-096",
+    "ticker": "IFED",
+    "name": "ETRACS IFED Invest with the Fed",
+    "market": "美股",
+    "industryLabel": "-",
+    "archetypeIds": [
+      "stable"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "stable",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-097",
+    "ticker": "DIS",
+    "name": "迪士尼",
+    "market": "美股",
+    "industryLabel": "非日常生活消费品",
+    "archetypeIds": [
+      "media"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "media",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-098",
+    "ticker": "ETN",
+    "name": "伊顿",
+    "market": "美股",
+    "industryLabel": "工业",
+    "archetypeIds": [
+      "cyclical"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "cyclical",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-099",
+    "ticker": "BLK",
+    "name": "贝莱德",
+    "market": "美股",
+    "industryLabel": "金融",
+    "archetypeIds": [
+      "holding"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "holding",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "市场清单核验-估值原型待披露复核",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  },
+  {
+    "id": "US-100",
+    "ticker": "NEE",
+    "name": "新纪元能源",
+    "market": "美股",
+    "industryLabel": "公用事业",
+    "archetypeIds": [
+      "oilgas"
+    ],
+    "segments": [
+      {
+        "name": "主营业务（行业初筛）",
+        "archetypeId": "oilgas",
+        "weight": 1
+      }
+    ],
+    "lifecycle": "需结合最新披露诊断",
+    "verificationStatus": "人工核验代表公司",
+    "sourceDate": "2026-08-10",
+    "sourceType": "东方财富公开行情清单；无实时财务写入"
+  }
+]

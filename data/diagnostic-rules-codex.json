@@ -1,0 +1,6369 @@
+{
+  "schemaVersion": "2.1",
+  "version": "2026-08-11",
+  "description": "通用分流 + 估值原型家族题组 + 条件式边界辨析题；未知/不适用答案不强制计分",
+  "policy": {
+    "minQuestions": 5,
+    "maxQuestions": 12,
+    "universalCount": 4,
+    "packQuestionCount": 5,
+    "boundaryQuestionCount": 3,
+    "boundaryScoreRatio": 0.8
+  },
+  "universal": [
+    {
+      "id": "u-value-source",
+      "text": "公司的核心价值主要来自哪种经营机制？",
+      "purpose": "商业模式初筛",
+      "options": [
+        {
+          "label": "品牌、产品销售与定价权",
+          "scores": {
+            "brand": 4,
+            "stable": 2,
+            "maturepharma": 1,
+            "distribution": 2
+          }
+        },
+        {
+          "label": "订阅、流量、平台交易或数字内容",
+          "scores": {
+            "saas": 4,
+            "platform": 4,
+            "media": 3,
+            "fintech": 2,
+            "educationservices": 1
+          }
+        },
+        {
+          "label": "门店、床位、装机、车辆等经营单元",
+          "scores": {
+            "retail": 3,
+            "healthservice": 3,
+            "meddevice": 3,
+            "auto": 2,
+            "airline": 2,
+            "hospitality": 4,
+            "educationservices": 3,
+            "logisticsinfra": 3
+          }
+        },
+        {
+          "label": "项目、订单、产能或受监管基础设施",
+          "scores": {
+            "engineering": 3,
+            "crocmo": 3,
+            "renewable": 3,
+            "utility": 3,
+            "telecom": 2,
+            "defense": 4,
+            "logisticsinfra": 3,
+            "processmaterials": 3,
+            "midstreamrefining": 3
+          },
+          "overlayScores": {
+            "project_financed": 2,
+            "regulated": 1
+          }
+        },
+        {
+          "label": "商品价格、矿产储量、油气或运价",
+          "scores": {
+            "cyclical": 3,
+            "mining": 4,
+            "oilgas": 4,
+            "shipping": 3,
+            "processmaterials": 4,
+            "midstreamrefining": 4
+          },
+          "overlayScores": {
+            "cyclical": 2
+          }
+        },
+        {
+          "label": "金融资产、利差、保费、AUM或交易量",
+          "scores": {
+            "bank": 4,
+            "insurance": 4,
+            "assetmgmt": 3,
+            "broker": 3,
+            "fintech": 4
+          }
+        },
+        {
+          "label": "研发管线、临床里程碑或知识产权",
+          "scores": {
+            "innovativepharma": 4,
+            "biotech": 4,
+            "maturepharma": 2
+          },
+          "overlayScores": {
+            "pre_revenue": 1,
+            "dilution_risk": 1
+          }
+        },
+        {
+          "label": "物业、项目储备或多元股权资产",
+          "scores": {
+            "developer": 3,
+            "reit": 4,
+            "holding": 4
+          },
+          "overlayScores": {
+            "conglomerate": 1,
+            "project_financed": 1
+          }
+        },
+        {
+          "label": "不确定 / 不适用",
+          "scores": {},
+          "note": "不强制归类，记录为待补充信息"
+        }
+      ]
+    },
+    {
+      "id": "u-lifecycle",
+      "text": "公司目前处于怎样的盈利与现金流阶段？",
+      "purpose": "生命周期判断",
+      "options": [
+        {
+          "label": "成熟盈利，经营现金流稳定",
+          "scores": {
+            "stable": 3,
+            "brand": 3,
+            "maturepharma": 2
+          }
+        },
+        {
+          "label": "快速扩张，已盈利但再投资较高",
+          "scores": {
+            "retail": 2,
+            "saas": 2,
+            "platform": 2,
+            "meddevice": 2
+          }
+        },
+        {
+          "label": "尚未盈利，价值依赖研发或规模兑现",
+          "scores": {
+            "biotech": 4,
+            "innovativepharma": 3,
+            "saas": 1
+          },
+          "overlayScores": {
+            "pre_revenue": 3,
+            "dilution_risk": 2
+          }
+        },
+        {
+          "label": "处于周期低谷，利润显著偏离中枢",
+          "scores": {
+            "cyclical": 4,
+            "shipping": 3,
+            "mining": 2,
+            "oilgas": 2
+          },
+          "overlayScores": {
+            "cyclical": 3
+          }
+        },
+        {
+          "label": "回报受监管资本或准许收益约束",
+          "scores": {
+            "bank": 3,
+            "insurance": 3,
+            "utility": 4,
+            "telecom": 2
+          },
+          "overlayScores": {
+            "regulated": 3
+          }
+        },
+        {
+          "label": "流动性紧张、债务重组或持续经营承压",
+          "scores": {
+            "distressed": 5
+          },
+          "overlayScores": {
+            "distressed": 3,
+            "high_leverage": 2
+          }
+        },
+        {
+          "label": "不确定 / 不适用",
+          "scores": {},
+          "note": "不强制归类，记录为待补充信息"
+        }
+      ]
+    },
+    {
+      "id": "u-forecast-unit",
+      "text": "最适合采用哪一种自下而上的预测单位？",
+      "purpose": "预测结构初筛",
+      "options": [
+        {
+          "label": "销量 × 价格 × 产品结构",
+          "scores": {
+            "brand": 3,
+            "stable": 2,
+            "auto": 2,
+            "hardware": 2,
+            "maturepharma": 2,
+            "distribution": 3,
+            "processmaterials": 3,
+            "midstreamrefining": 2
+          }
+        },
+        {
+          "label": "用户 × ARPU / 交易频次 / 留存",
+          "scores": {
+            "saas": 4,
+            "platform": 4,
+            "media": 2,
+            "telecom": 2,
+            "fintech": 4,
+            "educationservices": 2
+          }
+        },
+        {
+          "label": "门店/床位/运力 × 利用率 × 单价",
+          "scores": {
+            "retail": 4,
+            "healthservice": 4,
+            "airline": 3,
+            "hospitality": 4,
+            "educationservices": 3,
+            "logisticsinfra": 4
+          }
+        },
+        {
+          "label": "订单/项目 × 转化率 × 产能利用率",
+          "scores": {
+            "engineering": 4,
+            "crocmo": 4,
+            "semiconductor": 3,
+            "defense": 4,
+            "logisticsinfra": 3,
+            "processmaterials": 3,
+            "midstreamrefining": 3
+          }
+        },
+        {
+          "label": "储量/面积/资产基数 × 单位价值",
+          "scores": {
+            "mining": 4,
+            "oilgas": 4,
+            "reit": 3,
+            "utility": 2
+          }
+        },
+        {
+          "label": "资产负债表/AUM × 利差或费率",
+          "scores": {
+            "bank": 4,
+            "insurance": 4,
+            "assetmgmt": 4,
+            "broker": 2,
+            "fintech": 4
+          }
+        },
+        {
+          "label": "逐管线销售峰值 × 成功概率",
+          "scores": {
+            "innovativepharma": 5,
+            "biotech": 5
+          },
+          "overlayScores": {
+            "pre_revenue": 2,
+            "dilution_risk": 1
+          }
+        },
+        {
+          "label": "分部预测后分别估值",
+          "scores": {
+            "holding": 5,
+            "media": 1,
+            "auto": 1
+          },
+          "overlayScores": {
+            "conglomerate": 3
+          }
+        },
+        {
+          "label": "不确定 / 不适用",
+          "scores": {},
+          "note": "不强制归类，记录为待补充信息"
+        }
+      ]
+    },
+    {
+      "id": "u-structure",
+      "text": "业务结构和风险中，哪项最需要单独处理？",
+      "purpose": "结构与风险判断",
+      "options": [
+        {
+          "label": "单一主营，经营逻辑基本一致",
+          "scores": {
+            "stable": 2
+          }
+        },
+        {
+          "label": "多个经济特征不同的业务分部",
+          "scores": {
+            "holding": 5
+          },
+          "overlayScores": {
+            "conglomerate": 4
+          }
+        },
+        {
+          "label": "单个项目可独立融资或估值",
+          "scores": {
+            "renewable": 4,
+            "developer": 2,
+            "engineering": 2,
+            "logisticsinfra": 4,
+            "midstreamrefining": 3
+          },
+          "overlayScores": {
+            "project_financed": 4
+          }
+        },
+        {
+          "label": "现金跑道、债务到期或稀释风险",
+          "scores": {
+            "distressed": 4,
+            "biotech": 3
+          },
+          "overlayScores": {
+            "dilution_risk": 3,
+            "high_leverage": 2,
+            "distressed": 2
+          }
+        },
+        {
+          "label": "库存、应收账款与供应链授信是主要资金约束",
+          "scores": {
+            "distribution": 6
+          },
+          "overlayScores": {
+            "high_leverage": 1
+          }
+        },
+        {
+          "label": "办学牌照、教师或专业人员资源是主要约束",
+          "scores": {
+            "educationservices": 5
+          },
+          "overlayScores": {
+            "regulated": 1
+          }
+        },
+        {
+          "label": "支付牌照、客户资金或信贷资本是主要约束",
+          "scores": {
+            "fintech": 5
+          },
+          "overlayScores": {
+            "regulated": 2,
+            "high_leverage": 1
+          }
+        },
+        {
+          "label": "产能、产品价差、能耗环保是主要约束",
+          "scores": {
+            "processmaterials": 5
+          },
+          "overlayScores": {
+            "cyclical": 2,
+            "regulated": 1
+          }
+        },
+        {
+          "label": "炼化检修、管网合同、库存敞口或贸易授信是主要约束",
+          "scores": {
+            "midstreamrefining": 5
+          },
+          "overlayScores": {
+            "cyclical": 2,
+            "high_leverage": 1
+          }
+        },
+        {
+          "label": "不确定 / 不适用",
+          "scores": {},
+          "note": "不强制归类，记录为待补充信息"
+        }
+      ]
+    }
+  ],
+  "packs": {
+    "stable": {
+      "id": "stable",
+      "label": "稳定经营与一般服务",
+      "candidates": [
+        "stable",
+        "brand",
+        "engineering",
+        "utility"
+      ],
+      "questions": [
+        {
+          "id": "st-revenue",
+          "text": "收入的可预测性主要来自哪里？",
+          "purpose": "收入质量",
+          "options": [
+            {
+              "label": "长期客户、合同或稳定复购",
+              "scores": {
+                "stable": 4
+              }
+            },
+            {
+              "label": "品牌溢价和产品结构",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "项目订单与交付",
+              "scores": {
+                "engineering": 3
+              }
+            },
+            {
+              "label": "监管或特许经营",
+              "scores": {
+                "utility": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "st-growth",
+          "text": "未来增长最主要由什么驱动？",
+          "purpose": "增长拆解",
+          "options": [
+            {
+              "label": "销量/客户数稳步增长",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "提价和结构升级",
+              "scores": {
+                "brand": 3
+              }
+            },
+            {
+              "label": "新项目与在手订单",
+              "scores": {
+                "engineering": 3
+              }
+            },
+            {
+              "label": "资产基数扩张",
+              "scores": {
+                "utility": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "st-margin",
+          "text": "利润率是否能够形成稳定中枢？",
+          "purpose": "盈利质量",
+          "options": [
+            {
+              "label": "稳定且与规模同步改善",
+              "scores": {
+                "stable": 4
+              }
+            },
+            {
+              "label": "依赖品牌与产品组合",
+              "scores": {
+                "brand": 3
+              }
+            },
+            {
+              "label": "受原材料或开工率影响明显",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "受项目确认节奏影响",
+              "scores": {
+                "engineering": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "st-capital",
+          "text": "维持增长需要怎样的再投资？",
+          "purpose": "资本结构",
+          "options": [
+            {
+              "label": "中低资本开支，营运资本稳定",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "渠道和品牌投入为主",
+              "scores": {
+                "brand": 3
+              }
+            },
+            {
+              "label": "高资本开支或产能扩张",
+              "scores": {
+                "cyclical": 2,
+                "utility": 2
+              }
+            },
+            {
+              "label": "并购和分部资本配置",
+              "scores": {
+                "holding": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "st-anchor",
+          "text": "哪种估值锚最能解释公司价值？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "FCFF DCF + P/E",
+              "scores": {
+                "stable": 4
+              }
+            },
+            {
+              "label": "品牌DCF + P/E",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "中周期EV/EBITDA",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "项目或分部SOTP",
+              "scores": {
+                "engineering": 2,
+                "holding": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "consumer": {
+      "id": "consumer",
+      "label": "品牌消费与门店零售",
+      "candidates": [
+        "brand",
+        "retail",
+        "stable",
+        "cyclical"
+      ],
+      "questions": [
+        {
+          "id": "co-driver",
+          "text": "消费业务最主要的增长驱动是什么？",
+          "purpose": "经营驱动",
+          "options": [
+            {
+              "label": "品牌溢价、提价和产品升级",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "新增门店、同店增长和客流",
+              "scores": {
+                "retail": 4
+              }
+            },
+            {
+              "label": "销量稳定增长，品牌差异较弱",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "原料价格和开工率",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "co-channel",
+          "text": "渠道结构如何影响预测？",
+          "purpose": "渠道模式",
+          "options": [
+            {
+              "label": "经销为主，需要跟踪渠道库存",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "直营门店为主，需要成熟店模型",
+              "scores": {
+                "retail": 4
+              }
+            },
+            {
+              "label": "电商平台或市场撮合",
+              "scores": {
+                "platform": 3
+              }
+            },
+            {
+              "label": "渠道差异不大",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "co-unit",
+          "text": "最有解释力的经营单元是什么？",
+          "purpose": "单位经济",
+          "options": [
+            {
+              "label": "销量 × 单价 × 产品结构",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "门店数 × 同店销售 × 成熟周期",
+              "scores": {
+                "retail": 4
+              }
+            },
+            {
+              "label": "客户数 × 复购频次",
+              "scores": {
+                "stable": 2,
+                "brand": 2
+              }
+            },
+            {
+              "label": "产能 × 利用率 × 单位利润",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "co-inventory",
+          "text": "库存和营运资本在价值判断中扮演什么角色？",
+          "purpose": "现金流质量",
+          "options": [
+            {
+              "label": "渠道库存和价格体系决定短期景气",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "商品周转和租赁负债决定现金回报",
+              "scores": {
+                "retail": 4
+              }
+            },
+            {
+              "label": "库存风险较低，现金转换稳定",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "库存减值和价格波动显著",
+              "scores": {
+                "cyclical": 3,
+                "distressed": 1
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "co-anchor",
+          "text": "应采用哪一种主估值框架？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "品牌/产品DCF + P/E",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "门店驱动DCF + EV/EBITDA",
+              "scores": {
+                "retail": 4
+              }
+            },
+            {
+              "label": "FCFF DCF + P/E",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "中周期盈利 + EV/EBITDA",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "white_liquor": {
+      "id": "white_liquor",
+      "label": "白酒行业专属",
+      "candidates": [
+        "brand",
+        "retail",
+        "stable",
+        "cyclical"
+      ],
+      "questions": [
+        {
+          "id": "wl-driver",
+          "text": "白酒企业未来三年的核心收益驱动是什么？",
+          "purpose": "量价与结构",
+          "options": [
+            {
+              "label": "核心单品提价和产品结构升级",
+              "scores": {
+                "brand": 5
+              }
+            },
+            {
+              "label": "销量扩张和区域渗透",
+              "scores": {
+                "brand": 4,
+                "stable": 1
+              }
+            },
+            {
+              "label": "直营门店或团购渠道扩张",
+              "scores": {
+                "retail": 3,
+                "brand": 1
+              }
+            },
+            {
+              "label": "产能利用率和原粮成本",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "wl-portfolio",
+          "text": "产品价格带和单品集中度呈现什么特征？",
+          "purpose": "产品组合",
+          "options": [
+            {
+              "label": "高端/次高端核心单品贡献大部分利润",
+              "scores": {
+                "brand": 5
+              }
+            },
+            {
+              "label": "多品牌、多价格带，需要分产品预测",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "大众产品为主，量增比提价更重要",
+              "scores": {
+                "stable": 3,
+                "brand": 1
+              }
+            },
+            {
+              "label": "贴牌或散酒占比较高，毛利随周期波动",
+              "scores": {
+                "cyclical": 4
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "wl-channel",
+          "text": "渠道和价格体系应如何进入模型？",
+          "purpose": "渠道与批价",
+          "options": [
+            {
+              "label": "经销体系为主，批价和渠道库存是关键前置指标",
+              "scores": {
+                "brand": 5
+              }
+            },
+            {
+              "label": "直营/团购占比较高，需要单独预测终端贡献",
+              "scores": {
+                "brand": 3,
+                "retail": 2
+              }
+            },
+            {
+              "label": "线上平台成交和流量决定增长",
+              "scores": {
+                "platform": 3
+              }
+            },
+            {
+              "label": "渠道信息不足，需要先补充经销商和终端数据",
+              "scores": {
+                "brand": 1
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "wl-inventory",
+          "text": "基酒与成品库存的经济含义是什么？",
+          "purpose": "库存与现金流",
+          "options": [
+            {
+              "label": "基酒储备和老熟周期形成产品壁垒",
+              "scores": {
+                "brand": 4
+              }
+            },
+            {
+              "label": "库存周转正常，经营现金流与利润匹配",
+              "scores": {
+                "stable": 3,
+                "brand": 2
+              }
+            },
+            {
+              "label": "渠道库存偏高，可能压制批价与回款",
+              "scores": {
+                "brand": 2,
+                "distressed": 2
+              }
+            },
+            {
+              "label": "库存或债务已构成持续经营压力",
+              "scores": {
+                "distressed": 4
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "wl-anchor",
+          "text": "对白酒企业，哪种估值锚最适合作为主方法？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "分产品DCF + P/E，并跟踪量价结构",
+              "scores": {
+                "brand": 5
+              }
+            },
+            {
+              "label": "稳定FCFF DCF + P/E",
+              "scores": {
+                "stable": 3,
+                "brand": 2
+              }
+            },
+            {
+              "label": "中周期EV/EBITDA",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "分品牌/分区域SOTP",
+              "scores": {
+                "holding": 2,
+                "brand": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "hospitality": {
+      "id": "hospitality",
+      "label": "酒店餐饮与旅游",
+      "candidates": [
+        "hospitality",
+        "retail",
+        "reit",
+        "stable"
+      ],
+      "questions": [
+        {
+          "id": "ho-unit",
+          "text": "哪种经营单元最能解释收入与利润？",
+          "purpose": "经营单元",
+          "options": [
+            {
+              "label": "可售房晚 × 入住率 × ADR，并跟踪RevPAR",
+              "scores": {
+                "hospitality": 5
+              }
+            },
+            {
+              "label": "门店数 × 同店客流 × 客单价 × 翻台率",
+              "scores": {
+                "hospitality": 5,
+                "retail": 2
+              }
+            },
+            {
+              "label": "游客量 × 客单价，并拆分门票、交通和二次消费",
+              "scores": {
+                "hospitality": 5
+              }
+            },
+            {
+              "label": "物业面积 × 出租率 × 单位租金",
+              "scores": {
+                "reit": 4
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ho-ramp",
+          "text": "供给扩张和成熟周期应如何进入预测？",
+          "purpose": "成熟周期",
+          "options": [
+            {
+              "label": "按开业年份建立酒店爬坡、翻新和品牌层级模型",
+              "scores": {
+                "hospitality": 5
+              }
+            },
+            {
+              "label": "按新店批次预测成熟店率、闭店率和加盟贡献",
+              "scores": {
+                "hospitality": 4,
+                "retail": 3
+              }
+            },
+            {
+              "label": "按景区承载力、旺淡季和项目投产节奏预测",
+              "scores": {
+                "hospitality": 5
+              },
+              "overlayScores": {
+                "project_financed": 1
+              }
+            },
+            {
+              "label": "经营单元成熟、扩张有限，使用稳定增长",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ho-economics",
+          "text": "最关键的利润率与现金流变量是什么？",
+          "purpose": "单位经济",
+          "options": [
+            {
+              "label": "RevPAR、人工、租金和管理费率",
+              "scores": {
+                "hospitality": 5
+              }
+            },
+            {
+              "label": "同店销售、食材成本、人工与租售比",
+              "scores": {
+                "hospitality": 5,
+                "retail": 2
+              }
+            },
+            {
+              "label": "客流弹性、特许经营成本和维护资本开支",
+              "scores": {
+                "hospitality": 5
+              }
+            },
+            {
+              "label": "持有物业的资本化率和维护资本开支",
+              "scores": {
+                "reit": 4
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ho-risk",
+          "text": "哪项风险最容易使基准预测失效？",
+          "purpose": "情景边界",
+          "options": [
+            {
+              "label": "宏观与出行需求造成入住率、ADR明显偏离",
+              "scores": {
+                "hospitality": 4
+              },
+              "overlayScores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "食品安全、加盟质量或单店模型恶化",
+              "scores": {
+                "hospitality": 4,
+                "retail": 2
+              }
+            },
+            {
+              "label": "景区客流、天气、票价监管或重大项目延期",
+              "scores": {
+                "hospitality": 4
+              },
+              "overlayScores": {
+                "regulated": 2,
+                "project_financed": 1
+              }
+            },
+            {
+              "label": "租赁负债或物业债务再融资承压",
+              "scores": {
+                "hospitality": 2,
+                "distressed": 2
+              },
+              "overlayScores": {
+                "high_leverage": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ho-anchor",
+          "text": "哪种估值框架最适合这类业务？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "酒店经营DCF + EV/EBITDA，并交叉验证EV/房间",
+              "scores": {
+                "hospitality": 5
+              }
+            },
+            {
+              "label": "门店驱动DCF + EV/EBITDA/P/E",
+              "scores": {
+                "hospitality": 5,
+                "retail": 2
+              }
+            },
+            {
+              "label": "客流驱动DCF + 项目NAV",
+              "scores": {
+                "hospitality": 5
+              },
+              "overlayScores": {
+                "project_financed": 2
+              }
+            },
+            {
+              "label": "经营与物业分拆SOTP：经营倍数 + 物业NAV",
+              "scores": {
+                "hospitality": 4,
+                "reit": 3
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "distribution": {
+      "id": "distribution",
+      "label": "批发分销与医药商业",
+      "candidates": [
+        "distribution",
+        "stable",
+        "maturepharma",
+        "platform"
+      ],
+      "questions": [
+        {
+          "id": "dt-engine",
+          "text": "分销业务的收入与毛利主要由什么驱动？",
+          "purpose": "业务模式",
+          "options": [
+            {
+              "label": "采购额/销售额 × 稳定购销价差",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "配送量 × 单位服务费，并承担库存与信用风险",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "医药品种、终端覆盖和配送份额",
+              "scores": {
+                "distribution": 5,
+                "maturepharma": 1
+              }
+            },
+            {
+              "label": "撮合交易额 × 佣金率，不承担主要库存风险",
+              "scores": {
+                "platform": 4,
+                "distribution": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "dt-workingcapital",
+          "text": "哪项营运资本最需要单独建模？",
+          "purpose": "现金转换",
+          "options": [
+            {
+              "label": "库存周转、存货跌价与采购返利",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "应收账款账期、坏账和客户信用",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "应付账款与供应商信用形成的资金占用",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "营运资本持续失控并依赖短期融资",
+              "scores": {
+                "distressed": 3,
+                "distribution": 2
+              },
+              "overlayScores": {
+                "high_leverage": 3,
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "dt-moat",
+          "text": "分销商的竞争优势最可能来自哪里？",
+          "purpose": "竞争壁垒",
+          "options": [
+            {
+              "label": "仓配网络、客户密度和履约效率",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "上游采购规模、独家品种或供应商关系",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "牌照、合规能力和医院/药店终端覆盖",
+              "scores": {
+                "distribution": 5
+              },
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "数字化撮合与交易网络效应",
+              "scores": {
+                "platform": 4,
+                "distribution": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "dt-margin",
+          "text": "利润率与风险应采用怎样的基准？",
+          "purpose": "利润中枢",
+          "options": [
+            {
+              "label": "低毛利高周转，按品类与客户组合预测",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "增值服务占比提升，费率和利润率可改善",
+              "scores": {
+                "distribution": 4,
+                "stable": 2
+              }
+            },
+            {
+              "label": "集采、两票制或终端回款变化压缩价差",
+              "scores": {
+                "distribution": 5
+              },
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "商品价格波动导致库存损益明显",
+              "scores": {
+                "distribution": 3,
+                "cyclical": 3
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "dt-anchor",
+          "text": "哪种估值框架最能解释分销价值？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "营运资本驱动DCF + EV/EBITDA/P/E",
+              "scores": {
+                "distribution": 5
+              }
+            },
+            {
+              "label": "按正常化周转率和价差进行DCF",
+              "scores": {
+                "distribution": 5,
+                "stable": 2
+              }
+            },
+            {
+              "label": "分销与零售/工业分部SOTP",
+              "scores": {
+                "distribution": 4,
+                "holding": 2
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "轻资产撮合平台GMV驱动DCF",
+              "scores": {
+                "platform": 4,
+                "distribution": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "educationservices": {
+      "id": "educationservices",
+      "label": "教育与专业服务",
+      "candidates": [
+        "educationservices",
+        "stable",
+        "retail",
+        "saas"
+      ],
+      "questions": [
+        {
+          "id": "es-unit",
+          "text": "哪种经营单元最适合自下而上预测？",
+          "purpose": "经营单元",
+          "options": [
+            {
+              "label": "学员数 × 学费 × 续费率/升学率",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "校区/座位 × 利用率 × 单位收费",
+              "scores": {
+                "educationservices": 5,
+                "retail": 2
+              }
+            },
+            {
+              "label": "专业人员数 × 利用率 × 小时费率",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "订阅席位 × 客单价 × 留存率",
+              "scores": {
+                "saas": 4,
+                "educationservices": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "es-capacity",
+          "text": "增长最主要受什么供给约束？",
+          "purpose": "产能与人才",
+          "options": [
+            {
+              "label": "招生获客、教师供给与校区容量",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "专业人员招聘、晋升杠杆和可计费工时",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "课程内容/IP和线上交付能力",
+              "scores": {
+                "educationservices": 4,
+                "saas": 2
+              }
+            },
+            {
+              "label": "并购整合形成多业务分部",
+              "scores": {
+                "educationservices": 3,
+                "holding": 2
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "es-economics",
+          "text": "哪组指标最能判断单位经济是否成立？",
+          "purpose": "单位经济",
+          "options": [
+            {
+              "label": "获客成本、续费率、班容和教师成本",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "利用率、计费率、人员杠杆和客户集中度",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "内容投入、毛利率和净收入留存",
+              "scores": {
+                "educationservices": 4,
+                "saas": 2
+              }
+            },
+            {
+              "label": "成熟校区/团队现金回收期",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "es-risk",
+          "text": "哪项风险最可能改变长期价值？",
+          "purpose": "风险边界",
+          "options": [
+            {
+              "label": "办学许可、收费、课程或招生监管变化",
+              "scores": {
+                "educationservices": 4
+              },
+              "overlayScores": {
+                "regulated": 3
+              }
+            },
+            {
+              "label": "核心教师/专业人员流失和声誉损害",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "招生或项目签约低于维持产能所需水平",
+              "scores": {
+                "educationservices": 4,
+                "distressed": 1
+              }
+            },
+            {
+              "label": "尚未形成稳定收入且持续融资扩张",
+              "scores": {
+                "educationservices": 2,
+                "distressed": 1
+              },
+              "overlayScores": {
+                "pre_revenue": 2,
+                "dilution_risk": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "es-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "学员/校区驱动DCF + P/E",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "人员与工时驱动DCF + EV/EBITDA",
+              "scores": {
+                "educationservices": 5
+              }
+            },
+            {
+              "label": "订阅业务DCF + EV/Revenue",
+              "scores": {
+                "saas": 4,
+                "educationservices": 2
+              }
+            },
+            {
+              "label": "多品牌/多服务线SOTP",
+              "scores": {
+                "educationservices": 4,
+                "holding": 2
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "logisticsinfra": {
+      "id": "logisticsinfra",
+      "label": "物流、铁路与收费公路",
+      "candidates": [
+        "logisticsinfra",
+        "stable",
+        "utility",
+        "shipping"
+      ],
+      "questions": [
+        {
+          "id": "li-unit",
+          "text": "哪种业务量单位最能连接收入？",
+          "purpose": "运输与网络单位",
+          "options": [
+            {
+              "label": "包裹/票数 × 单票收入 × 市场份额",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "吨公里/货运量 × 单位运价",
+              "scores": {
+                "logisticsinfra": 5,
+                "shipping": 2
+              }
+            },
+            {
+              "label": "车流量 × 车型结构 × 单车通行费",
+              "scores": {
+                "logisticsinfra": 5,
+                "utility": 2
+              }
+            },
+            {
+              "label": "线路里程/班次 × 客货运量 × 票价",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "li-network",
+          "text": "网络效应或资产瓶颈体现在哪里？",
+          "purpose": "网络质量",
+          "options": [
+            {
+              "label": "分拨密度、线路装载率和末端履约成本",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "枢纽、仓储、专线与客户合同形成网络壁垒",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "稀缺路产/路权、剩余收费期和区域经济",
+              "scores": {
+                "logisticsinfra": 5
+              },
+              "overlayScores": {
+                "regulated": 2,
+                "project_financed": 2
+              }
+            },
+            {
+              "label": "网络同质化，竞争主要依赖价格",
+              "scores": {
+                "logisticsinfra": 3,
+                "cyclical": 2
+              },
+              "overlayScores": {
+                "cyclical": 1
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "li-capital",
+          "text": "资本开支和债务应如何进入模型？",
+          "purpose": "资本结构",
+          "options": [
+            {
+              "label": "轻资产网络，重点预测营运资本与自动化投入",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "重资产车队/仓储，需预测维护与扩张资本开支",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "单路产/线路项目融资，按项目现金流偿债",
+              "scores": {
+                "logisticsinfra": 5
+              },
+              "overlayScores": {
+                "project_financed": 4,
+                "high_leverage": 1
+              }
+            },
+            {
+              "label": "高杠杆且自由现金流无法覆盖到期债务",
+              "scores": {
+                "distressed": 3,
+                "logisticsinfra": 2
+              },
+              "overlayScores": {
+                "high_leverage": 4,
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "li-price",
+          "text": "价格与回报由什么机制决定？",
+          "purpose": "定价机制",
+          "options": [
+            {
+              "label": "市场化单票/吨公里价格和竞争格局",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "长期合同费率与燃油附加费联动",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "通行费、票价或准许回报受监管",
+              "scores": {
+                "logisticsinfra": 5,
+                "utility": 2
+              },
+              "overlayScores": {
+                "regulated": 4
+              }
+            },
+            {
+              "label": "运价显著偏离中周期供需水平",
+              "scores": {
+                "shipping": 3,
+                "logisticsinfra": 2
+              },
+              "overlayScores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "li-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "件量/吨公里驱动DCF + EV/EBITDA",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "收费期项目DCF + P/B或EV/EBITDA交叉验证",
+              "scores": {
+                "logisticsinfra": 5
+              },
+              "overlayScores": {
+                "project_financed": 3,
+                "regulated": 2
+              }
+            },
+            {
+              "label": "网络资产SOTP + FCFF DCF",
+              "scores": {
+                "logisticsinfra": 5,
+                "holding": 1
+              },
+              "overlayScores": {
+                "conglomerate": 1
+              }
+            },
+            {
+              "label": "中周期运价与资产NAV",
+              "scores": {
+                "shipping": 3,
+                "logisticsinfra": 2
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "fintech": {
+      "id": "fintech",
+      "label": "支付、金融科技与特色金融",
+      "candidates": [
+        "fintech",
+        "platform",
+        "broker",
+        "bank"
+      ],
+      "questions": [
+        {
+          "id": "ft-engine",
+          "text": "核心收入引擎是什么？",
+          "purpose": "金融科技分流",
+          "options": [
+            {
+              "label": "支付交易额 × 综合变现率",
+              "scores": {
+                "fintech": 5,
+                "platform": 2
+              }
+            },
+            {
+              "label": "贷款/融资余额 × 净利差 - 信用成本",
+              "scores": {
+                "fintech": 5,
+                "bank": 2
+              },
+              "overlayScores": {
+                "high_leverage": 1
+              }
+            },
+            {
+              "label": "交易量/数据量 × 佣金或服务费率",
+              "scores": {
+                "fintech": 5,
+                "broker": 2
+              }
+            },
+            {
+              "label": "租赁、担保、保理或多种特色金融并存",
+              "scores": {
+                "fintech": 5,
+                "holding": 1
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ft-unit",
+          "text": "哪组KPI最能连接收入与现金流？",
+          "purpose": "核心KPI",
+          "options": [
+            {
+              "label": "TPV、活跃商户、支付笔数和净费率",
+              "scores": {
+                "fintech": 5,
+                "platform": 2
+              }
+            },
+            {
+              "label": "资产余额、获客成本、逾期率、损失率和资金成本",
+              "scores": {
+                "fintech": 5,
+                "bank": 2
+              }
+            },
+            {
+              "label": "活跃账户、交易频次、托管资产和单位费率",
+              "scores": {
+                "fintech": 5,
+                "broker": 2
+              }
+            },
+            {
+              "label": "各分部资产、收益率与资本占用分别预测",
+              "scores": {
+                "fintech": 4,
+                "holding": 2
+              },
+              "overlayScores": {
+                "conglomerate": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ft-regulation",
+          "text": "哪类监管约束最影响可持续回报？",
+          "purpose": "监管与资本",
+          "options": [
+            {
+              "label": "支付牌照、备付金、数据和反洗钱要求",
+              "scores": {
+                "fintech": 5
+              },
+              "overlayScores": {
+                "regulated": 4
+              }
+            },
+            {
+              "label": "资本充足、杠杆、联合贷和信用风险规则",
+              "scores": {
+                "fintech": 5,
+                "bank": 1
+              },
+              "overlayScores": {
+                "regulated": 4,
+                "high_leverage": 2
+              }
+            },
+            {
+              "label": "证券/交易牌照、客户资产隔离和净资本",
+              "scores": {
+                "fintech": 5,
+                "broker": 1
+              },
+              "overlayScores": {
+                "regulated": 4
+              }
+            },
+            {
+              "label": "监管边界尚不清晰，商业模式可能调整",
+              "scores": {
+                "fintech": 4
+              },
+              "overlayScores": {
+                "regulated": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ft-risk",
+          "text": "哪项风险最可能使估值假设失效？",
+          "purpose": "风险边界",
+          "options": [
+            {
+              "label": "费率下行、欺诈损失或商户流失",
+              "scores": {
+                "fintech": 5
+              }
+            },
+            {
+              "label": "信用损失、资金成本或表外风险被低估",
+              "scores": {
+                "fintech": 5,
+                "distressed": 1
+              },
+              "overlayScores": {
+                "high_leverage": 3
+              }
+            },
+            {
+              "label": "交易活跃度、数据权限或客户资产下降",
+              "scores": {
+                "fintech": 5,
+                "broker": 1
+              }
+            },
+            {
+              "label": "持续亏损且需要股权融资维持扩张",
+              "scores": {
+                "fintech": 3,
+                "distressed": 1
+              },
+              "overlayScores": {
+                "pre_revenue": 2,
+                "dilution_risk": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ft-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "TPV驱动DCF + EV/Revenue/P/E",
+              "scores": {
+                "fintech": 5,
+                "platform": 2
+              }
+            },
+            {
+              "label": "P/B-ROE/FCFE + 信用损失情景",
+              "scores": {
+                "fintech": 5,
+                "bank": 2
+              },
+              "overlayScores": {
+                "high_leverage": 1
+              }
+            },
+            {
+              "label": "交易账户驱动DCF + P/E",
+              "scores": {
+                "fintech": 5,
+                "broker": 2
+              }
+            },
+            {
+              "label": "支付、信贷、交易等分部SOTP",
+              "scores": {
+                "fintech": 5,
+                "holding": 2
+              },
+              "overlayScores": {
+                "conglomerate": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "defense": {
+      "id": "defense",
+      "label": "航空航天与国防",
+      "candidates": [
+        "defense",
+        "engineering",
+        "hardware",
+        "cyclical"
+      ],
+      "questions": [
+        {
+          "id": "df-program",
+          "text": "收入预测应以什么为核心单元？",
+          "purpose": "项目与产品",
+          "options": [
+            {
+              "label": "型号/项目列装量 × 单价 × 交付节奏",
+              "scores": {
+                "defense": 5,
+                "engineering": 2
+              }
+            },
+            {
+              "label": "在手订单 × 转化率 × 验收节点",
+              "scores": {
+                "defense": 5,
+                "engineering": 3
+              }
+            },
+            {
+              "label": "军工电子/零部件出货 × 单价 × 配套份额",
+              "scores": {
+                "defense": 5,
+                "hardware": 2
+              }
+            },
+            {
+              "label": "维修、保障和升级服务合同",
+              "scores": {
+                "defense": 5,
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "df-cycle",
+          "text": "型号研制与放量周期如何影响预测？",
+          "purpose": "生命周期",
+          "options": [
+            {
+              "label": "研制定型后进入批量列装，收入呈阶梯式释放",
+              "scores": {
+                "defense": 5
+              }
+            },
+            {
+              "label": "处于预研/试制阶段，收入里程碑仍不确定",
+              "scores": {
+                "defense": 4
+              },
+              "overlayScores": {
+                "pre_revenue": 3,
+                "dilution_risk": 1
+              }
+            },
+            {
+              "label": "成熟型号稳定交付，并依赖升级和维护",
+              "scores": {
+                "defense": 5,
+                "stable": 2
+              }
+            },
+            {
+              "label": "军费与采购周期造成订单波动",
+              "scores": {
+                "defense": 4,
+                "cyclical": 2
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "df-economics",
+          "text": "哪组指标决定项目盈利和现金转换？",
+          "purpose": "项目经济",
+          "options": [
+            {
+              "label": "订单质量、成本曲线、良率和批量效应",
+              "scores": {
+                "defense": 5
+              }
+            },
+            {
+              "label": "合同负债、应收、存货和验收回款周期",
+              "scores": {
+                "defense": 5,
+                "engineering": 2
+              }
+            },
+            {
+              "label": "研发费用、资本化政策和型号共用平台",
+              "scores": {
+                "defense": 5,
+                "hardware": 1
+              }
+            },
+            {
+              "label": "客户预付款覆盖研制与生产投入",
+              "scores": {
+                "defense": 4
+              },
+              "overlayScores": {
+                "project_financed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "df-risk",
+          "text": "哪项风险最可能使订单价值无法兑现？",
+          "purpose": "风险边界",
+          "options": [
+            {
+              "label": "型号延迟、验收不通过或采购计划调整",
+              "scores": {
+                "defense": 5
+              }
+            },
+            {
+              "label": "单一客户/项目集中与价格审定变化",
+              "scores": {
+                "defense": 5
+              },
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "关键器件、资质或供应链受限",
+              "scores": {
+                "defense": 5,
+                "hardware": 1
+              }
+            },
+            {
+              "label": "垫资和应收累积造成融资压力",
+              "scores": {
+                "defense": 3,
+                "distressed": 1
+              },
+              "overlayScores": {
+                "high_leverage": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "df-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "订单/型号驱动DCF + EV/EBITDA/P/E",
+              "scores": {
+                "defense": 5
+              }
+            },
+            {
+              "label": "按航空、电子、船舶等分部SOTP",
+              "scores": {
+                "defense": 5,
+                "holding": 1
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "成熟交付期P/E + 现金流交叉验证",
+              "scores": {
+                "defense": 5,
+                "stable": 1
+              }
+            },
+            {
+              "label": "预研项目概率加权价值 + 净现金",
+              "scores": {
+                "defense": 5
+              },
+              "overlayScores": {
+                "pre_revenue": 3,
+                "dilution_risk": 1
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "processmaterials": {
+      "id": "processmaterials",
+      "label": "化工与流程材料",
+      "candidates": [
+        "processmaterials",
+        "cyclical",
+        "brand",
+        "engineering"
+      ],
+      "questions": [
+        {
+          "id": "pm-unit",
+          "text": "哪种产销单位最能解释收入和利润？",
+          "purpose": "产能与价差",
+          "options": [
+            {
+              "label": "产能 × 开工率 × 产品价格 - 原料成本",
+              "scores": {
+                "processmaterials": 5,
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "产品销量 × 单位加工费/价差",
+              "scores": {
+                "processmaterials": 5
+              }
+            },
+            {
+              "label": "特种材料销量 × ASP × 产品组合",
+              "scores": {
+                "processmaterials": 5,
+                "brand": 2
+              }
+            },
+            {
+              "label": "工程材料项目量 × 单位用量 × 价格",
+              "scores": {
+                "processmaterials": 5,
+                "engineering": 1
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "pm-position",
+          "text": "企业在成本曲线和产品结构中处于什么位置？",
+          "purpose": "竞争位置",
+          "options": [
+            {
+              "label": "上游资源/能源优势形成低成本曲线",
+              "scores": {
+                "processmaterials": 5,
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "工艺、配方、认证和客户黏性形成特种材料溢价",
+              "scores": {
+                "processmaterials": 5,
+                "brand": 2
+              }
+            },
+            {
+              "label": "同质化产品占比高，盈利取决于行业供需",
+              "scores": {
+                "processmaterials": 4,
+                "cyclical": 4
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "产品组合多元，需要按材料链条分部预测",
+              "scores": {
+                "processmaterials": 4,
+                "holding": 1
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "pm-capital",
+          "text": "资本开支和投产节奏应如何建模？",
+          "purpose": "资本强度",
+          "options": [
+            {
+              "label": "按产线建设、爬坡和维护资本开支逐年预测",
+              "scores": {
+                "processmaterials": 5
+              }
+            },
+            {
+              "label": "重大一体化项目应单项目评估投资回报",
+              "scores": {
+                "processmaterials": 5
+              },
+              "overlayScores": {
+                "project_financed": 3
+              }
+            },
+            {
+              "label": "轻资产配方/加工，重点预测研发和营运资本",
+              "scores": {
+                "processmaterials": 5,
+                "brand": 1
+              }
+            },
+            {
+              "label": "扩产依赖高杠杆且现金覆盖不足",
+              "scores": {
+                "processmaterials": 2,
+                "distressed": 2
+              },
+              "overlayScores": {
+                "high_leverage": 4,
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "pm-cycle",
+          "text": "盈利预测应采用怎样的价格和利润率基准？",
+          "purpose": "周期正常化",
+          "options": [
+            {
+              "label": "使用中周期产品价差、开工率和原料价格",
+              "scores": {
+                "processmaterials": 5,
+                "cyclical": 4
+              },
+              "overlayScores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "分产品使用供需曲线和边际成本定价",
+              "scores": {
+                "processmaterials": 5,
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "高附加值产品按渗透率和结构升级预测",
+              "scores": {
+                "processmaterials": 5,
+                "brand": 2
+              }
+            },
+            {
+              "label": "环保、能耗或产能政策决定供给边界",
+              "scores": {
+                "processmaterials": 5
+              },
+              "overlayScores": {
+                "regulated": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "pm-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "中周期EV/EBITDA + 周期化DCF",
+              "scores": {
+                "processmaterials": 5,
+                "cyclical": 3
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "分产品价差DCF + 重置成本交叉验证",
+              "scores": {
+                "processmaterials": 5
+              }
+            },
+            {
+              "label": "特种材料产品DCF + P/E",
+              "scores": {
+                "processmaterials": 5,
+                "brand": 2
+              }
+            },
+            {
+              "label": "多材料/项目SOTP",
+              "scores": {
+                "processmaterials": 5,
+                "holding": 1
+              },
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "midstreamrefining": {
+      "id": "midstreamrefining",
+      "label": "炼化、贸易与中游",
+      "candidates": [
+        "midstreamrefining",
+        "cyclical",
+        "oilgas",
+        "distribution"
+      ],
+      "questions": [
+        {
+          "id": "mr-engine",
+          "text": "核心利润最主要来自哪种业务机制？",
+          "purpose": "业务分流",
+          "options": [
+            {
+              "label": "原油加工量 × 综合炼化价差",
+              "scores": {
+                "midstreamrefining": 5,
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "管输/仓储量 × 单位费率",
+              "scores": {
+                "midstreamrefining": 5,
+                "stable": 2
+              }
+            },
+            {
+              "label": "贸易量 × 单位毛利，并管理库存和敞口",
+              "scores": {
+                "midstreamrefining": 5,
+                "distribution": 2
+              }
+            },
+            {
+              "label": "化工产品产能 × 开工率 × 产品价差",
+              "scores": {
+                "midstreamrefining": 4,
+                "processmaterials": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "mr-spread",
+          "text": "价格与价差应采用怎样的预测基准？",
+          "purpose": "价差中枢",
+          "options": [
+            {
+              "label": "按原油篮子、成品油和化工品分别建立中周期裂解价差",
+              "scores": {
+                "midstreamrefining": 5,
+                "cyclical": 3
+              },
+              "overlayScores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "费率受合同或监管约束，按吞吐量和通胀调整",
+              "scores": {
+                "midstreamrefining": 5,
+                "stable": 2
+              },
+              "overlayScores": {
+                "regulated": 3
+              }
+            },
+            {
+              "label": "贸易利润使用正常化单位毛利并限制方向性敞口",
+              "scores": {
+                "midstreamrefining": 5,
+                "distribution": 2
+              }
+            },
+            {
+              "label": "使用当前高景气价差外推",
+              "scores": {
+                "cyclical": 2
+              },
+              "note": "外推现货价差容易高估跨周期价值",
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "mr-capital",
+          "text": "资本开支和资产结构如何影响价值？",
+          "purpose": "资本强度",
+          "options": [
+            {
+              "label": "检修周期、环保升级和维持资本开支",
+              "scores": {
+                "midstreamrefining": 5
+              }
+            },
+            {
+              "label": "大型炼化/管网项目按项目融资和投产爬坡建模",
+              "scores": {
+                "midstreamrefining": 5
+              },
+              "overlayScores": {
+                "project_financed": 4,
+                "high_leverage": 1
+              }
+            },
+            {
+              "label": "贸易业务轻资产但占用大量营运资金和授信",
+              "scores": {
+                "midstreamrefining": 5,
+                "distribution": 2
+              },
+              "overlayScores": {
+                "high_leverage": 2
+              }
+            },
+            {
+              "label": "债务与项目现金流错配，存在再融资风险",
+              "scores": {
+                "midstreamrefining": 2,
+                "distressed": 2
+              },
+              "overlayScores": {
+                "high_leverage": 4,
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "mr-risk",
+          "text": "哪项风险最可能令盈利和现金流偏离？",
+          "purpose": "风险边界",
+          "options": [
+            {
+              "label": "油价、裂解价差和库存损益",
+              "scores": {
+                "midstreamrefining": 5,
+                "cyclical": 2
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "检修、装置事故、开工率和产品收率",
+              "scores": {
+                "midstreamrefining": 5
+              }
+            },
+            {
+              "label": "价格管制、管输费率或成品油机制变化",
+              "scores": {
+                "midstreamrefining": 5
+              },
+              "overlayScores": {
+                "regulated": 3
+              }
+            },
+            {
+              "label": "贸易对手方、信用和未对冲敞口",
+              "scores": {
+                "midstreamrefining": 5,
+                "distribution": 1
+              },
+              "overlayScores": {
+                "high_leverage": 1
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "mr-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "中周期炼化价差DCF + EV/EBITDA",
+              "scores": {
+                "midstreamrefining": 5,
+                "cyclical": 2
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "管网/仓储稳定现金流DCF + EV/EBITDA",
+              "scores": {
+                "midstreamrefining": 5,
+                "stable": 2
+              }
+            },
+            {
+              "label": "炼化、化工、中游和贸易分部SOTP",
+              "scores": {
+                "midstreamrefining": 5,
+                "holding": 1
+              },
+              "overlayScores": {
+                "conglomerate": 3
+              }
+            },
+            {
+              "label": "项目NAV + 运营倍数交叉验证",
+              "scores": {
+                "midstreamrefining": 5
+              },
+              "overlayScores": {
+                "project_financed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "digital": {
+      "id": "digital",
+      "label": "数字平台、软件与内容",
+      "candidates": [
+        "saas",
+        "platform",
+        "media"
+      ],
+      "questions": [
+        {
+          "id": "di-revenue",
+          "text": "数字业务的主要收费模式是什么？",
+          "purpose": "收入模式",
+          "options": [
+            {
+              "label": "订阅席位或ARR",
+              "scores": {
+                "saas": 5
+              }
+            },
+            {
+              "label": "交易佣金、抽成或支付费率",
+              "scores": {
+                "platform": 5
+              }
+            },
+            {
+              "label": "广告、内容发行或游戏流水",
+              "scores": {
+                "media": 5
+              }
+            },
+            {
+              "label": "多种模式并存，需要分部估值",
+              "scores": {
+                "media": 2,
+                "platform": 2,
+                "saas": 2,
+                "holding": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "di-kpi",
+          "text": "哪个用户指标最能解释收入？",
+          "purpose": "核心KPI",
+          "options": [
+            {
+              "label": "ARR、续费率、净收入留存",
+              "scores": {
+                "saas": 5
+              }
+            },
+            {
+              "label": "GMV、活跃买卖双方、抽佣率",
+              "scores": {
+                "platform": 5
+              }
+            },
+            {
+              "label": "MAU、ARPU、付费率和内容流水",
+              "scores": {
+                "media": 5
+              }
+            },
+            {
+              "label": "用户指标不能直接连接收入",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "di-economics",
+          "text": "规模扩大后利润率如何变化？",
+          "purpose": "单位经济",
+          "options": [
+            {
+              "label": "高毛利，销售效率决定经营杠杆",
+              "scores": {
+                "saas": 4
+              }
+            },
+            {
+              "label": "网络效应增强，履约/补贴决定利润",
+              "scores": {
+                "platform": 4
+              }
+            },
+            {
+              "label": "内容投入和爆款周期导致利润波动",
+              "scores": {
+                "media": 4
+              }
+            },
+            {
+              "label": "持续亏损且现金跑道承压",
+              "scores": {
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "di-capital",
+          "text": "主要再投资体现在哪里？",
+          "purpose": "再投资结构",
+          "options": [
+            {
+              "label": "研发和销售获客",
+              "scores": {
+                "saas": 4
+              }
+            },
+            {
+              "label": "生态补贴、履约网络和支付基础设施",
+              "scores": {
+                "platform": 4
+              }
+            },
+            {
+              "label": "内容版权、制作和发行",
+              "scores": {
+                "media": 4
+              }
+            },
+            {
+              "label": "重资产数据中心和网络",
+              "scores": {
+                "telecom": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "di-anchor",
+          "text": "哪种估值框架最能解释当前阶段？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "订阅DCF + EV/Revenue",
+              "scores": {
+                "saas": 5
+              }
+            },
+            {
+              "label": "GMV驱动DCF + EV/Revenue",
+              "scores": {
+                "platform": 5
+              }
+            },
+            {
+              "label": "分部SOTP + FCFF DCF",
+              "scores": {
+                "media": 5
+              }
+            },
+            {
+              "label": "成熟FCFF DCF + P/E",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "technology_manufacturing": {
+      "id": "technology_manufacturing",
+      "label": "科技制造与汽车",
+      "candidates": [
+        "semiconductor",
+        "hardware",
+        "auto"
+      ],
+      "questions": [
+        {
+          "id": "tm-product",
+          "text": "预测应从哪一类产品单位开始？",
+          "purpose": "产品结构",
+          "options": [
+            {
+              "label": "晶圆/芯片出货、ASP和产能",
+              "scores": {
+                "semiconductor": 5
+              }
+            },
+            {
+              "label": "整机/零部件出货、ASP和BOM",
+              "scores": {
+                "hardware": 5
+              }
+            },
+            {
+              "label": "车型销量、ASP和单车毛利",
+              "scores": {
+                "auto": 5
+              }
+            },
+            {
+              "label": "项目订单与交付",
+              "scores": {
+                "engineering": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tm-cycle",
+          "text": "周期性主要来自哪里？",
+          "purpose": "周期判断",
+          "options": [
+            {
+              "label": "库存周期、资本开支和制程迭代",
+              "scores": {
+                "semiconductor": 5
+              }
+            },
+            {
+              "label": "消费电子换机和客户产品周期",
+              "scores": {
+                "hardware": 4
+              }
+            },
+            {
+              "label": "车型周期、补贴和价格竞争",
+              "scores": {
+                "auto": 4
+              }
+            },
+            {
+              "label": "周期性较弱",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tm-moat",
+          "text": "竞争优势最主要来自什么？",
+          "purpose": "竞争壁垒",
+          "options": [
+            {
+              "label": "工艺、良率、IP和先进制程",
+              "scores": {
+                "semiconductor": 5
+              }
+            },
+            {
+              "label": "供应链、客户认证和产品组合",
+              "scores": {
+                "hardware": 4
+              }
+            },
+            {
+              "label": "品牌、平台、软件和规模制造",
+              "scores": {
+                "auto": 4
+              }
+            },
+            {
+              "label": "没有稳定壁垒，主要取决于价格",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tm-capital",
+          "text": "资本开支和营运资本压力如何？",
+          "purpose": "资本强度",
+          "options": [
+            {
+              "label": "晶圆厂/设备投入巨大，需做中周期DCF",
+              "scores": {
+                "semiconductor": 5
+              }
+            },
+            {
+              "label": "外包制造为主，库存和应收更重要",
+              "scores": {
+                "hardware": 4
+              }
+            },
+            {
+              "label": "产线与研发投入高，新能源业务需分部",
+              "scores": {
+                "auto": 4
+              }
+            },
+            {
+              "label": "现金和债务已构成约束",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tm-anchor",
+          "text": "应采用哪一种主估值框架？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "周期化DCF + EV/EBITDA",
+              "scores": {
+                "semiconductor": 5
+              }
+            },
+            {
+              "label": "产品驱动DCF + P/E",
+              "scores": {
+                "hardware": 5
+              }
+            },
+            {
+              "label": "产品/SOTP DCF + EV/EBITDA",
+              "scores": {
+                "auto": 5
+              }
+            },
+            {
+              "label": "中周期EV/EBITDA",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "industrial_project": {
+      "id": "industrial_project",
+      "label": "周期制造与工程项目",
+      "candidates": [
+        "cyclical",
+        "engineering"
+      ],
+      "questions": [
+        {
+          "id": "ip-revenue",
+          "text": "收入预测更依赖产量还是项目转化？",
+          "purpose": "收入结构",
+          "options": [
+            {
+              "label": "产能 × 开工率 × 产品价格",
+              "scores": {
+                "cyclical": 5
+              }
+            },
+            {
+              "label": "订单 × 转化率 × 项目进度",
+              "scores": {
+                "engineering": 5
+              }
+            },
+            {
+              "label": "稳定销量与客户合同",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "受监管资产基数",
+              "scores": {
+                "utility": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ip-margin",
+          "text": "利润率波动最主要来自哪里？",
+          "purpose": "利润中枢",
+          "options": [
+            {
+              "label": "原材料、产品价差和开工率",
+              "scores": {
+                "cyclical": 5
+              }
+            },
+            {
+              "label": "项目结构、成本控制和回款",
+              "scores": {
+                "engineering": 5
+              }
+            },
+            {
+              "label": "规模效应，波动较小",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "债务和减值风险",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ip-balance",
+          "text": "资产负债表的关键风险是什么？",
+          "purpose": "现金流质量",
+          "options": [
+            {
+              "label": "库存和固定资产周期",
+              "scores": {
+                "cyclical": 4
+              }
+            },
+            {
+              "label": "合同资产、应收和项目垫资",
+              "scores": {
+                "engineering": 5
+              }
+            },
+            {
+              "label": "流动性充足",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "债务集中到期",
+              "scores": {
+                "distressed": 4
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ip-normalize",
+          "text": "是否需要使用中周期假设？",
+          "purpose": "情景设计",
+          "options": [
+            {
+              "label": "需要用中周期价格和利润率",
+              "scores": {
+                "cyclical": 5
+              }
+            },
+            {
+              "label": "应按项目订单和交付节奏逐年预测",
+              "scores": {
+                "engineering": 5
+              }
+            },
+            {
+              "label": "盈利中枢稳定",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "需要重组/清算情景",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ip-anchor",
+          "text": "哪种估值锚最有解释力？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "中周期EV/EBITDA + 周期化DCF",
+              "scores": {
+                "cyclical": 5
+              }
+            },
+            {
+              "label": "订单驱动DCF + EV/EBITDA",
+              "scores": {
+                "engineering": 5
+              }
+            },
+            {
+              "label": "FCFF DCF + P/E",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "重置价值/清算价值",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "transportation": {
+      "id": "transportation",
+      "label": "航空与航运",
+      "candidates": [
+        "airline",
+        "shipping"
+      ],
+      "questions": [
+        {
+          "id": "tr-unit",
+          "text": "运输业务的核心预测单位是什么？",
+          "purpose": "运力单位",
+          "options": [
+            {
+              "label": "ASK/RPK、客座率和票价",
+              "scores": {
+                "airline": 5
+              }
+            },
+            {
+              "label": "可用运力、运价和船队天数",
+              "scores": {
+                "shipping": 5
+              }
+            },
+            {
+              "label": "港口吞吐量或物流件量",
+              "scores": {
+                "shipping": 3,
+                "stable": 1
+              }
+            },
+            {
+              "label": "监管资产基数",
+              "scores": {
+                "utility": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tr-cycle",
+          "text": "周期波动最主要来自哪里？",
+          "purpose": "周期判断",
+          "options": [
+            {
+              "label": "油价、汇率、票价和客座率",
+              "scores": {
+                "airline": 5
+              }
+            },
+            {
+              "label": "供需、运价指数和船队交付",
+              "scores": {
+                "shipping": 5
+              }
+            },
+            {
+              "label": "周期性较弱",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "流动性和租赁负债",
+              "scores": {
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tr-assets",
+          "text": "资产价值是否提供重要估值底线？",
+          "purpose": "资产价值",
+          "options": [
+            {
+              "label": "机队与租赁负债需要单独建模",
+              "scores": {
+                "airline": 4
+              }
+            },
+            {
+              "label": "船队二手价值和订单簿很重要",
+              "scores": {
+                "shipping": 5
+              }
+            },
+            {
+              "label": "资产价值不重要，主要看现金流",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "资产处置决定剩余价值",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tr-normalize",
+          "text": "盈利预测应采用怎样的基准？",
+          "purpose": "情景设计",
+          "options": [
+            {
+              "label": "正常化票价、油价和客座率",
+              "scores": {
+                "airline": 5
+              }
+            },
+            {
+              "label": "中周期运价和船队供给",
+              "scores": {
+                "shipping": 5
+              }
+            },
+            {
+              "label": "当前盈利可持续",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "需要压力和重组情景",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "tr-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "EV/EBITDAR + 机队DCF",
+              "scores": {
+                "airline": 5
+              }
+            },
+            {
+              "label": "NAV + 中周期EV/EBITDA",
+              "scores": {
+                "shipping": 5
+              }
+            },
+            {
+              "label": "FCFF DCF",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "清算NAV",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "regulated_infrastructure": {
+      "id": "regulated_infrastructure",
+      "label": "公用事业、项目能源与通信",
+      "candidates": [
+        "utility",
+        "renewable",
+        "telecom"
+      ],
+      "questions": [
+        {
+          "id": "ri-base",
+          "text": "价值增长主要来自哪种资产或用户基数？",
+          "purpose": "资产基数",
+          "options": [
+            {
+              "label": "受监管资产基数和准许回报",
+              "scores": {
+                "utility": 5
+              }
+            },
+            {
+              "label": "单个发电项目装机和利用小时",
+              "scores": {
+                "renewable": 5
+              }
+            },
+            {
+              "label": "用户/站址、ARPU和流失率",
+              "scores": {
+                "telecom": 5
+              }
+            },
+            {
+              "label": "普通项目订单",
+              "scores": {
+                "engineering": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ri-price",
+          "text": "价格或回报如何确定？",
+          "purpose": "定价机制",
+          "options": [
+            {
+              "label": "监管电价/气价/水价",
+              "scores": {
+                "utility": 5
+              },
+              "overlayScores": {
+                "regulated": 4
+              }
+            },
+            {
+              "label": "PPA、补贴和项目合同",
+              "scores": {
+                "renewable": 5
+              },
+              "overlayScores": {
+                "regulated": 2,
+                "project_financed": 2
+              }
+            },
+            {
+              "label": "套餐价格、竞争和监管共同决定",
+              "scores": {
+                "telecom": 4
+              },
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "市场化价格",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ri-capital",
+          "text": "资本开支应怎样进入估值？",
+          "purpose": "资本强度",
+          "options": [
+            {
+              "label": "持续维护和扩张资本开支",
+              "scores": {
+                "utility": 4
+              },
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "项目融资和单项目现金流",
+              "scores": {
+                "renewable": 5
+              },
+              "overlayScores": {
+                "project_financed": 4
+              }
+            },
+            {
+              "label": "频谱、网络和站址投资",
+              "scores": {
+                "telecom": 5
+              },
+              "overlayScores": {
+                "regulated": 1
+              }
+            },
+            {
+              "label": "资本开支较低",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ri-risk",
+          "text": "最关键的失效条件是什么？",
+          "purpose": "风险边界",
+          "options": [
+            {
+              "label": "准许回报或监管规则变化",
+              "scores": {
+                "utility": 5
+              }
+            },
+            {
+              "label": "补贴/PPA、并网和资源波动",
+              "scores": {
+                "renewable": 5
+              }
+            },
+            {
+              "label": "价格战、流失率和牌照变化",
+              "scores": {
+                "telecom": 5
+              }
+            },
+            {
+              "label": "债务再融资",
+              "scores": {
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ri-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "DDM/FCFE + 受监管资产回报",
+              "scores": {
+                "utility": 5
+              }
+            },
+            {
+              "label": "项目DCF + NAV",
+              "scores": {
+                "renewable": 5
+              }
+            },
+            {
+              "label": "FCFF DCF + EV/EBITDA",
+              "scores": {
+                "telecom": 5
+              }
+            },
+            {
+              "label": "普通FCFF DCF",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "financial": {
+      "id": "financial",
+      "label": "银行、保险、券商与资管",
+      "candidates": [
+        "bank",
+        "insurance",
+        "broker",
+        "assetmgmt"
+      ],
+      "questions": [
+        {
+          "id": "fi-engine",
+          "text": "金融公司的核心盈利引擎是什么？",
+          "purpose": "盈利模式",
+          "options": [
+            {
+              "label": "净息差、资产增长和信用成本",
+              "scores": {
+                "bank": 5
+              }
+            },
+            {
+              "label": "保费、承保利润和投资收益",
+              "scores": {
+                "insurance": 5
+              }
+            },
+            {
+              "label": "交易、投行、经纪和资本业务",
+              "scores": {
+                "broker": 5
+              }
+            },
+            {
+              "label": "AUM、管理费率和净流入",
+              "scores": {
+                "assetmgmt": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "fi-capital",
+          "text": "哪一类资本约束最重要？",
+          "purpose": "资本约束",
+          "options": [
+            {
+              "label": "核心一级资本和风险加权资产",
+              "scores": {
+                "bank": 5
+              },
+              "overlayScores": {
+                "regulated": 3,
+                "high_leverage": 1
+              }
+            },
+            {
+              "label": "偿付能力和准备金",
+              "scores": {
+                "insurance": 5
+              },
+              "overlayScores": {
+                "regulated": 3
+              }
+            },
+            {
+              "label": "净资本、杠杆和市场风险",
+              "scores": {
+                "broker": 5
+              },
+              "overlayScores": {
+                "regulated": 3,
+                "high_leverage": 1
+              }
+            },
+            {
+              "label": "资本约束较弱，主要看客户资产",
+              "scores": {
+                "assetmgmt": 5
+              },
+              "overlayScores": {
+                "regulated": 1
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "fi-kpi",
+          "text": "哪组KPI最适合做预测？",
+          "purpose": "核心KPI",
+          "options": [
+            {
+              "label": "生息资产、净息差、不良率、拨备",
+              "scores": {
+                "bank": 5
+              }
+            },
+            {
+              "label": "新业务价值、综合成本率、续期率",
+              "scores": {
+                "insurance": 5
+              }
+            },
+            {
+              "label": "成交额、佣金率、投行业务量",
+              "scores": {
+                "broker": 5
+              }
+            },
+            {
+              "label": "期初AUM、净流入、市场表现、费率",
+              "scores": {
+                "assetmgmt": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "fi-risk",
+          "text": "估值最容易在哪种情况下失效？",
+          "purpose": "失效条件",
+          "options": [
+            {
+              "label": "信用成本和资本缺口被低估",
+              "scores": {
+                "bank": 5
+              }
+            },
+            {
+              "label": "准备金、利率敏感性或承保假设错误",
+              "scores": {
+                "insurance": 5
+              }
+            },
+            {
+              "label": "市场成交、风险敞口和自营波动",
+              "scores": {
+                "broker": 5
+              }
+            },
+            {
+              "label": "赎回、业绩费和客户集中度",
+              "scores": {
+                "assetmgmt": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "fi-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "P/B-ROE + DDM/FCFE",
+              "scores": {
+                "bank": 5
+              }
+            },
+            {
+              "label": "P/EV + DDM",
+              "scores": {
+                "insurance": 5
+              }
+            },
+            {
+              "label": "分部P/E + P/B",
+              "scores": {
+                "broker": 5
+              }
+            },
+            {
+              "label": "AUM驱动DCF + P/E",
+              "scores": {
+                "assetmgmt": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "real_assets": {
+      "id": "real_assets",
+      "label": "房地产、经营性物业与控股集团",
+      "candidates": [
+        "developer",
+        "reit",
+        "holding"
+      ],
+      "questions": [
+        {
+          "id": "ra-source",
+          "text": "价值主要来自哪类资产？",
+          "purpose": "资产类型",
+          "options": [
+            {
+              "label": "土地储备、在建和待售项目",
+              "scores": {
+                "developer": 5
+              }
+            },
+            {
+              "label": "可出租物业和稳定租金",
+              "scores": {
+                "reit": 5
+              }
+            },
+            {
+              "label": "多个上市/非上市股权分部",
+              "scores": {
+                "holding": 5
+              }
+            },
+            {
+              "label": "单一经营业务现金流",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ra-forecast",
+          "text": "核心预测结构是什么？",
+          "purpose": "预测单位",
+          "options": [
+            {
+              "label": "可售货值 × 售价 × 去化率",
+              "scores": {
+                "developer": 5
+              }
+            },
+            {
+              "label": "可租面积 × 出租率 × 单位租金",
+              "scores": {
+                "reit": 5
+              }
+            },
+            {
+              "label": "各分部独立预测后汇总",
+              "scores": {
+                "holding": 5
+              }
+            },
+            {
+              "label": "普通收入利润预测",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ra-debt",
+          "text": "债务和资本承诺应如何处理？",
+          "purpose": "资本结构",
+          "options": [
+            {
+              "label": "项目层和公司层债务、预售资金",
+              "scores": {
+                "developer": 5
+              },
+              "overlayScores": {
+                "project_financed": 2,
+                "high_leverage": 2
+              }
+            },
+            {
+              "label": "物业抵押债务和FFO覆盖",
+              "scores": {
+                "reit": 5
+              },
+              "overlayScores": {
+                "high_leverage": 2
+              }
+            },
+            {
+              "label": "母公司净债务和担保",
+              "scores": {
+                "holding": 5
+              },
+              "overlayScores": {
+                "conglomerate": 2,
+                "high_leverage": 2
+              }
+            },
+            {
+              "label": "债务不重要",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ra-discount",
+          "text": "哪种折价最需要明确？",
+          "purpose": "估值折价",
+          "options": [
+            {
+              "label": "去化、税费和完工成本折价",
+              "scores": {
+                "developer": 5
+              }
+            },
+            {
+              "label": "资本化率、维护资本开支",
+              "scores": {
+                "reit": 5
+              }
+            },
+            {
+              "label": "控股折价、税费和双重成本",
+              "scores": {
+                "holding": 5
+              }
+            },
+            {
+              "label": "不需要资产折价",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ra-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "RNAV + P/NAV",
+              "scores": {
+                "developer": 5
+              }
+            },
+            {
+              "label": "NAV + FFO/AFFO倍数",
+              "scores": {
+                "reit": 5
+              }
+            },
+            {
+              "label": "SOTP/NAV + 折价分析",
+              "scores": {
+                "holding": 5
+              }
+            },
+            {
+              "label": "FCFF DCF",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "resources": {
+      "id": "resources",
+      "label": "矿业与油气资源",
+      "candidates": [
+        "mining",
+        "oilgas"
+      ],
+      "questions": [
+        {
+          "id": "rs-reserve",
+          "text": "资源业务的核心资产单位是什么？",
+          "purpose": "资源基础",
+          "options": [
+            {
+              "label": "可采储量、品位和矿山寿命",
+              "scores": {
+                "mining": 5
+              }
+            },
+            {
+              "label": "2P储量、产量和递减率",
+              "scores": {
+                "oilgas": 5
+              }
+            },
+            {
+              "label": "加工产能和产品价差",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "项目订单",
+              "scores": {
+                "engineering": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "rs-price",
+          "text": "价格假设应如何设置？",
+          "purpose": "价格中枢",
+          "options": [
+            {
+              "label": "分矿种使用长期商品价格",
+              "scores": {
+                "mining": 5
+              }
+            },
+            {
+              "label": "使用油气价格曲线和区域价差",
+              "scores": {
+                "oilgas": 5
+              }
+            },
+            {
+              "label": "使用当前现货价",
+              "scores": {
+                "distressed": 1
+              }
+            },
+            {
+              "label": "价格影响较弱",
+              "scores": {
+                "stable": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "rs-cost",
+          "text": "最关键的成本和资本开支是什么？",
+          "purpose": "成本曲线",
+          "options": [
+            {
+              "label": "现金成本、剥采比和维持资本开支",
+              "scores": {
+                "mining": 5
+              }
+            },
+            {
+              "label": "举升成本、开发井和弃置义务",
+              "scores": {
+                "oilgas": 5
+              }
+            },
+            {
+              "label": "制造成本和开工率",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "债务偿付",
+              "scores": {
+                "distressed": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "rs-scenario",
+          "text": "需要怎样的情景分析？",
+          "purpose": "情景设计",
+          "options": [
+            {
+              "label": "品位、产量、矿价和项目投产",
+              "scores": {
+                "mining": 5
+              }
+            },
+            {
+              "label": "油价、产量、递减率和钻井计划",
+              "scores": {
+                "oilgas": 5
+              }
+            },
+            {
+              "label": "中周期利润率",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "清算和资产出售",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "rs-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "矿山NAV + 中周期EV/EBITDA",
+              "scores": {
+                "mining": 5
+              }
+            },
+            {
+              "label": "分区NAV + EV/2P储量",
+              "scores": {
+                "oilgas": 5
+              }
+            },
+            {
+              "label": "中周期EV/EBITDA",
+              "scores": {
+                "cyclical": 3
+              }
+            },
+            {
+              "label": "清算NAV",
+              "scores": {
+                "distressed": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "pharma": {
+      "id": "pharma",
+      "label": "制药、创新药与研发服务",
+      "candidates": [
+        "maturepharma",
+        "innovativepharma",
+        "biotech",
+        "crocmo"
+      ],
+      "questions": [
+        {
+          "id": "ph-source",
+          "text": "医药业务的核心价值来源是什么？",
+          "purpose": "医药分流",
+          "options": [
+            {
+              "label": "已上市成熟产品销售",
+              "scores": {
+                "maturepharma": 5
+              }
+            },
+            {
+              "label": "已进入临床或商业化的创新管线",
+              "scores": {
+                "innovativepharma": 5
+              }
+            },
+            {
+              "label": "临床前/临床期管线且尚未盈利",
+              "scores": {
+                "biotech": 5
+              }
+            },
+            {
+              "label": "研发外包订单、项目和产能",
+              "scores": {
+                "crocmo": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ph-unit",
+          "text": "哪种预测单位最合适？",
+          "purpose": "预测结构",
+          "options": [
+            {
+              "label": "产品/区域销量 × 价格",
+              "scores": {
+                "maturepharma": 5
+              }
+            },
+            {
+              "label": "逐管线适应症 × 峰值销售 × 成功概率",
+              "scores": {
+                "innovativepharma": 5
+              }
+            },
+            {
+              "label": "逐管线rNPV + 现金跑道",
+              "scores": {
+                "biotech": 5
+              }
+            },
+            {
+              "label": "订单 × 转化率 × 产能利用率",
+              "scores": {
+                "crocmo": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ph-stage",
+          "text": "研发和盈利阶段如何影响估值？",
+          "purpose": "生命周期",
+          "options": [
+            {
+              "label": "产品组合成熟，现金流可预测",
+              "scores": {
+                "maturepharma": 5
+              }
+            },
+            {
+              "label": "部分产品商业化、部分管线在研",
+              "scores": {
+                "innovativepharma": 5
+              }
+            },
+            {
+              "label": "持续烧钱并面临融资稀释",
+              "scores": {
+                "biotech": 5
+              },
+              "overlayScores": {
+                "pre_revenue": 4,
+                "dilution_risk": 4
+              }
+            },
+            {
+              "label": "盈利但订单和项目阶段决定增长",
+              "scores": {
+                "crocmo": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ph-risk",
+          "text": "最重要的失效条件是什么？",
+          "purpose": "风险边界",
+          "options": [
+            {
+              "label": "专利到期、集采和产品集中",
+              "scores": {
+                "maturepharma": 5
+              }
+            },
+            {
+              "label": "临床失败、上市延迟和峰值销售错误",
+              "scores": {
+                "innovativepharma": 5
+              }
+            },
+            {
+              "label": "临床失败与现金跑道不足",
+              "scores": {
+                "biotech": 5
+              }
+            },
+            {
+              "label": "订单取消、产能利用率和客户集中",
+              "scores": {
+                "crocmo": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ph-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "产品DCF + P/E",
+              "scores": {
+                "maturepharma": 5
+              }
+            },
+            {
+              "label": "逐管线rNPV + 产品SOTP",
+              "scores": {
+                "innovativepharma": 5
+              }
+            },
+            {
+              "label": "管线rNPV + 现金净值",
+              "scores": {
+                "biotech": 5
+              }
+            },
+            {
+              "label": "订单产能DCF + EV/EBITDA",
+              "scores": {
+                "crocmo": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "healthcare_delivery": {
+      "id": "healthcare_delivery",
+      "label": "医疗器械与医疗服务",
+      "candidates": [
+        "meddevice",
+        "healthservice"
+      ],
+      "questions": [
+        {
+          "id": "hd-engine",
+          "text": "医疗业务的收入引擎是什么？",
+          "purpose": "业务分流",
+          "options": [
+            {
+              "label": "设备装机、耗材和维保",
+              "scores": {
+                "meddevice": 5
+              }
+            },
+            {
+              "label": "医院/门店、床位和诊疗服务",
+              "scores": {
+                "healthservice": 5
+              }
+            },
+            {
+              "label": "药品销售",
+              "scores": {
+                "maturepharma": 3
+              }
+            },
+            {
+              "label": "研发服务项目",
+              "scores": {
+                "crocmo": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "hd-unit",
+          "text": "哪种经营单元最适合预测？",
+          "purpose": "经营单元",
+          "options": [
+            {
+              "label": "新增装机 × 单价 + 存量装机 × 耗材复购",
+              "scores": {
+                "meddevice": 5
+              }
+            },
+            {
+              "label": "床位/门店 × 利用率 × 客单价",
+              "scores": {
+                "healthservice": 5
+              }
+            },
+            {
+              "label": "产品销量 × 价格",
+              "scores": {
+                "maturepharma": 2
+              }
+            },
+            {
+              "label": "订单 × 产能",
+              "scores": {
+                "crocmo": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "hd-ramp",
+          "text": "业务成熟周期体现在哪里？",
+          "purpose": "成熟周期",
+          "options": [
+            {
+              "label": "装机后耗材和服务收入逐步释放",
+              "scores": {
+                "meddevice": 5
+              }
+            },
+            {
+              "label": "新院/新店爬坡和医生资源积累",
+              "scores": {
+                "healthservice": 5
+              }
+            },
+            {
+              "label": "产品专利生命周期",
+              "scores": {
+                "maturepharma": 2
+              }
+            },
+            {
+              "label": "项目转化周期",
+              "scores": {
+                "crocmo": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "hd-risk",
+          "text": "最关键的监管和经营风险是什么？",
+          "purpose": "风险边界",
+          "options": [
+            {
+              "label": "注册证、集采、报销和产品迭代",
+              "scores": {
+                "meddevice": 5
+              }
+            },
+            {
+              "label": "牌照、医生资源、医保和租赁成本",
+              "scores": {
+                "healthservice": 5
+              }
+            },
+            {
+              "label": "临床失败",
+              "scores": {
+                "innovativepharma": 2
+              }
+            },
+            {
+              "label": "客户集中",
+              "scores": {
+                "crocmo": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "hd-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "装机耗材DCF + P/E",
+              "scores": {
+                "meddevice": 5
+              }
+            },
+            {
+              "label": "床位/门店DCF + EV/EBITDA",
+              "scores": {
+                "healthservice": 5
+              }
+            },
+            {
+              "label": "产品DCF",
+              "scores": {
+                "maturepharma": 2
+              }
+            },
+            {
+              "label": "项目DCF",
+              "scores": {
+                "crocmo": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "distressed": {
+      "id": "distressed",
+      "label": "困境、扭亏与流动性",
+      "candidates": [
+        "distressed",
+        "stable",
+        "cyclical"
+      ],
+      "questions": [
+        {
+          "id": "ds-cause",
+          "text": "公司陷入困境的主要原因是什么？",
+          "purpose": "困境原因",
+          "options": [
+            {
+              "label": "短期周期低谷但资产仍有竞争力",
+              "scores": {
+                "cyclical": 4
+              }
+            },
+            {
+              "label": "经营模式持续恶化",
+              "scores": {
+                "distressed": 5
+              }
+            },
+            {
+              "label": "债务集中到期或现金不足",
+              "scores": {
+                "distressed": 5
+              }
+            },
+            {
+              "label": "一次性事件，核心经营正常",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ds-runway",
+          "text": "未来两年的现金跑道如何？",
+          "purpose": "流动性",
+          "options": [
+            {
+              "label": "现金可覆盖经营和到期债务",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "需要再融资或资产出售",
+              "scores": {
+                "distressed": 4
+              },
+              "overlayScores": {
+                "distressed": 3,
+                "high_leverage": 3
+              }
+            },
+            {
+              "label": "存在显著违约/稀释风险",
+              "scores": {
+                "distressed": 5
+              },
+              "overlayScores": {
+                "distressed": 4,
+                "high_leverage": 3,
+                "dilution_risk": 3
+              }
+            },
+            {
+              "label": "取决于商品价格复苏",
+              "scores": {
+                "cyclical": 3
+              },
+              "overlayScores": {
+                "cyclical": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ds-waterfall",
+          "text": "债务和优先权是否可能耗尽股权价值？",
+          "purpose": "债务瀑布",
+          "options": [
+            {
+              "label": "净债务可控，股权仍有安全垫",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "需按债务瀑布计算剩余股权",
+              "scores": {
+                "distressed": 5
+              },
+              "overlayScores": {
+                "high_leverage": 4,
+                "distressed": 3
+              }
+            },
+            {
+              "label": "可能债转股或大幅稀释",
+              "scores": {
+                "distressed": 5
+              },
+              "overlayScores": {
+                "high_leverage": 3,
+                "dilution_risk": 4,
+                "distressed": 3
+              }
+            },
+            {
+              "label": "资产价值明显高于债务",
+              "scores": {
+                "holding": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ds-recovery",
+          "text": "扭亏最依赖哪种条件？",
+          "purpose": "复苏路径",
+          "options": [
+            {
+              "label": "价格/利用率恢复至中周期",
+              "scores": {
+                "cyclical": 5
+              }
+            },
+            {
+              "label": "成本削减与业务重组",
+              "scores": {
+                "distressed": 4
+              }
+            },
+            {
+              "label": "出售资产或引入资本",
+              "scores": {
+                "distressed": 5
+              }
+            },
+            {
+              "label": "核心经营已恢复",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "ds-anchor",
+          "text": "哪种估值框架最适合？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "正常化盈利 × 中周期倍数",
+              "scores": {
+                "cyclical": 4
+              }
+            },
+            {
+              "label": "持续经营/重组/清算情景加权",
+              "scores": {
+                "distressed": 5
+              }
+            },
+            {
+              "label": "资产清算价值与债务瀑布",
+              "scores": {
+                "distressed": 5
+              }
+            },
+            {
+              "label": "恢复后FCFF DCF",
+              "scores": {
+                "stable": 3
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "boundaryPacks": {
+    "consumer_boundary": {
+      "id": "consumer_boundary",
+      "label": "消费经营模式边界",
+      "candidates": [
+        "brand",
+        "retail",
+        "stable"
+      ],
+      "questions": [
+        {
+          "id": "bd-consumer-unit",
+          "text": "增长兑现最依赖哪一种可复核的经营单元？",
+          "purpose": "品牌、门店与稳定经营分界",
+          "options": [
+            {
+              "label": "核心单品的量、价、结构与品牌溢价",
+              "scores": {
+                "brand": 5
+              }
+            },
+            {
+              "label": "门店数、同店销售、成熟周期与闭店率",
+              "scores": {
+                "retail": 5
+              }
+            },
+            {
+              "label": "稳定客户、复购率与可持续利润率",
+              "scores": {
+                "stable": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-consumer-capital",
+          "text": "新增一元收入通常需要投入什么？",
+          "purpose": "资本与增长方式",
+          "options": [
+            {
+              "label": "品牌、渠道和产品投入，固定资产增量有限",
+              "scores": {
+                "brand": 5
+              }
+            },
+            {
+              "label": "新店资本开支、租赁和开业爬坡投入",
+              "scores": {
+                "retail": 5
+              }
+            },
+            {
+              "label": "维持性投入为主，增量资本需求较低",
+              "scores": {
+                "stable": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-consumer-risk",
+          "text": "哪项变化最容易使估值结论失效？",
+          "purpose": "失效条件",
+          "options": [
+            {
+              "label": "品牌力、批价或产品结构持续弱化",
+              "scores": {
+                "brand": 5
+              }
+            },
+            {
+              "label": "同店转负、门店回收期拉长或闭店率上升",
+              "scores": {
+                "retail": 5
+              }
+            },
+            {
+              "label": "客户流失或现金流稳定性被打破",
+              "scores": {
+                "stable": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "digital_boundary": {
+      "id": "digital_boundary",
+      "label": "数字商业模式边界",
+      "candidates": [
+        "saas",
+        "platform",
+        "media",
+        "fintech"
+      ],
+      "questions": [
+        {
+          "id": "bd-digital-revenue",
+          "text": "收入确认最直接依赖哪一个底层变量？",
+          "purpose": "收入机制",
+          "options": [
+            {
+              "label": "订阅席位、ARPU、续费率与净收入留存",
+              "scores": {
+                "saas": 5
+              }
+            },
+            {
+              "label": "交易额、活跃买卖双方与抽佣率",
+              "scores": {
+                "platform": 5
+              }
+            },
+            {
+              "label": "用户时长、广告加载率、内容或游戏流水",
+              "scores": {
+                "media": 5
+              }
+            },
+            {
+              "label": "支付量、信贷余额、资金成本或金融服务费率",
+              "scores": {
+                "fintech": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-digital-balance",
+          "text": "业务增长是否需要承担金融资产或信用风险？",
+          "purpose": "资产负债表边界",
+          "options": [
+            {
+              "label": "基本不承担，价值主要来自可续订软件合同",
+              "scores": {
+                "saas": 5
+              }
+            },
+            {
+              "label": "基本不承担，主要撮合双边交易",
+              "scores": {
+                "platform": 5
+              }
+            },
+            {
+              "label": "基本不承担，主要投入内容与流量获取",
+              "scores": {
+                "media": 5
+              }
+            },
+            {
+              "label": "承担客户资金、信贷、备付金或牌照资本约束",
+              "scores": {
+                "fintech": 6
+              },
+              "note": "若仅提供技术服务，应回到SaaS或平台判断",
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-digital-moat",
+          "text": "最需要验证的护城河是什么？",
+          "purpose": "竞争优势",
+          "options": [
+            {
+              "label": "工作流嵌入、切换成本与留存",
+              "scores": {
+                "saas": 5
+              }
+            },
+            {
+              "label": "网络效应、流动性与供需密度",
+              "scores": {
+                "platform": 5
+              }
+            },
+            {
+              "label": "内容IP、分发能力与用户注意力",
+              "scores": {
+                "media": 5
+              }
+            },
+            {
+              "label": "牌照、风控、资金成本与支付网络",
+              "scores": {
+                "fintech": 5
+              },
+              "note": "金融科技不能只看用户增长",
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "technology_boundary": {
+      "id": "technology_boundary",
+      "label": "科技制造边界",
+      "candidates": [
+        "semiconductor",
+        "hardware",
+        "cyclical"
+      ],
+      "questions": [
+        {
+          "id": "bd-tech-unit",
+          "text": "最能连接收入与利润的预测单位是什么？",
+          "purpose": "产品与产能边界",
+          "options": [
+            {
+              "label": "晶圆、芯片出货、ASP、良率与制程利用率",
+              "scores": {
+                "semiconductor": 6
+              }
+            },
+            {
+              "label": "整机/零部件出货、ASP、BOM与产品迭代",
+              "scores": {
+                "hardware": 6
+              }
+            },
+            {
+              "label": "通用产能、开工率、价格与单位成本",
+              "scores": {
+                "cyclical": 6
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-tech-cycle",
+          "text": "周期波动主要由什么造成？",
+          "purpose": "周期来源",
+          "options": [
+            {
+              "label": "库存周期、资本开支周期与制程迁移",
+              "scores": {
+                "semiconductor": 5
+              }
+            },
+            {
+              "label": "新品周期、客户项目和供应链份额变化",
+              "scores": {
+                "hardware": 5
+              }
+            },
+            {
+              "label": "宏观供需、产能投放和原材料价格",
+              "scores": {
+                "cyclical": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-tech-value",
+          "text": "长期价值最依赖哪项能力？",
+          "purpose": "价值来源",
+          "options": [
+            {
+              "label": "技术节点、设计能力、良率或生态壁垒",
+              "scores": {
+                "semiconductor": 5
+              }
+            },
+            {
+              "label": "产品定义、客户认证、供应链与成本控制",
+              "scores": {
+                "hardware": 5
+              }
+            },
+            {
+              "label": "成本曲线、规模效率与逆周期资本纪律",
+              "scores": {
+                "cyclical": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "financial_boundary": {
+      "id": "financial_boundary",
+      "label": "金融商业模式边界",
+      "candidates": [
+        "bank",
+        "insurance",
+        "broker",
+        "assetmgmt",
+        "fintech"
+      ],
+      "questions": [
+        {
+          "id": "bd-financial-balance",
+          "text": "哪一类资产负债表或受托资产决定大部分价值？",
+          "purpose": "金融资产边界",
+          "options": [
+            {
+              "label": "贷款、存款、净息差与信用成本",
+              "scores": {
+                "bank": 6
+              }
+            },
+            {
+              "label": "保费、准备金、投资资产与偿付能力",
+              "scores": {
+                "insurance": 6
+              }
+            },
+            {
+              "label": "客户保证金、自营资产与交易资本",
+              "scores": {
+                "broker": 6
+              }
+            },
+            {
+              "label": "受托AUM，不主要承担底层资产风险",
+              "scores": {
+                "assetmgmt": 6
+              }
+            },
+            {
+              "label": "支付、助贷或数字账户，并受技术与牌照共同约束",
+              "scores": {
+                "fintech": 6
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-financial-profit",
+          "text": "利润最主要由哪项变量驱动？",
+          "purpose": "盈利机制",
+          "options": [
+            {
+              "label": "净息差 × 生息资产，扣除信用成本",
+              "scores": {
+                "bank": 5
+              }
+            },
+            {
+              "label": "承保利润、准备金释放与投资收益",
+              "scores": {
+                "insurance": 5
+              }
+            },
+            {
+              "label": "成交量、投行业务、自营和两融",
+              "scores": {
+                "broker": 5
+              }
+            },
+            {
+              "label": "平均AUM × 管理费率 + 业绩报酬",
+              "scores": {
+                "assetmgmt": 5
+              }
+            },
+            {
+              "label": "支付量/信贷撮合量 × 综合费率 - 风险成本",
+              "scores": {
+                "fintech": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-financial-anchor",
+          "text": "哪项监管约束必须进入估值模型？",
+          "purpose": "资本与监管",
+          "options": [
+            {
+              "label": "核心一级资本、拨备和不良率",
+              "scores": {
+                "bank": 5
+              },
+              "note": "通常以P/B-ROE和DDM为核心",
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "偿付能力、准备金与新业务价值",
+              "scores": {
+                "insurance": 5
+              },
+              "note": "通常以EV/NBV和DDM为核心",
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "净资本、风险覆盖率与自营限额",
+              "scores": {
+                "broker": 5
+              },
+              "note": "交易量高度周期化",
+              "overlayScores": {
+                "regulated": 2,
+                "cyclical": 1
+              }
+            },
+            {
+              "label": "产品监管、赎回流动性与受托责任",
+              "scores": {
+                "assetmgmt": 5
+              },
+              "note": "通常以AUM费率和P/E为核心",
+              "overlayScores": {
+                "regulated": 1
+              }
+            },
+            {
+              "label": "支付/信贷牌照、备付金与资本承担方式",
+              "scores": {
+                "fintech": 5
+              },
+              "note": "需明确技术收入与风险承担边界",
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "real_assets_boundary": {
+      "id": "real_assets_boundary",
+      "label": "地产与资产持有边界",
+      "candidates": [
+        "developer",
+        "reit",
+        "holding"
+      ],
+      "questions": [
+        {
+          "id": "bd-realassets-source",
+          "text": "价值主要存在于哪里？",
+          "purpose": "资产来源",
+          "options": [
+            {
+              "label": "待售项目、土地储备与开发利润",
+              "scores": {
+                "developer": 6
+              }
+            },
+            {
+              "label": "持续出租的成熟物业和可分配现金流",
+              "scores": {
+                "reit": 6
+              }
+            },
+            {
+              "label": "多个上市/非上市股权和业务分部",
+              "scores": {
+                "holding": 6
+              },
+              "note": "需要穿透分部价值",
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-realassets-cash",
+          "text": "现金回收路径最符合哪一种？",
+          "purpose": "现金流路径",
+          "options": [
+            {
+              "label": "拿地—建设—预售/交付—回款的项目循环",
+              "scores": {
+                "developer": 5
+              }
+            },
+            {
+              "label": "租金—运营费用—维护资本开支—分派",
+              "scores": {
+                "reit": 5
+              }
+            },
+            {
+              "label": "分红、处置、资本配置与控股折价变化",
+              "scores": {
+                "holding": 5
+              },
+              "note": "应逐项估值",
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-realassets-anchor",
+          "text": "最合理的主估值锚是什么？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "项目NAV、销售回款和净负债压力测试",
+              "scores": {
+                "developer": 5
+              }
+            },
+            {
+              "label": "物业NOI资本化率、AFFO和NAV",
+              "scores": {
+                "reit": 5
+              }
+            },
+            {
+              "label": "分部SOTP减净债务与控股折价",
+              "scores": {
+                "holding": 5
+              },
+              "note": "不能直接套集团P/E",
+              "overlayScores": {
+                "conglomerate": 2
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "pharma_boundary": {
+      "id": "pharma_boundary",
+      "label": "医药价值阶段边界",
+      "candidates": [
+        "maturepharma",
+        "innovativepharma",
+        "biotech",
+        "crocmo"
+      ],
+      "questions": [
+        {
+          "id": "bd-pharma-source",
+          "text": "当前价值最主要由哪类业务贡献？",
+          "purpose": "价值来源",
+          "options": [
+            {
+              "label": "已商业化产品组合、销量、价格与专利期",
+              "scores": {
+                "maturepharma": 6
+              }
+            },
+            {
+              "label": "创新产品与多条临床管线的概率加权价值",
+              "scores": {
+                "innovativepharma": 6
+              }
+            },
+            {
+              "label": "尚未商业化的少数管线与现金跑道",
+              "scores": {
+                "biotech": 6
+              },
+              "note": "需考虑失败和稀释",
+              "overlayScores": {
+                "pre_revenue": 2,
+                "dilution_risk": 2
+              }
+            },
+            {
+              "label": "客户订单、研发服务项目或生产产能",
+              "scores": {
+                "crocmo": 6
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-pharma-forecast",
+          "text": "最适合的核心预测结构是什么？",
+          "purpose": "预测结构",
+          "options": [
+            {
+              "label": "分产品/区域预测并汇总利润和现金流",
+              "scores": {
+                "maturepharma": 5
+              }
+            },
+            {
+              "label": "逐管线预测成功率、上市时点和峰值销售",
+              "scores": {
+                "innovativepharma": 5
+              }
+            },
+            {
+              "label": "rNPV + 现金消耗 + 融资稀释 + 失败情景",
+              "scores": {
+                "biotech": 5
+              },
+              "note": "不以近期P/E为主",
+              "overlayScores": {
+                "pre_revenue": 2,
+                "dilution_risk": 2
+              }
+            },
+            {
+              "label": "在手订单—项目转化—产能利用率—利润率",
+              "scores": {
+                "crocmo": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-pharma-failure",
+          "text": "哪项失效条件最需要单独压力测试？",
+          "purpose": "失效条件",
+          "options": [
+            {
+              "label": "集采、专利悬崖或成熟产品份额下滑",
+              "scores": {
+                "maturepharma": 5
+              },
+              "note": "需要正常化存量现金流",
+              "overlayScores": {
+                "regulated": 1
+              }
+            },
+            {
+              "label": "关键临床失败、上市延迟或峰值销售下修",
+              "scores": {
+                "innovativepharma": 5
+              }
+            },
+            {
+              "label": "现金跑道不足且融资发生在不利估值水平",
+              "scores": {
+                "biotech": 5
+              },
+              "note": "必须完全摊薄",
+              "overlayScores": {
+                "dilution_risk": 3
+              }
+            },
+            {
+              "label": "订单取消、项目转化下降或产能闲置",
+              "scores": {
+                "crocmo": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    },
+    "infrastructure_boundary": {
+      "id": "infrastructure_boundary",
+      "label": "基础设施现金流边界",
+      "candidates": [
+        "utility",
+        "renewable",
+        "logisticsinfra"
+      ],
+      "questions": [
+        {
+          "id": "bd-infra-cash",
+          "text": "现金流由什么机制直接决定？",
+          "purpose": "收入机制",
+          "options": [
+            {
+              "label": "受监管资产基数、准许收益与终端费率",
+              "scores": {
+                "utility": 6
+              },
+              "note": "需跟踪监管回报",
+              "overlayScores": {
+                "regulated": 2
+              }
+            },
+            {
+              "label": "单项目发电量、电价、补贴/绿证与项目债务",
+              "scores": {
+                "renewable": 6
+              },
+              "note": "需做项目级DCF",
+              "overlayScores": {
+                "project_financed": 2,
+                "regulated": 1
+              }
+            },
+            {
+              "label": "车流、货量、票量、运价与网络利用率",
+              "scores": {
+                "logisticsinfra": 6
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-infra-capex",
+          "text": "资本开支与融资最适合怎样建模？",
+          "purpose": "资本结构",
+          "options": [
+            {
+              "label": "集团资本计划进入监管资产基数并获得准许回报",
+              "scores": {
+                "utility": 5
+              }
+            },
+            {
+              "label": "逐项目建设、投产、有限追索债务和偿债曲线",
+              "scores": {
+                "renewable": 5
+              },
+              "note": "项目之间不可简单平均",
+              "overlayScores": {
+                "project_financed": 2
+              }
+            },
+            {
+              "label": "路网/枢纽扩建、维护资本开支与特许经营期限",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        },
+        {
+          "id": "bd-infra-anchor",
+          "text": "哪种方法最适合作为主估值框架？",
+          "purpose": "估值方法确认",
+          "options": [
+            {
+              "label": "监管资产基数/DCF + 股息收益率",
+              "scores": {
+                "utility": 5
+              }
+            },
+            {
+              "label": "项目DCF/NAV + 股权IRR与DSCR",
+              "scores": {
+                "renewable": 5
+              },
+              "note": "需逐项目处理债务",
+              "overlayScores": {
+                "project_financed": 2
+              }
+            },
+            {
+              "label": "流量驱动DCF + EV/EBITDA或特许权NAV",
+              "scores": {
+                "logisticsinfra": 5
+              }
+            },
+            {
+              "label": "不确定 / 不适用",
+              "scores": {},
+              "note": "不强制归类，记录为待补充信息"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "boundaryRules": [
+    {
+      "id": "rule-consumer_boundary",
+      "packId": "consumer_boundary",
+      "candidates": [
+        "brand",
+        "retail",
+        "stable"
+      ],
+      "trigger": "top_two_within_candidate_set_and_score_ratio",
+      "scoreRatio": 0.8,
+      "maxQuestions": 3
+    },
+    {
+      "id": "rule-digital_boundary",
+      "packId": "digital_boundary",
+      "candidates": [
+        "saas",
+        "platform",
+        "media",
+        "fintech"
+      ],
+      "trigger": "top_two_within_candidate_set_and_score_ratio",
+      "scoreRatio": 0.8,
+      "maxQuestions": 3
+    },
+    {
+      "id": "rule-technology_boundary",
+      "packId": "technology_boundary",
+      "candidates": [
+        "semiconductor",
+        "hardware",
+        "cyclical"
+      ],
+      "trigger": "top_two_within_candidate_set_and_score_ratio",
+      "scoreRatio": 0.8,
+      "maxQuestions": 3
+    },
+    {
+      "id": "rule-financial_boundary",
+      "packId": "financial_boundary",
+      "candidates": [
+        "bank",
+        "insurance",
+        "broker",
+        "assetmgmt",
+        "fintech"
+      ],
+      "trigger": "top_two_within_candidate_set_and_score_ratio",
+      "scoreRatio": 0.8,
+      "maxQuestions": 3
+    },
+    {
+      "id": "rule-real_assets_boundary",
+      "packId": "real_assets_boundary",
+      "candidates": [
+        "developer",
+        "reit",
+        "holding"
+      ],
+      "trigger": "top_two_within_candidate_set_and_score_ratio",
+      "scoreRatio": 0.8,
+      "maxQuestions": 3
+    },
+    {
+      "id": "rule-pharma_boundary",
+      "packId": "pharma_boundary",
+      "candidates": [
+        "maturepharma",
+        "innovativepharma",
+        "biotech",
+        "crocmo"
+      ],
+      "trigger": "top_two_within_candidate_set_and_score_ratio",
+      "scoreRatio": 0.8,
+      "maxQuestions": 3
+    },
+    {
+      "id": "rule-infrastructure_boundary",
+      "packId": "infrastructure_boundary",
+      "candidates": [
+        "utility",
+        "renewable",
+        "logisticsinfra"
+      ],
+      "trigger": "top_two_within_candidate_set_and_score_ratio",
+      "scoreRatio": 0.8,
+      "maxQuestions": 3
+    }
+  ],
+  "archetypePacks": {
+    "stable": "stable",
+    "brand": "consumer",
+    "retail": "consumer",
+    "hospitality": "hospitality",
+    "distribution": "distribution",
+    "educationservices": "educationservices",
+    "logisticsinfra": "logisticsinfra",
+    "fintech": "fintech",
+    "defense": "defense",
+    "processmaterials": "processmaterials",
+    "midstreamrefining": "midstreamrefining",
+    "saas": "digital",
+    "platform": "digital",
+    "media": "digital",
+    "semiconductor": "technology_manufacturing",
+    "hardware": "technology_manufacturing",
+    "auto": "technology_manufacturing",
+    "cyclical": "industrial_project",
+    "engineering": "industrial_project",
+    "airline": "transportation",
+    "shipping": "transportation",
+    "utility": "regulated_infrastructure",
+    "renewable": "regulated_infrastructure",
+    "telecom": "regulated_infrastructure",
+    "bank": "financial",
+    "insurance": "financial",
+    "broker": "financial",
+    "assetmgmt": "financial",
+    "developer": "real_assets",
+    "reit": "real_assets",
+    "holding": "real_assets",
+    "mining": "resources",
+    "oilgas": "resources",
+    "maturepharma": "pharma",
+    "innovativepharma": "pharma",
+    "biotech": "pharma",
+    "crocmo": "pharma",
+    "meddevice": "healthcare_delivery",
+    "healthservice": "healthcare_delivery",
+    "distressed": "distressed"
+  },
+  "overlays": {
+    "pre_revenue": {
+      "id": "pre_revenue",
+      "label": "商业化前/前收入阶段",
+      "description": "核心价值尚未由稳定收入和利润验证，结果依赖技术、审批、定型、获客或产能爬坡里程碑。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "尚未盈利且价值依赖未来兑现",
+        "收入里程碑或商业化时点不确定",
+        "预研、临床前或试制阶段"
+      ],
+      "methodImpact": {
+        "primary": [
+          "里程碑或情景概率加权价值",
+          "分阶段DCF/rNPV",
+          "净现金价值"
+        ],
+        "required": [
+          "商业化时点",
+          "成功概率",
+          "现金跑道",
+          "失败情景"
+        ],
+        "avoidAsPrimary": [
+          "P/E",
+          "当前EV/EBITDA"
+        ]
+      }
+    },
+    "distressed": {
+      "id": "distressed",
+      "label": "困境与持续经营风险",
+      "description": "经营、流动性或偿债压力可能改变持续经营前提，基础原型仍保留，但必须叠加重组与清算边界。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "持续经营承压",
+        "债务违约或重组",
+        "经营模式持续恶化",
+        "自由现金流无法覆盖刚性支出"
+      ],
+      "methodImpact": {
+        "primary": [
+          "持续经营/重组/清算情景加权",
+          "资产清算价值",
+          "债务瀑布"
+        ],
+        "required": [
+          "债务到期表",
+          "优先权顺序",
+          "最低流动性",
+          "资产可变现价值"
+        ],
+        "avoidAsPrimary": [
+          "不含融资约束的单一路径DCF",
+          "直接套用正常经营倍数"
+        ]
+      }
+    },
+    "cyclical": {
+      "id": "cyclical",
+      "label": "显著周期性",
+      "description": "利润受价格、价差、运价、利用率或补库存周期驱动，当前盈利可能显著偏离可持续中枢。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "利润偏离中枢",
+        "商品或价差暴露",
+        "产能利用率波动",
+        "订单或库存周期"
+      ],
+      "methodImpact": {
+        "primary": [
+          "中周期DCF",
+          "正常化EV/EBITDA",
+          "资产NAV"
+        ],
+        "required": [
+          "中周期价格",
+          "正常化利润率",
+          "供给投放",
+          "压力情景"
+        ],
+        "avoidAsPrimary": [
+          "峰值P/E",
+          "以单年高景气利润资本化"
+        ]
+      }
+    },
+    "regulated": {
+      "id": "regulated",
+      "label": "监管回报与牌照约束",
+      "description": "收费、资本回报、经营牌照或风险承担边界由监管制度决定，市场化外推需要受规则约束。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "准许收益或监管定价",
+        "资本充足或偿付约束",
+        "牌照与收费规则",
+        "政府采购/价格审定"
+      ],
+      "methodImpact": {
+        "primary": [
+          "监管资产/资本回报模型",
+          "FCFE/DDM",
+          "受约束DCF"
+        ],
+        "required": [
+          "监管版本与有效期",
+          "准许回报",
+          "资本要求",
+          "价格或费率调整机制"
+        ],
+        "avoidAsPrimary": [
+          "无监管边界的长期高增长外推"
+        ]
+      }
+    },
+    "conglomerate": {
+      "id": "conglomerate",
+      "label": "多分部与控股结构",
+      "description": "不同业务分部具有不同增长、资本强度和估值锚，不能用单一倍数或单一现金流逻辑覆盖。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "多个经济特征不同的业务分部",
+        "母子公司或控股结构",
+        "跨行业资本配置",
+        "分部数据可拆分"
+      ],
+      "methodImpact": {
+        "primary": [
+          "分部SOTP",
+          "分部DCF/NAV",
+          "控股折价分析"
+        ],
+        "required": [
+          "分部收入利润",
+          "分部净债务",
+          "交叉持股",
+          "总部费用与税费"
+        ],
+        "avoidAsPrimary": [
+          "集团合并口径单一P/E",
+          "忽略分部资本结构的统一WACC"
+        ]
+      }
+    },
+    "project_financed": {
+      "id": "project_financed",
+      "label": "项目融资与有限追索",
+      "description": "价值和债务偿付由可分离项目现金流决定，需要区分项目层与公司层风险及资本结构。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "单项目可独立融资",
+        "项目合同或特许期",
+        "建设期与投产爬坡",
+        "环形债务或有限追索"
+      ],
+      "methodImpact": {
+        "primary": [
+          "单项目DCF",
+          "项目NAV",
+          "股权IRR/偿债覆盖"
+        ],
+        "required": [
+          "建设支出",
+          "融资条款",
+          "偿债计划",
+          "合同期",
+          "残值"
+        ],
+        "avoidAsPrimary": [
+          "忽略项目债务的集团EV倍数",
+          "把建设期现金流视为稳定年金"
+        ]
+      }
+    },
+    "high_leverage": {
+      "id": "high_leverage",
+      "label": "高杠杆与再融资敏感",
+      "description": "债务、租赁、担保或表外融资对股权价值具有非线性影响，企业价值到股权价值的桥接成为核心。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "净债务/EBITDA偏高",
+        "利息覆盖不足",
+        "短债集中到期",
+        "租赁或担保负担",
+        "项目与公司债务错配"
+      ],
+      "methodImpact": {
+        "primary": [
+          "EV到股权价值桥接",
+          "FCFE/偿债情景",
+          "再融资压力测试"
+        ],
+        "required": [
+          "债务到期表",
+          "利率与契约",
+          "优先权",
+          "租赁负债",
+          "最低现金"
+        ],
+        "avoidAsPrimary": [
+          "忽略净债务变化的P/E",
+          "静态EV减单一时点净债务"
+        ]
+      }
+    },
+    "dilution_risk": {
+      "id": "dilution_risk",
+      "label": "融资稀释风险",
+      "description": "现有现金不足以支撑价值兑现路径，未来股权、可转债或期权发行可能显著改变每股价值。",
+      "threshold": 3,
+      "nonExclusive": true,
+      "inputSignals": [
+        "现金跑道短于商业化路径",
+        "持续亏损且需要融资",
+        "可转债/期权规模较大",
+        "里程碑失败将触发再融资"
+      ],
+      "methodImpact": {
+        "primary": [
+          "完全摊薄每股价值",
+          "融资轮次情景",
+          "概率加权稀释"
+        ],
+        "required": [
+          "现金消耗",
+          "融资时点",
+          "融资价格",
+          "新增股数",
+          "可转债与期权"
+        ],
+        "avoidAsPrimary": [
+          "只除以当前基本股数的估值",
+          "忽略融资需求的净现金加总"
+        ]
+      }
+    }
+  },
+  "overlayRules": [
+    {
+      "id": "rule-pre_revenue",
+      "overlayId": "pre_revenue",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“商业化前/前收入阶段”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "尚未盈利且价值依赖未来兑现",
+        "收入里程碑或商业化时点不确定",
+        "预研、临床前或试制阶段"
+      ]
+    },
+    {
+      "id": "rule-distressed",
+      "overlayId": "distressed",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“困境与持续经营风险”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "持续经营承压",
+        "债务违约或重组",
+        "经营模式持续恶化",
+        "自由现金流无法覆盖刚性支出"
+      ]
+    },
+    {
+      "id": "rule-cyclical",
+      "overlayId": "cyclical",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“显著周期性”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "利润偏离中枢",
+        "商品或价差暴露",
+        "产能利用率波动",
+        "订单或库存周期"
+      ]
+    },
+    {
+      "id": "rule-regulated",
+      "overlayId": "regulated",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“监管回报与牌照约束”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "准许收益或监管定价",
+        "资本充足或偿付约束",
+        "牌照与收费规则",
+        "政府采购/价格审定"
+      ]
+    },
+    {
+      "id": "rule-conglomerate",
+      "overlayId": "conglomerate",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“多分部与控股结构”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "多个经济特征不同的业务分部",
+        "母子公司或控股结构",
+        "跨行业资本配置",
+        "分部数据可拆分"
+      ]
+    },
+    {
+      "id": "rule-project_financed",
+      "overlayId": "project_financed",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“项目融资与有限追索”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "单项目可独立融资",
+        "项目合同或特许期",
+        "建设期与投产爬坡",
+        "环形债务或有限追索"
+      ]
+    },
+    {
+      "id": "rule-high_leverage",
+      "overlayId": "high_leverage",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“高杠杆与再融资敏感”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "净债务/EBITDA偏高",
+        "利息覆盖不足",
+        "短债集中到期",
+        "租赁或担保负担",
+        "项目与公司债务错配"
+      ]
+    },
+    {
+      "id": "rule-dilution_risk",
+      "overlayId": "dilution_risk",
+      "aggregation": "sum_option_overlay_scores",
+      "threshold": 3,
+      "baseArchetypeBehavior": "augment_not_replace",
+      "explanation": "所选答案对“融资稀释风险”的overlayScores累计达到3分时触发；覆盖层与基础估值原型可同时成立。",
+      "inputSignals": [
+        "现金跑道短于商业化路径",
+        "持续亏损且需要融资",
+        "可转债/期权规模较大",
+        "里程碑失败将触发再融资"
+      ]
+    }
+  ],
+  "industryOverrides": {
+    "SW-07-01": "white_liquor",
+    "SW-14-04": "hospitality",
+    "SW-15-01": "hospitality",
+    "SW-15-02": "hospitality",
+    "SW-10-06": "distribution",
+    "SW-15-03": "educationservices",
+    "SW-15-04": "educationservices",
+    "SW-12-03": "logisticsinfra",
+    "SW-12-04": "logisticsinfra",
+    "SW-25-03": "fintech",
+    "SW-20": "defense",
+    "SW-20-01": "defense",
+    "SW-20-02": "defense",
+    "SW-20-03": "defense",
+    "SW-20-04": "defense",
+    "SW-02": "processmaterials",
+    "SW-02-01": "processmaterials",
+    "SW-02-02": "processmaterials",
+    "SW-02-03": "processmaterials",
+    "SW-02-04": "processmaterials",
+    "SW-02-05": "processmaterials",
+    "SW-17": "processmaterials",
+    "SW-17-01": "processmaterials",
+    "SW-17-02": "processmaterials",
+    "SW-17-03": "processmaterials",
+    "SW-29-03": "midstreamrefining"
+  }
+}

@@ -1,0 +1,32 @@
+# Secrets and private workspace data
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.token
+*_secret.*
+workspace/
+data/user-workspace-codex.json
+data/user-files/
+
+# Dependencies, tool state and generated output
+node_modules/
+node_modules(*)/
+.launcher/
+.playwright-cli/
+qa/
+.cache/
+.tmp/
+build/
+coverage/
+*.log
+packaging/valuation-desk.ico
+.baoyu-skills/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

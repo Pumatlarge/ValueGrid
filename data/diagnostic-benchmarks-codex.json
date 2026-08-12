@@ -1,0 +1,6888 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-08-11T14:08:40.823Z",
+  "description": "40类估值原型的三案例回归集；公司库案例与方法论标准画像分开标注，未冒充人工核验。",
+  "policy": {
+    "casesPerArchetype": 3,
+    "markets": [
+      "A股",
+      "港股",
+      "美股"
+    ],
+    "expectedTotal": 120
+  },
+  "cases": [
+    {
+      "id": "BENCH-stable-1",
+      "archetypeId": "stable",
+      "archetypeName": "稳定经营企业",
+      "market": "A股",
+      "companyId": "CN-008",
+      "companyName": "宁德时代",
+      "ticker": "300750",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "stable",
+      "seedScores": {
+        "stable": 3
+      },
+      "answers": [
+        {
+          "questionId": "st-revenue",
+          "question": "收入的可预测性主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "长期客户、合同或稳定复购"
+        },
+        {
+          "questionId": "st-growth",
+          "question": "未来增长最主要由什么驱动？",
+          "optionIndex": 0,
+          "answer": "销量/客户数稳步增长"
+        },
+        {
+          "questionId": "st-margin",
+          "question": "利润率是否能够形成稳定中枢？",
+          "optionIndex": 0,
+          "answer": "稳定且与规模同步改善"
+        },
+        {
+          "questionId": "st-capital",
+          "question": "维持增长需要怎样的再投资？",
+          "optionIndex": 0,
+          "answer": "中低资本开支，营运资本稳定"
+        },
+        {
+          "questionId": "st-anchor",
+          "question": "哪种估值锚最能解释公司价值？",
+          "optionIndex": 0,
+          "answer": "FCFF DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "stable",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "销量/客户",
+        "单价",
+        "毛利率",
+        "费用率"
+      ],
+      "prohibitedMethodReason": "亏损、现金流剧烈波动或资产价值主导时，静态P/E会失真。"
+    },
+    {
+      "id": "BENCH-stable-2",
+      "archetypeId": "stable",
+      "archetypeName": "稳定经营企业",
+      "market": "港股",
+      "companyId": "HK-049",
+      "companyName": "新鸿基地产",
+      "ticker": "00016",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "stable",
+      "seedScores": {
+        "stable": 3
+      },
+      "answers": [
+        {
+          "questionId": "st-revenue",
+          "question": "收入的可预测性主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "长期客户、合同或稳定复购"
+        },
+        {
+          "questionId": "st-growth",
+          "question": "未来增长最主要由什么驱动？",
+          "optionIndex": 0,
+          "answer": "销量/客户数稳步增长"
+        },
+        {
+          "questionId": "st-margin",
+          "question": "利润率是否能够形成稳定中枢？",
+          "optionIndex": 0,
+          "answer": "稳定且与规模同步改善"
+        },
+        {
+          "questionId": "st-capital",
+          "question": "维持增长需要怎样的再投资？",
+          "optionIndex": 0,
+          "answer": "中低资本开支，营运资本稳定"
+        },
+        {
+          "questionId": "st-anchor",
+          "question": "哪种估值锚最能解释公司价值？",
+          "optionIndex": 0,
+          "answer": "FCFF DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "stable",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "销量/客户",
+        "单价",
+        "毛利率",
+        "费用率"
+      ],
+      "prohibitedMethodReason": "亏损、现金流剧烈波动或资产价值主导时，静态P/E会失真。"
+    },
+    {
+      "id": "BENCH-stable-3",
+      "archetypeId": "stable",
+      "archetypeName": "稳定经营企业",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 稳定经营企业 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "stable",
+      "seedScores": {
+        "stable": 3
+      },
+      "answers": [
+        {
+          "questionId": "st-revenue",
+          "question": "收入的可预测性主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "长期客户、合同或稳定复购"
+        },
+        {
+          "questionId": "st-growth",
+          "question": "未来增长最主要由什么驱动？",
+          "optionIndex": 0,
+          "answer": "销量/客户数稳步增长"
+        },
+        {
+          "questionId": "st-margin",
+          "question": "利润率是否能够形成稳定中枢？",
+          "optionIndex": 0,
+          "answer": "稳定且与规模同步改善"
+        },
+        {
+          "questionId": "st-capital",
+          "question": "维持增长需要怎样的再投资？",
+          "optionIndex": 0,
+          "answer": "中低资本开支，营运资本稳定"
+        },
+        {
+          "questionId": "st-anchor",
+          "question": "哪种估值锚最能解释公司价值？",
+          "optionIndex": 0,
+          "answer": "FCFF DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "stable",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "销量/客户",
+        "单价",
+        "毛利率",
+        "费用率"
+      ],
+      "prohibitedMethodReason": "亏损、现金流剧烈波动或资产价值主导时，静态P/E会失真。"
+    },
+    {
+      "id": "BENCH-brand-1",
+      "archetypeId": "brand",
+      "archetypeName": "品牌消费",
+      "market": "A股",
+      "companyId": "CN-023",
+      "companyName": "美的集团",
+      "ticker": "000333",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "consumer",
+      "seedScores": {
+        "brand": 3
+      },
+      "answers": [
+        {
+          "questionId": "co-driver",
+          "question": "消费业务最主要的增长驱动是什么？",
+          "optionIndex": 0,
+          "answer": "品牌溢价、提价和产品升级"
+        },
+        {
+          "questionId": "co-channel",
+          "question": "渠道结构如何影响预测？",
+          "optionIndex": 0,
+          "answer": "经销为主，需要跟踪渠道库存"
+        },
+        {
+          "questionId": "co-unit",
+          "question": "最有解释力的经营单元是什么？",
+          "optionIndex": 0,
+          "answer": "销量 × 单价 × 产品结构"
+        },
+        {
+          "questionId": "co-inventory",
+          "question": "库存和营运资本在价值判断中扮演什么角色？",
+          "optionIndex": 0,
+          "answer": "渠道库存和价格体系决定短期景气"
+        },
+        {
+          "questionId": "co-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 0,
+          "answer": "品牌/产品DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "brand",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "销量",
+        "均价",
+        "渠道结构",
+        "复购率"
+      ],
+      "prohibitedMethodReason": "只按账面资产或短期利润估值会忽略品牌投入和渠道变化。"
+    },
+    {
+      "id": "BENCH-brand-2",
+      "archetypeId": "brand",
+      "archetypeName": "品牌消费",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 品牌消费 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "consumer",
+      "seedScores": {
+        "brand": 3
+      },
+      "answers": [
+        {
+          "questionId": "co-driver",
+          "question": "消费业务最主要的增长驱动是什么？",
+          "optionIndex": 0,
+          "answer": "品牌溢价、提价和产品升级"
+        },
+        {
+          "questionId": "co-channel",
+          "question": "渠道结构如何影响预测？",
+          "optionIndex": 0,
+          "answer": "经销为主，需要跟踪渠道库存"
+        },
+        {
+          "questionId": "co-unit",
+          "question": "最有解释力的经营单元是什么？",
+          "optionIndex": 0,
+          "answer": "销量 × 单价 × 产品结构"
+        },
+        {
+          "questionId": "co-inventory",
+          "question": "库存和营运资本在价值判断中扮演什么角色？",
+          "optionIndex": 0,
+          "answer": "渠道库存和价格体系决定短期景气"
+        },
+        {
+          "questionId": "co-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 0,
+          "answer": "品牌/产品DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "brand",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "销量",
+        "均价",
+        "渠道结构",
+        "复购率"
+      ],
+      "prohibitedMethodReason": "只按账面资产或短期利润估值会忽略品牌投入和渠道变化。"
+    },
+    {
+      "id": "BENCH-brand-3",
+      "archetypeId": "brand",
+      "archetypeName": "品牌消费",
+      "market": "美股",
+      "companyId": "US-016",
+      "companyName": "沃尔玛",
+      "ticker": "WMT",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "consumer",
+      "seedScores": {
+        "brand": 3
+      },
+      "answers": [
+        {
+          "questionId": "co-driver",
+          "question": "消费业务最主要的增长驱动是什么？",
+          "optionIndex": 0,
+          "answer": "品牌溢价、提价和产品升级"
+        },
+        {
+          "questionId": "co-channel",
+          "question": "渠道结构如何影响预测？",
+          "optionIndex": 0,
+          "answer": "经销为主，需要跟踪渠道库存"
+        },
+        {
+          "questionId": "co-unit",
+          "question": "最有解释力的经营单元是什么？",
+          "optionIndex": 0,
+          "answer": "销量 × 单价 × 产品结构"
+        },
+        {
+          "questionId": "co-inventory",
+          "question": "库存和营运资本在价值判断中扮演什么角色？",
+          "optionIndex": 0,
+          "answer": "渠道库存和价格体系决定短期景气"
+        },
+        {
+          "questionId": "co-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 0,
+          "answer": "品牌/产品DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "brand",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "销量",
+        "均价",
+        "渠道结构",
+        "复购率"
+      ],
+      "prohibitedMethodReason": "只按账面资产或短期利润估值会忽略品牌投入和渠道变化。"
+    },
+    {
+      "id": "BENCH-retail-1",
+      "archetypeId": "retail",
+      "archetypeName": "零售与门店",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 零售与门店 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "consumer",
+      "seedScores": {
+        "retail": 3
+      },
+      "answers": [
+        {
+          "questionId": "co-driver",
+          "question": "消费业务最主要的增长驱动是什么？",
+          "optionIndex": 1,
+          "answer": "新增门店、同店增长和客流"
+        },
+        {
+          "questionId": "co-channel",
+          "question": "渠道结构如何影响预测？",
+          "optionIndex": 1,
+          "answer": "直营门店为主，需要成熟店模型"
+        },
+        {
+          "questionId": "co-unit",
+          "question": "最有解释力的经营单元是什么？",
+          "optionIndex": 1,
+          "answer": "门店数 × 同店销售 × 成熟周期"
+        },
+        {
+          "questionId": "co-inventory",
+          "question": "库存和营运资本在价值判断中扮演什么角色？",
+          "optionIndex": 1,
+          "answer": "商品周转和租赁负债决定现金回报"
+        },
+        {
+          "questionId": "co-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 1,
+          "answer": "门店驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "retail",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初门店",
+        "净开店",
+        "同店增长",
+        "客单价"
+      ],
+      "prohibitedMethodReason": "仅用收入增速会掩盖开店、闭店和新店爬坡差异。"
+    },
+    {
+      "id": "BENCH-retail-2",
+      "archetypeId": "retail",
+      "archetypeName": "零售与门店",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 零售与门店 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "consumer",
+      "seedScores": {
+        "retail": 3
+      },
+      "answers": [
+        {
+          "questionId": "co-driver",
+          "question": "消费业务最主要的增长驱动是什么？",
+          "optionIndex": 1,
+          "answer": "新增门店、同店增长和客流"
+        },
+        {
+          "questionId": "co-channel",
+          "question": "渠道结构如何影响预测？",
+          "optionIndex": 1,
+          "answer": "直营门店为主，需要成熟店模型"
+        },
+        {
+          "questionId": "co-unit",
+          "question": "最有解释力的经营单元是什么？",
+          "optionIndex": 1,
+          "answer": "门店数 × 同店销售 × 成熟周期"
+        },
+        {
+          "questionId": "co-inventory",
+          "question": "库存和营运资本在价值判断中扮演什么角色？",
+          "optionIndex": 1,
+          "answer": "商品周转和租赁负债决定现金回报"
+        },
+        {
+          "questionId": "co-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 1,
+          "answer": "门店驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "retail",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初门店",
+        "净开店",
+        "同店增长",
+        "客单价"
+      ],
+      "prohibitedMethodReason": "仅用收入增速会掩盖开店、闭店和新店爬坡差异。"
+    },
+    {
+      "id": "BENCH-retail-3",
+      "archetypeId": "retail",
+      "archetypeName": "零售与门店",
+      "market": "美股",
+      "companyId": "US-005",
+      "companyName": "亚马逊",
+      "ticker": "AMZN",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "consumer",
+      "seedScores": {
+        "retail": 3
+      },
+      "answers": [
+        {
+          "questionId": "co-driver",
+          "question": "消费业务最主要的增长驱动是什么？",
+          "optionIndex": 1,
+          "answer": "新增门店、同店增长和客流"
+        },
+        {
+          "questionId": "co-channel",
+          "question": "渠道结构如何影响预测？",
+          "optionIndex": 1,
+          "answer": "直营门店为主，需要成熟店模型"
+        },
+        {
+          "questionId": "co-unit",
+          "question": "最有解释力的经营单元是什么？",
+          "optionIndex": 1,
+          "answer": "门店数 × 同店销售 × 成熟周期"
+        },
+        {
+          "questionId": "co-inventory",
+          "question": "库存和营运资本在价值判断中扮演什么角色？",
+          "optionIndex": 1,
+          "answer": "商品周转和租赁负债决定现金回报"
+        },
+        {
+          "questionId": "co-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 1,
+          "answer": "门店驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "retail",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初门店",
+        "净开店",
+        "同店增长",
+        "客单价"
+      ],
+      "prohibitedMethodReason": "仅用收入增速会掩盖开店、闭店和新店爬坡差异。"
+    },
+    {
+      "id": "BENCH-saas-1",
+      "archetypeId": "saas",
+      "archetypeName": "SaaS订阅",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · SaaS订阅 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "digital",
+      "seedScores": {
+        "saas": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 0,
+          "answer": "订阅席位或ARR"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 0,
+          "answer": "ARR、续费率、净收入留存"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 0,
+          "answer": "高毛利，销售效率决定经营杠杆"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 0,
+          "answer": "研发和销售获客"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 0,
+          "answer": "订阅DCF + EV/Revenue"
+        }
+      ],
+      "expectedPrimary": "saas",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初ARR",
+        "新增ARR",
+        "净收入留存率",
+        "流失率"
+      ],
+      "prohibitedMethodReason": "亏损期P/E无意义；只用收入倍数而不看留存和增长质量会误判。"
+    },
+    {
+      "id": "BENCH-saas-2",
+      "archetypeId": "saas",
+      "archetypeName": "SaaS订阅",
+      "market": "港股",
+      "companyId": "HK-001",
+      "companyName": "腾讯控股",
+      "ticker": "00700",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "digital",
+      "seedScores": {
+        "saas": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 0,
+          "answer": "订阅席位或ARR"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 0,
+          "answer": "ARR、续费率、净收入留存"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 0,
+          "answer": "高毛利，销售效率决定经营杠杆"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 0,
+          "answer": "研发和销售获客"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 0,
+          "answer": "订阅DCF + EV/Revenue"
+        }
+      ],
+      "expectedPrimary": "saas",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初ARR",
+        "新增ARR",
+        "净收入留存率",
+        "流失率"
+      ],
+      "prohibitedMethodReason": "亏损期P/E无意义；只用收入倍数而不看留存和增长质量会误判。"
+    },
+    {
+      "id": "BENCH-saas-3",
+      "archetypeId": "saas",
+      "archetypeName": "SaaS订阅",
+      "market": "美股",
+      "companyId": "US-003",
+      "companyName": "谷歌-A",
+      "ticker": "GOOGL",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "digital",
+      "seedScores": {
+        "saas": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 0,
+          "answer": "订阅席位或ARR"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 0,
+          "answer": "ARR、续费率、净收入留存"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 0,
+          "answer": "高毛利，销售效率决定经营杠杆"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 0,
+          "answer": "研发和销售获客"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 0,
+          "answer": "订阅DCF + EV/Revenue"
+        }
+      ],
+      "expectedPrimary": "saas",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初ARR",
+        "新增ARR",
+        "净收入留存率",
+        "流失率"
+      ],
+      "prohibitedMethodReason": "亏损期P/E无意义；只用收入倍数而不看留存和增长质量会误判。"
+    },
+    {
+      "id": "BENCH-platform-1",
+      "archetypeId": "platform",
+      "archetypeName": "平台与市场",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 平台与市场 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "digital",
+      "seedScores": {
+        "platform": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 1,
+          "answer": "交易佣金、抽成或支付费率"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 1,
+          "answer": "GMV、活跃买卖双方、抽佣率"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 1,
+          "answer": "网络效应增强，履约/补贴决定利润"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 1,
+          "answer": "生态补贴、履约网络和支付基础设施"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 1,
+          "answer": "GMV驱动DCF + EV/Revenue"
+        }
+      ],
+      "expectedPrimary": "platform",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "活跃用户",
+        "交易频次",
+        "客单价",
+        "GMV"
+      ],
+      "prohibitedMethodReason": "把GMV当收入或忽略补贴和履约成本会严重高估。"
+    },
+    {
+      "id": "BENCH-platform-2",
+      "archetypeId": "platform",
+      "archetypeName": "平台与市场",
+      "market": "港股",
+      "companyId": "HK-001",
+      "companyName": "腾讯控股",
+      "ticker": "00700",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "digital",
+      "seedScores": {
+        "platform": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 1,
+          "answer": "交易佣金、抽成或支付费率"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 1,
+          "answer": "GMV、活跃买卖双方、抽佣率"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 1,
+          "answer": "网络效应增强，履约/补贴决定利润"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 1,
+          "answer": "生态补贴、履约网络和支付基础设施"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 1,
+          "answer": "GMV驱动DCF + EV/Revenue"
+        }
+      ],
+      "expectedPrimary": "platform",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "活跃用户",
+        "交易频次",
+        "客单价",
+        "GMV"
+      ],
+      "prohibitedMethodReason": "把GMV当收入或忽略补贴和履约成本会严重高估。"
+    },
+    {
+      "id": "BENCH-platform-3",
+      "archetypeId": "platform",
+      "archetypeName": "平台与市场",
+      "market": "美股",
+      "companyId": "US-005",
+      "companyName": "亚马逊",
+      "ticker": "AMZN",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "digital",
+      "seedScores": {
+        "platform": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 1,
+          "answer": "交易佣金、抽成或支付费率"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 1,
+          "answer": "GMV、活跃买卖双方、抽佣率"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 1,
+          "answer": "网络效应增强，履约/补贴决定利润"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 1,
+          "answer": "生态补贴、履约网络和支付基础设施"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 1,
+          "answer": "GMV驱动DCF + EV/Revenue"
+        }
+      ],
+      "expectedPrimary": "platform",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "活跃用户",
+        "交易频次",
+        "客单价",
+        "GMV"
+      ],
+      "prohibitedMethodReason": "把GMV当收入或忽略补贴和履约成本会严重高估。"
+    },
+    {
+      "id": "BENCH-media-1",
+      "archetypeId": "media",
+      "archetypeName": "广告内容与游戏",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 广告内容与游戏 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "digital",
+      "seedScores": {
+        "media": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 2,
+          "answer": "广告、内容发行或游戏流水"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 2,
+          "answer": "MAU、ARPU、付费率和内容流水"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 2,
+          "answer": "内容投入和爆款周期导致利润波动"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 2,
+          "answer": "内容版权、制作和发行"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 2,
+          "answer": "分部SOTP + FCFF DCF"
+        }
+      ],
+      "expectedPrimary": "media",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "MAU/付费用户",
+        "ARPU",
+        "广告加载率",
+        "内容上线"
+      ],
+      "prohibitedMethodReason": "单一P/E无法处理爆款、版号、内容周期和平台分部差异。"
+    },
+    {
+      "id": "BENCH-media-2",
+      "archetypeId": "media",
+      "archetypeName": "广告内容与游戏",
+      "market": "港股",
+      "companyId": "HK-001",
+      "companyName": "腾讯控股",
+      "ticker": "00700",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "digital",
+      "seedScores": {
+        "media": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 2,
+          "answer": "广告、内容发行或游戏流水"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 2,
+          "answer": "MAU、ARPU、付费率和内容流水"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 2,
+          "answer": "内容投入和爆款周期导致利润波动"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 2,
+          "answer": "内容版权、制作和发行"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 2,
+          "answer": "分部SOTP + FCFF DCF"
+        }
+      ],
+      "expectedPrimary": "media",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "MAU/付费用户",
+        "ARPU",
+        "广告加载率",
+        "内容上线"
+      ],
+      "prohibitedMethodReason": "单一P/E无法处理爆款、版号、内容周期和平台分部差异。"
+    },
+    {
+      "id": "BENCH-media-3",
+      "archetypeId": "media",
+      "archetypeName": "广告内容与游戏",
+      "market": "美股",
+      "companyId": "US-003",
+      "companyName": "谷歌-A",
+      "ticker": "GOOGL",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "digital",
+      "seedScores": {
+        "media": 3
+      },
+      "answers": [
+        {
+          "questionId": "di-revenue",
+          "question": "数字业务的主要收费模式是什么？",
+          "optionIndex": 2,
+          "answer": "广告、内容发行或游戏流水"
+        },
+        {
+          "questionId": "di-kpi",
+          "question": "哪个用户指标最能解释收入？",
+          "optionIndex": 2,
+          "answer": "MAU、ARPU、付费率和内容流水"
+        },
+        {
+          "questionId": "di-economics",
+          "question": "规模扩大后利润率如何变化？",
+          "optionIndex": 2,
+          "answer": "内容投入和爆款周期导致利润波动"
+        },
+        {
+          "questionId": "di-capital",
+          "question": "主要再投资体现在哪里？",
+          "optionIndex": 2,
+          "answer": "内容版权、制作和发行"
+        },
+        {
+          "questionId": "di-anchor",
+          "question": "哪种估值框架最能解释当前阶段？",
+          "optionIndex": 2,
+          "answer": "分部SOTP + FCFF DCF"
+        }
+      ],
+      "expectedPrimary": "media",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "MAU/付费用户",
+        "ARPU",
+        "广告加载率",
+        "内容上线"
+      ],
+      "prohibitedMethodReason": "单一P/E无法处理爆款、版号、内容周期和平台分部差异。"
+    },
+    {
+      "id": "BENCH-semiconductor-1",
+      "archetypeId": "semiconductor",
+      "archetypeName": "半导体",
+      "market": "A股",
+      "companyId": "CN-051",
+      "companyName": "兆易创新",
+      "ticker": "603986",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "semiconductor": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 0,
+          "answer": "晶圆/芯片出货、ASP和产能"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "库存周期、资本开支和制程迭代"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 0,
+          "answer": "工艺、良率、IP和先进制程"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 0,
+          "answer": "晶圆厂/设备投入巨大，需做中周期DCF"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 0,
+          "answer": "周期化DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "semiconductor",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "晶圆/芯片出货",
+        "ASP",
+        "产能",
+        "利用率"
+      ],
+      "prohibitedMethodReason": "峰值利润P/E会低估周期风险；忽略资本开支会高估自由现金流。"
+    },
+    {
+      "id": "BENCH-semiconductor-2",
+      "archetypeId": "semiconductor",
+      "archetypeName": "半导体",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 半导体 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "semiconductor": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 0,
+          "answer": "晶圆/芯片出货、ASP和产能"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "库存周期、资本开支和制程迭代"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 0,
+          "answer": "工艺、良率、IP和先进制程"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 0,
+          "answer": "晶圆厂/设备投入巨大，需做中周期DCF"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 0,
+          "answer": "周期化DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "semiconductor",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "晶圆/芯片出货",
+        "ASP",
+        "产能",
+        "利用率"
+      ],
+      "prohibitedMethodReason": "峰值利润P/E会低估周期风险；忽略资本开支会高估自由现金流。"
+    },
+    {
+      "id": "BENCH-semiconductor-3",
+      "archetypeId": "semiconductor",
+      "archetypeName": "半导体",
+      "market": "美股",
+      "companyId": "US-001",
+      "companyName": "英伟达",
+      "ticker": "NVDA",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "semiconductor": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 0,
+          "answer": "晶圆/芯片出货、ASP和产能"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "库存周期、资本开支和制程迭代"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 0,
+          "answer": "工艺、良率、IP和先进制程"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 0,
+          "answer": "晶圆厂/设备投入巨大，需做中周期DCF"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 0,
+          "answer": "周期化DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "semiconductor",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "晶圆/芯片出货",
+        "ASP",
+        "产能",
+        "利用率"
+      ],
+      "prohibitedMethodReason": "峰值利润P/E会低估周期风险；忽略资本开支会高估自由现金流。"
+    },
+    {
+      "id": "BENCH-hardware-1",
+      "archetypeId": "hardware",
+      "archetypeName": "电子硬件",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 电子硬件 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "hardware": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 1,
+          "answer": "整机/零部件出货、ASP和BOM"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "消费电子换机和客户产品周期"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 1,
+          "answer": "供应链、客户认证和产品组合"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 1,
+          "answer": "外包制造为主，库存和应收更重要"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 1,
+          "answer": "产品驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "hardware",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "出货量",
+        "ASP",
+        "产品组合",
+        "BOM成本"
+      ],
+      "prohibitedMethodReason": "只外推历史毛利率会忽略新品切换和库存减值。"
+    },
+    {
+      "id": "BENCH-hardware-2",
+      "archetypeId": "hardware",
+      "archetypeName": "电子硬件",
+      "market": "港股",
+      "companyId": "HK-022",
+      "companyName": "小米集团-W",
+      "ticker": "01810",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "hardware": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 1,
+          "answer": "整机/零部件出货、ASP和BOM"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "消费电子换机和客户产品周期"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 1,
+          "answer": "供应链、客户认证和产品组合"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 1,
+          "answer": "外包制造为主，库存和应收更重要"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 1,
+          "answer": "产品驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "hardware",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "出货量",
+        "ASP",
+        "产品组合",
+        "BOM成本"
+      ],
+      "prohibitedMethodReason": "只外推历史毛利率会忽略新品切换和库存减值。"
+    },
+    {
+      "id": "BENCH-hardware-3",
+      "archetypeId": "hardware",
+      "archetypeName": "电子硬件",
+      "market": "美股",
+      "companyId": "US-002",
+      "companyName": "苹果",
+      "ticker": "AAPL",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "hardware": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 1,
+          "answer": "整机/零部件出货、ASP和BOM"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "消费电子换机和客户产品周期"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 1,
+          "answer": "供应链、客户认证和产品组合"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 1,
+          "answer": "外包制造为主，库存和应收更重要"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 1,
+          "answer": "产品驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "hardware",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "出货量",
+        "ASP",
+        "产品组合",
+        "BOM成本"
+      ],
+      "prohibitedMethodReason": "只外推历史毛利率会忽略新品切换和库存减值。"
+    },
+    {
+      "id": "BENCH-cyclical-1",
+      "archetypeId": "cyclical",
+      "archetypeName": "周期制造",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 周期制造 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "industrial_project",
+      "seedScores": {
+        "cyclical": 3
+      },
+      "answers": [
+        {
+          "questionId": "ip-revenue",
+          "question": "收入预测更依赖产量还是项目转化？",
+          "optionIndex": 0,
+          "answer": "产能 × 开工率 × 产品价格"
+        },
+        {
+          "questionId": "ip-margin",
+          "question": "利润率波动最主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "原材料、产品价差和开工率"
+        },
+        {
+          "questionId": "ip-balance",
+          "question": "资产负债表的关键风险是什么？",
+          "optionIndex": 0,
+          "answer": "库存和固定资产周期"
+        },
+        {
+          "questionId": "ip-normalize",
+          "question": "是否需要使用中周期假设？",
+          "optionIndex": 0,
+          "answer": "需要用中周期价格和利润率"
+        },
+        {
+          "questionId": "ip-anchor",
+          "question": "哪种估值锚最有解释力？",
+          "optionIndex": 0,
+          "answer": "中周期EV/EBITDA + 周期化DCF"
+        }
+      ],
+      "expectedPrimary": "cyclical",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "产能",
+        "开工率",
+        "产品价格",
+        "单位成本"
+      ],
+      "prohibitedMethodReason": "用现货峰值利润或单年P/E会放大估值偏差。"
+    },
+    {
+      "id": "BENCH-cyclical-2",
+      "archetypeId": "cyclical",
+      "archetypeName": "周期制造",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 周期制造 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "industrial_project",
+      "seedScores": {
+        "cyclical": 3
+      },
+      "answers": [
+        {
+          "questionId": "ip-revenue",
+          "question": "收入预测更依赖产量还是项目转化？",
+          "optionIndex": 0,
+          "answer": "产能 × 开工率 × 产品价格"
+        },
+        {
+          "questionId": "ip-margin",
+          "question": "利润率波动最主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "原材料、产品价差和开工率"
+        },
+        {
+          "questionId": "ip-balance",
+          "question": "资产负债表的关键风险是什么？",
+          "optionIndex": 0,
+          "answer": "库存和固定资产周期"
+        },
+        {
+          "questionId": "ip-normalize",
+          "question": "是否需要使用中周期假设？",
+          "optionIndex": 0,
+          "answer": "需要用中周期价格和利润率"
+        },
+        {
+          "questionId": "ip-anchor",
+          "question": "哪种估值锚最有解释力？",
+          "optionIndex": 0,
+          "answer": "中周期EV/EBITDA + 周期化DCF"
+        }
+      ],
+      "expectedPrimary": "cyclical",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "产能",
+        "开工率",
+        "产品价格",
+        "单位成本"
+      ],
+      "prohibitedMethodReason": "用现货峰值利润或单年P/E会放大估值偏差。"
+    },
+    {
+      "id": "BENCH-cyclical-3",
+      "archetypeId": "cyclical",
+      "archetypeName": "周期制造",
+      "market": "美股",
+      "companyId": "US-019",
+      "companyName": "维萨",
+      "ticker": "V",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "industrial_project",
+      "seedScores": {
+        "cyclical": 3
+      },
+      "answers": [
+        {
+          "questionId": "ip-revenue",
+          "question": "收入预测更依赖产量还是项目转化？",
+          "optionIndex": 0,
+          "answer": "产能 × 开工率 × 产品价格"
+        },
+        {
+          "questionId": "ip-margin",
+          "question": "利润率波动最主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "原材料、产品价差和开工率"
+        },
+        {
+          "questionId": "ip-balance",
+          "question": "资产负债表的关键风险是什么？",
+          "optionIndex": 0,
+          "answer": "库存和固定资产周期"
+        },
+        {
+          "questionId": "ip-normalize",
+          "question": "是否需要使用中周期假设？",
+          "optionIndex": 0,
+          "answer": "需要用中周期价格和利润率"
+        },
+        {
+          "questionId": "ip-anchor",
+          "question": "哪种估值锚最有解释力？",
+          "optionIndex": 0,
+          "answer": "中周期EV/EBITDA + 周期化DCF"
+        }
+      ],
+      "expectedPrimary": "cyclical",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "产能",
+        "开工率",
+        "产品价格",
+        "单位成本"
+      ],
+      "prohibitedMethodReason": "用现货峰值利润或单年P/E会放大估值偏差。"
+    },
+    {
+      "id": "BENCH-engineering-1",
+      "archetypeId": "engineering",
+      "archetypeName": "工程与项目",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 工程与项目 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "industrial_project",
+      "seedScores": {
+        "engineering": 3
+      },
+      "answers": [
+        {
+          "questionId": "ip-revenue",
+          "question": "收入预测更依赖产量还是项目转化？",
+          "optionIndex": 1,
+          "answer": "订单 × 转化率 × 项目进度"
+        },
+        {
+          "questionId": "ip-margin",
+          "question": "利润率波动最主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "项目结构、成本控制和回款"
+        },
+        {
+          "questionId": "ip-balance",
+          "question": "资产负债表的关键风险是什么？",
+          "optionIndex": 1,
+          "answer": "合同资产、应收和项目垫资"
+        },
+        {
+          "questionId": "ip-normalize",
+          "question": "是否需要使用中周期假设？",
+          "optionIndex": 1,
+          "answer": "应按项目订单和交付节奏逐年预测"
+        },
+        {
+          "questionId": "ip-anchor",
+          "question": "哪种估值锚最有解释力？",
+          "optionIndex": 1,
+          "answer": "订单驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "engineering",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新签订单",
+        "在手订单",
+        "转化率",
+        "项目毛利率"
+      ],
+      "prohibitedMethodReason": "只看收入利润会忽略合同资产、垫资和项目风险。"
+    },
+    {
+      "id": "BENCH-engineering-2",
+      "archetypeId": "engineering",
+      "archetypeName": "工程与项目",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 工程与项目 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "industrial_project",
+      "seedScores": {
+        "engineering": 3
+      },
+      "answers": [
+        {
+          "questionId": "ip-revenue",
+          "question": "收入预测更依赖产量还是项目转化？",
+          "optionIndex": 1,
+          "answer": "订单 × 转化率 × 项目进度"
+        },
+        {
+          "questionId": "ip-margin",
+          "question": "利润率波动最主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "项目结构、成本控制和回款"
+        },
+        {
+          "questionId": "ip-balance",
+          "question": "资产负债表的关键风险是什么？",
+          "optionIndex": 1,
+          "answer": "合同资产、应收和项目垫资"
+        },
+        {
+          "questionId": "ip-normalize",
+          "question": "是否需要使用中周期假设？",
+          "optionIndex": 1,
+          "answer": "应按项目订单和交付节奏逐年预测"
+        },
+        {
+          "questionId": "ip-anchor",
+          "question": "哪种估值锚最有解释力？",
+          "optionIndex": 1,
+          "answer": "订单驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "engineering",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新签订单",
+        "在手订单",
+        "转化率",
+        "项目毛利率"
+      ],
+      "prohibitedMethodReason": "只看收入利润会忽略合同资产、垫资和项目风险。"
+    },
+    {
+      "id": "BENCH-engineering-3",
+      "archetypeId": "engineering",
+      "archetypeName": "工程与项目",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 工程与项目 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "industrial_project",
+      "seedScores": {
+        "engineering": 3
+      },
+      "answers": [
+        {
+          "questionId": "ip-revenue",
+          "question": "收入预测更依赖产量还是项目转化？",
+          "optionIndex": 1,
+          "answer": "订单 × 转化率 × 项目进度"
+        },
+        {
+          "questionId": "ip-margin",
+          "question": "利润率波动最主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "项目结构、成本控制和回款"
+        },
+        {
+          "questionId": "ip-balance",
+          "question": "资产负债表的关键风险是什么？",
+          "optionIndex": 1,
+          "answer": "合同资产、应收和项目垫资"
+        },
+        {
+          "questionId": "ip-normalize",
+          "question": "是否需要使用中周期假设？",
+          "optionIndex": 1,
+          "answer": "应按项目订单和交付节奏逐年预测"
+        },
+        {
+          "questionId": "ip-anchor",
+          "question": "哪种估值锚最有解释力？",
+          "optionIndex": 1,
+          "answer": "订单驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "engineering",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新签订单",
+        "在手订单",
+        "转化率",
+        "项目毛利率"
+      ],
+      "prohibitedMethodReason": "只看收入利润会忽略合同资产、垫资和项目风险。"
+    },
+    {
+      "id": "BENCH-auto-1",
+      "archetypeId": "auto",
+      "archetypeName": "汽车与新能源车",
+      "market": "A股",
+      "companyId": "CN-019",
+      "companyName": "比亚迪",
+      "ticker": "002594",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "auto": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 2,
+          "answer": "车型销量、ASP和单车毛利"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 2,
+          "answer": "车型周期、补贴和价格竞争"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 2,
+          "answer": "品牌、平台、软件和规模制造"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 2,
+          "answer": "产线与研发投入高，新能源业务需分部"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 2,
+          "answer": "产品/SOTP DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "auto",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "车型销量",
+        "ASP",
+        "单车毛利",
+        "电池成本"
+      ],
+      "prohibitedMethodReason": "仅按整车销量或P/S会忽略价格战、资本开支和售后价值。"
+    },
+    {
+      "id": "BENCH-auto-2",
+      "archetypeId": "auto",
+      "archetypeName": "汽车与新能源车",
+      "market": "港股",
+      "companyId": "HK-018",
+      "companyName": "比亚迪股份",
+      "ticker": "01211",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "auto": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 2,
+          "answer": "车型销量、ASP和单车毛利"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 2,
+          "answer": "车型周期、补贴和价格竞争"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 2,
+          "answer": "品牌、平台、软件和规模制造"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 2,
+          "answer": "产线与研发投入高，新能源业务需分部"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 2,
+          "answer": "产品/SOTP DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "auto",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "车型销量",
+        "ASP",
+        "单车毛利",
+        "电池成本"
+      ],
+      "prohibitedMethodReason": "仅按整车销量或P/S会忽略价格战、资本开支和售后价值。"
+    },
+    {
+      "id": "BENCH-auto-3",
+      "archetypeId": "auto",
+      "archetypeName": "汽车与新能源车",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 汽车与新能源车 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "technology_manufacturing",
+      "seedScores": {
+        "auto": 3
+      },
+      "answers": [
+        {
+          "questionId": "tm-product",
+          "question": "预测应从哪一类产品单位开始？",
+          "optionIndex": 2,
+          "answer": "车型销量、ASP和单车毛利"
+        },
+        {
+          "questionId": "tm-cycle",
+          "question": "周期性主要来自哪里？",
+          "optionIndex": 2,
+          "answer": "车型周期、补贴和价格竞争"
+        },
+        {
+          "questionId": "tm-moat",
+          "question": "竞争优势最主要来自什么？",
+          "optionIndex": 2,
+          "answer": "品牌、平台、软件和规模制造"
+        },
+        {
+          "questionId": "tm-capital",
+          "question": "资本开支和营运资本压力如何？",
+          "optionIndex": 2,
+          "answer": "产线与研发投入高，新能源业务需分部"
+        },
+        {
+          "questionId": "tm-anchor",
+          "question": "应采用哪一种主估值框架？",
+          "optionIndex": 2,
+          "answer": "产品/SOTP DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "auto",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "车型销量",
+        "ASP",
+        "单车毛利",
+        "电池成本"
+      ],
+      "prohibitedMethodReason": "仅按整车销量或P/S会忽略价格战、资本开支和售后价值。"
+    },
+    {
+      "id": "BENCH-airline-1",
+      "archetypeId": "airline",
+      "archetypeName": "航空",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航空 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "transportation",
+      "seedScores": {
+        "airline": 3
+      },
+      "answers": [
+        {
+          "questionId": "tr-unit",
+          "question": "运输业务的核心预测单位是什么？",
+          "optionIndex": 0,
+          "answer": "ASK/RPK、客座率和票价"
+        },
+        {
+          "questionId": "tr-cycle",
+          "question": "周期波动最主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "油价、汇率、票价和客座率"
+        },
+        {
+          "questionId": "tr-assets",
+          "question": "资产价值是否提供重要估值底线？",
+          "optionIndex": 0,
+          "answer": "机队与租赁负债需要单独建模"
+        },
+        {
+          "questionId": "tr-normalize",
+          "question": "盈利预测应采用怎样的基准？",
+          "optionIndex": 0,
+          "answer": "正常化票价、油价和客座率"
+        },
+        {
+          "questionId": "tr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "EV/EBITDAR + 机队DCF"
+        }
+      ],
+      "expectedPrimary": "airline",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "ASK",
+        "客座率",
+        "收益率",
+        "燃油价格"
+      ],
+      "prohibitedMethodReason": "正常P/E在周期低谷或高峰不可比；需还原租赁负债。"
+    },
+    {
+      "id": "BENCH-airline-2",
+      "archetypeId": "airline",
+      "archetypeName": "航空",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航空 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "transportation",
+      "seedScores": {
+        "airline": 3
+      },
+      "answers": [
+        {
+          "questionId": "tr-unit",
+          "question": "运输业务的核心预测单位是什么？",
+          "optionIndex": 0,
+          "answer": "ASK/RPK、客座率和票价"
+        },
+        {
+          "questionId": "tr-cycle",
+          "question": "周期波动最主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "油价、汇率、票价和客座率"
+        },
+        {
+          "questionId": "tr-assets",
+          "question": "资产价值是否提供重要估值底线？",
+          "optionIndex": 0,
+          "answer": "机队与租赁负债需要单独建模"
+        },
+        {
+          "questionId": "tr-normalize",
+          "question": "盈利预测应采用怎样的基准？",
+          "optionIndex": 0,
+          "answer": "正常化票价、油价和客座率"
+        },
+        {
+          "questionId": "tr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "EV/EBITDAR + 机队DCF"
+        }
+      ],
+      "expectedPrimary": "airline",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "ASK",
+        "客座率",
+        "收益率",
+        "燃油价格"
+      ],
+      "prohibitedMethodReason": "正常P/E在周期低谷或高峰不可比；需还原租赁负债。"
+    },
+    {
+      "id": "BENCH-airline-3",
+      "archetypeId": "airline",
+      "archetypeName": "航空",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航空 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "transportation",
+      "seedScores": {
+        "airline": 3
+      },
+      "answers": [
+        {
+          "questionId": "tr-unit",
+          "question": "运输业务的核心预测单位是什么？",
+          "optionIndex": 0,
+          "answer": "ASK/RPK、客座率和票价"
+        },
+        {
+          "questionId": "tr-cycle",
+          "question": "周期波动最主要来自哪里？",
+          "optionIndex": 0,
+          "answer": "油价、汇率、票价和客座率"
+        },
+        {
+          "questionId": "tr-assets",
+          "question": "资产价值是否提供重要估值底线？",
+          "optionIndex": 0,
+          "answer": "机队与租赁负债需要单独建模"
+        },
+        {
+          "questionId": "tr-normalize",
+          "question": "盈利预测应采用怎样的基准？",
+          "optionIndex": 0,
+          "answer": "正常化票价、油价和客座率"
+        },
+        {
+          "questionId": "tr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "EV/EBITDAR + 机队DCF"
+        }
+      ],
+      "expectedPrimary": "airline",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "ASK",
+        "客座率",
+        "收益率",
+        "燃油价格"
+      ],
+      "prohibitedMethodReason": "正常P/E在周期低谷或高峰不可比；需还原租赁负债。"
+    },
+    {
+      "id": "BENCH-shipping-1",
+      "archetypeId": "shipping",
+      "archetypeName": "航运",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航运 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "transportation",
+      "seedScores": {
+        "shipping": 3
+      },
+      "answers": [
+        {
+          "questionId": "tr-unit",
+          "question": "运输业务的核心预测单位是什么？",
+          "optionIndex": 1,
+          "answer": "可用运力、运价和船队天数"
+        },
+        {
+          "questionId": "tr-cycle",
+          "question": "周期波动最主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "供需、运价指数和船队交付"
+        },
+        {
+          "questionId": "tr-assets",
+          "question": "资产价值是否提供重要估值底线？",
+          "optionIndex": 1,
+          "answer": "船队二手价值和订单簿很重要"
+        },
+        {
+          "questionId": "tr-normalize",
+          "question": "盈利预测应采用怎样的基准？",
+          "optionIndex": 1,
+          "answer": "中周期运价和船队供给"
+        },
+        {
+          "questionId": "tr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "NAV + 中周期EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "shipping",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可用运力",
+        "运价",
+        "利用率",
+        "燃油成本"
+      ],
+      "prohibitedMethodReason": "峰值运价下P/E会产生错误便宜信号。"
+    },
+    {
+      "id": "BENCH-shipping-2",
+      "archetypeId": "shipping",
+      "archetypeName": "航运",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航运 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "transportation",
+      "seedScores": {
+        "shipping": 3
+      },
+      "answers": [
+        {
+          "questionId": "tr-unit",
+          "question": "运输业务的核心预测单位是什么？",
+          "optionIndex": 1,
+          "answer": "可用运力、运价和船队天数"
+        },
+        {
+          "questionId": "tr-cycle",
+          "question": "周期波动最主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "供需、运价指数和船队交付"
+        },
+        {
+          "questionId": "tr-assets",
+          "question": "资产价值是否提供重要估值底线？",
+          "optionIndex": 1,
+          "answer": "船队二手价值和订单簿很重要"
+        },
+        {
+          "questionId": "tr-normalize",
+          "question": "盈利预测应采用怎样的基准？",
+          "optionIndex": 1,
+          "answer": "中周期运价和船队供给"
+        },
+        {
+          "questionId": "tr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "NAV + 中周期EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "shipping",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可用运力",
+        "运价",
+        "利用率",
+        "燃油成本"
+      ],
+      "prohibitedMethodReason": "峰值运价下P/E会产生错误便宜信号。"
+    },
+    {
+      "id": "BENCH-shipping-3",
+      "archetypeId": "shipping",
+      "archetypeName": "航运",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航运 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "transportation",
+      "seedScores": {
+        "shipping": 3
+      },
+      "answers": [
+        {
+          "questionId": "tr-unit",
+          "question": "运输业务的核心预测单位是什么？",
+          "optionIndex": 1,
+          "answer": "可用运力、运价和船队天数"
+        },
+        {
+          "questionId": "tr-cycle",
+          "question": "周期波动最主要来自哪里？",
+          "optionIndex": 1,
+          "answer": "供需、运价指数和船队交付"
+        },
+        {
+          "questionId": "tr-assets",
+          "question": "资产价值是否提供重要估值底线？",
+          "optionIndex": 1,
+          "answer": "船队二手价值和订单簿很重要"
+        },
+        {
+          "questionId": "tr-normalize",
+          "question": "盈利预测应采用怎样的基准？",
+          "optionIndex": 1,
+          "answer": "中周期运价和船队供给"
+        },
+        {
+          "questionId": "tr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "NAV + 中周期EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "shipping",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可用运力",
+        "运价",
+        "利用率",
+        "燃油成本"
+      ],
+      "prohibitedMethodReason": "峰值运价下P/E会产生错误便宜信号。"
+    },
+    {
+      "id": "BENCH-utility-1",
+      "archetypeId": "utility",
+      "archetypeName": "公用事业",
+      "market": "A股",
+      "companyId": "CN-021",
+      "companyName": "长江电力",
+      "ticker": "600900",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "utility": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 0,
+          "answer": "受监管资产基数和准许回报"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 0,
+          "answer": "监管电价/气价/水价"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 0,
+          "answer": "持续维护和扩张资本开支"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 0,
+          "answer": "准许回报或监管规则变化"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "DDM/FCFE + 受监管资产回报"
+        }
+      ],
+      "expectedPrimary": "utility",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "装机/供给量",
+        "利用率",
+        "上网/服务价格",
+        "燃料成本"
+      ],
+      "prohibitedMethodReason": "不考虑监管定价和负债结构的通用DCF会低估风险。"
+    },
+    {
+      "id": "BENCH-utility-2",
+      "archetypeId": "utility",
+      "archetypeName": "公用事业",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 公用事业 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "utility": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 0,
+          "answer": "受监管资产基数和准许回报"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 0,
+          "answer": "监管电价/气价/水价"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 0,
+          "answer": "持续维护和扩张资本开支"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 0,
+          "answer": "准许回报或监管规则变化"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "DDM/FCFE + 受监管资产回报"
+        }
+      ],
+      "expectedPrimary": "utility",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "装机/供给量",
+        "利用率",
+        "上网/服务价格",
+        "燃料成本"
+      ],
+      "prohibitedMethodReason": "不考虑监管定价和负债结构的通用DCF会低估风险。"
+    },
+    {
+      "id": "BENCH-utility-3",
+      "archetypeId": "utility",
+      "archetypeName": "公用事业",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 公用事业 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "utility": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 0,
+          "answer": "受监管资产基数和准许回报"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 0,
+          "answer": "监管电价/气价/水价"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 0,
+          "answer": "持续维护和扩张资本开支"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 0,
+          "answer": "准许回报或监管规则变化"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "DDM/FCFE + 受监管资产回报"
+        }
+      ],
+      "expectedPrimary": "utility",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "装机/供给量",
+        "利用率",
+        "上网/服务价格",
+        "燃料成本"
+      ],
+      "prohibitedMethodReason": "不考虑监管定价和负债结构的通用DCF会低估风险。"
+    },
+    {
+      "id": "BENCH-renewable-1",
+      "archetypeId": "renewable",
+      "archetypeName": "可再生能源项目",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 可再生能源项目 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "renewable": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 1,
+          "answer": "单个发电项目装机和利用小时"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 1,
+          "answer": "PPA、补贴和项目合同"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 1,
+          "answer": "项目融资和单项目现金流"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 1,
+          "answer": "补贴/PPA、并网和资源波动"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "项目DCF + NAV"
+        }
+      ],
+      "expectedPrimary": "renewable",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "项目装机",
+        "利用小时",
+        "电价",
+        "弃电率"
+      ],
+      "prohibitedMethodReason": "合并口径P/E会掩盖不同项目年限和融资结构。"
+    },
+    {
+      "id": "BENCH-renewable-2",
+      "archetypeId": "renewable",
+      "archetypeName": "可再生能源项目",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 可再生能源项目 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "renewable": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 1,
+          "answer": "单个发电项目装机和利用小时"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 1,
+          "answer": "PPA、补贴和项目合同"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 1,
+          "answer": "项目融资和单项目现金流"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 1,
+          "answer": "补贴/PPA、并网和资源波动"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "项目DCF + NAV"
+        }
+      ],
+      "expectedPrimary": "renewable",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "项目装机",
+        "利用小时",
+        "电价",
+        "弃电率"
+      ],
+      "prohibitedMethodReason": "合并口径P/E会掩盖不同项目年限和融资结构。"
+    },
+    {
+      "id": "BENCH-renewable-3",
+      "archetypeId": "renewable",
+      "archetypeName": "可再生能源项目",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 可再生能源项目 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "renewable": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 1,
+          "answer": "单个发电项目装机和利用小时"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 1,
+          "answer": "PPA、补贴和项目合同"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 1,
+          "answer": "项目融资和单项目现金流"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 1,
+          "answer": "补贴/PPA、并网和资源波动"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "项目DCF + NAV"
+        }
+      ],
+      "expectedPrimary": "renewable",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "项目装机",
+        "利用小时",
+        "电价",
+        "弃电率"
+      ],
+      "prohibitedMethodReason": "合并口径P/E会掩盖不同项目年限和融资结构。"
+    },
+    {
+      "id": "BENCH-telecom-1",
+      "archetypeId": "telecom",
+      "archetypeName": "通信与铁塔",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 通信与铁塔 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "telecom": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 2,
+          "answer": "用户/站址、ARPU和流失率"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 2,
+          "answer": "套餐价格、竞争和监管共同决定"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 2,
+          "answer": "频谱、网络和站址投资"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 2,
+          "answer": "价格战、流失率和牌照变化"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "FCFF DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "telecom",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "用户/站址",
+        "ARPU/租户率",
+        "流失率",
+        "网络成本"
+      ],
+      "prohibitedMethodReason": "忽略频谱、租赁和资本开支的P/E比较不完整。"
+    },
+    {
+      "id": "BENCH-telecom-2",
+      "archetypeId": "telecom",
+      "archetypeName": "通信与铁塔",
+      "market": "港股",
+      "companyId": "HK-008",
+      "companyName": "中国移动",
+      "ticker": "00941",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "telecom": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 2,
+          "answer": "用户/站址、ARPU和流失率"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 2,
+          "answer": "套餐价格、竞争和监管共同决定"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 2,
+          "answer": "频谱、网络和站址投资"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 2,
+          "answer": "价格战、流失率和牌照变化"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "FCFF DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "telecom",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "用户/站址",
+        "ARPU/租户率",
+        "流失率",
+        "网络成本"
+      ],
+      "prohibitedMethodReason": "忽略频谱、租赁和资本开支的P/E比较不完整。"
+    },
+    {
+      "id": "BENCH-telecom-3",
+      "archetypeId": "telecom",
+      "archetypeName": "通信与铁塔",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 通信与铁塔 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "regulated_infrastructure",
+      "seedScores": {
+        "telecom": 3
+      },
+      "answers": [
+        {
+          "questionId": "ri-base",
+          "question": "价值增长主要来自哪种资产或用户基数？",
+          "optionIndex": 2,
+          "answer": "用户/站址、ARPU和流失率"
+        },
+        {
+          "questionId": "ri-price",
+          "question": "价格或回报如何确定？",
+          "optionIndex": 2,
+          "answer": "套餐价格、竞争和监管共同决定"
+        },
+        {
+          "questionId": "ri-capital",
+          "question": "资本开支应怎样进入估值？",
+          "optionIndex": 2,
+          "answer": "频谱、网络和站址投资"
+        },
+        {
+          "questionId": "ri-risk",
+          "question": "最关键的失效条件是什么？",
+          "optionIndex": 2,
+          "answer": "价格战、流失率和牌照变化"
+        },
+        {
+          "questionId": "ri-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "FCFF DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "telecom",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "用户/站址",
+        "ARPU/租户率",
+        "流失率",
+        "网络成本"
+      ],
+      "prohibitedMethodReason": "忽略频谱、租赁和资本开支的P/E比较不完整。"
+    },
+    {
+      "id": "BENCH-bank-1",
+      "archetypeId": "bank",
+      "archetypeName": "银行",
+      "market": "A股",
+      "companyId": "CN-015",
+      "companyName": "招商银行",
+      "ticker": "600036",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "financial",
+      "seedScores": {
+        "bank": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 0,
+          "answer": "净息差、资产增长和信用成本"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 0,
+          "answer": "核心一级资本和风险加权资产"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 0,
+          "answer": "生息资产、净息差、不良率、拨备"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 0,
+          "answer": "信用成本和资本缺口被低估"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "P/B-ROE + DDM/FCFE"
+        }
+      ],
+      "expectedPrimary": "bank",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "生息资产",
+        "净息差",
+        "手续费",
+        "不良率"
+      ],
+      "prohibitedMethodReason": "EV/EBITDA、FCFF及净债务桥不适用于金融负债。"
+    },
+    {
+      "id": "BENCH-bank-2",
+      "archetypeId": "bank",
+      "archetypeName": "银行",
+      "market": "港股",
+      "companyId": "HK-003",
+      "companyName": "汇丰控股",
+      "ticker": "00005",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "financial",
+      "seedScores": {
+        "bank": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 0,
+          "answer": "净息差、资产增长和信用成本"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 0,
+          "answer": "核心一级资本和风险加权资产"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 0,
+          "answer": "生息资产、净息差、不良率、拨备"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 0,
+          "answer": "信用成本和资本缺口被低估"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "P/B-ROE + DDM/FCFE"
+        }
+      ],
+      "expectedPrimary": "bank",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "生息资产",
+        "净息差",
+        "手续费",
+        "不良率"
+      ],
+      "prohibitedMethodReason": "EV/EBITDA、FCFF及净债务桥不适用于金融负债。"
+    },
+    {
+      "id": "BENCH-bank-3",
+      "archetypeId": "bank",
+      "archetypeName": "银行",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 银行 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "financial",
+      "seedScores": {
+        "bank": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 0,
+          "answer": "净息差、资产增长和信用成本"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 0,
+          "answer": "核心一级资本和风险加权资产"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 0,
+          "answer": "生息资产、净息差、不良率、拨备"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 0,
+          "answer": "信用成本和资本缺口被低估"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "P/B-ROE + DDM/FCFE"
+        }
+      ],
+      "expectedPrimary": "bank",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "生息资产",
+        "净息差",
+        "手续费",
+        "不良率"
+      ],
+      "prohibitedMethodReason": "EV/EBITDA、FCFF及净债务桥不适用于金融负债。"
+    },
+    {
+      "id": "BENCH-insurance-1",
+      "archetypeId": "insurance",
+      "archetypeName": "保险",
+      "market": "A股",
+      "companyId": "CN-017",
+      "companyName": "中国平安",
+      "ticker": "601318",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "financial",
+      "seedScores": {
+        "insurance": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 1,
+          "answer": "保费、承保利润和投资收益"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 1,
+          "answer": "偿付能力和准备金"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 1,
+          "answer": "新业务价值、综合成本率、续期率"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 1,
+          "answer": "准备金、利率敏感性或承保假设错误"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "P/EV + DDM"
+        }
+      ],
+      "expectedPrimary": "insurance",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新单保费",
+        "新业务价值率",
+        "续期率",
+        "投资收益率"
+      ],
+      "prohibitedMethodReason": "通用EV/EBITDA和简单P/E无法反映准备金与资本约束。"
+    },
+    {
+      "id": "BENCH-insurance-2",
+      "archetypeId": "insurance",
+      "archetypeName": "保险",
+      "market": "港股",
+      "companyId": "HK-015",
+      "companyName": "中国平安",
+      "ticker": "02318",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "financial",
+      "seedScores": {
+        "insurance": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 1,
+          "answer": "保费、承保利润和投资收益"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 1,
+          "answer": "偿付能力和准备金"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 1,
+          "answer": "新业务价值、综合成本率、续期率"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 1,
+          "answer": "准备金、利率敏感性或承保假设错误"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "P/EV + DDM"
+        }
+      ],
+      "expectedPrimary": "insurance",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新单保费",
+        "新业务价值率",
+        "续期率",
+        "投资收益率"
+      ],
+      "prohibitedMethodReason": "通用EV/EBITDA和简单P/E无法反映准备金与资本约束。"
+    },
+    {
+      "id": "BENCH-insurance-3",
+      "archetypeId": "insurance",
+      "archetypeName": "保险",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 保险 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "financial",
+      "seedScores": {
+        "insurance": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 1,
+          "answer": "保费、承保利润和投资收益"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 1,
+          "answer": "偿付能力和准备金"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 1,
+          "answer": "新业务价值、综合成本率、续期率"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 1,
+          "answer": "准备金、利率敏感性或承保假设错误"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "P/EV + DDM"
+        }
+      ],
+      "expectedPrimary": "insurance",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新单保费",
+        "新业务价值率",
+        "续期率",
+        "投资收益率"
+      ],
+      "prohibitedMethodReason": "通用EV/EBITDA和简单P/E无法反映准备金与资本约束。"
+    },
+    {
+      "id": "BENCH-broker-1",
+      "archetypeId": "broker",
+      "archetypeName": "券商与交易所",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 券商与交易所 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "financial",
+      "seedScores": {
+        "broker": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 2,
+          "answer": "交易、投行、经纪和资本业务"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 2,
+          "answer": "净资本、杠杆和市场风险"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 2,
+          "answer": "成交额、佣金率、投行业务量"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 2,
+          "answer": "市场成交、风险敞口和自营波动"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "分部P/E + P/B"
+        }
+      ],
+      "expectedPrimary": "broker",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "市场成交额",
+        "佣金率",
+        "投行业务量",
+        "资管规模"
+      ],
+      "prohibitedMethodReason": "单一利润倍数会掩盖自营波动与资本占用。"
+    },
+    {
+      "id": "BENCH-broker-2",
+      "archetypeId": "broker",
+      "archetypeName": "券商与交易所",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 券商与交易所 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "financial",
+      "seedScores": {
+        "broker": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 2,
+          "answer": "交易、投行、经纪和资本业务"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 2,
+          "answer": "净资本、杠杆和市场风险"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 2,
+          "answer": "成交额、佣金率、投行业务量"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 2,
+          "answer": "市场成交、风险敞口和自营波动"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "分部P/E + P/B"
+        }
+      ],
+      "expectedPrimary": "broker",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "市场成交额",
+        "佣金率",
+        "投行业务量",
+        "资管规模"
+      ],
+      "prohibitedMethodReason": "单一利润倍数会掩盖自营波动与资本占用。"
+    },
+    {
+      "id": "BENCH-broker-3",
+      "archetypeId": "broker",
+      "archetypeName": "券商与交易所",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 券商与交易所 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "financial",
+      "seedScores": {
+        "broker": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 2,
+          "answer": "交易、投行、经纪和资本业务"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 2,
+          "answer": "净资本、杠杆和市场风险"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 2,
+          "answer": "成交额、佣金率、投行业务量"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 2,
+          "answer": "市场成交、风险敞口和自营波动"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "分部P/E + P/B"
+        }
+      ],
+      "expectedPrimary": "broker",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "市场成交额",
+        "佣金率",
+        "投行业务量",
+        "资管规模"
+      ],
+      "prohibitedMethodReason": "单一利润倍数会掩盖自营波动与资本占用。"
+    },
+    {
+      "id": "BENCH-assetmgmt-1",
+      "archetypeId": "assetmgmt",
+      "archetypeName": "资产管理",
+      "market": "A股",
+      "companyId": "CN-017",
+      "companyName": "中国平安",
+      "ticker": "601318",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "financial",
+      "seedScores": {
+        "assetmgmt": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 3,
+          "answer": "AUM、管理费率和净流入"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 3,
+          "answer": "资本约束较弱，主要看客户资产"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 3,
+          "answer": "期初AUM、净流入、市场表现、费率"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 3,
+          "answer": "赎回、业绩费和客户集中度"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "AUM驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "assetmgmt",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初AUM",
+        "净流入",
+        "市场表现",
+        "管理费率"
+      ],
+      "prohibitedMethodReason": "只按期末AUM或当期业绩报酬估值会放大周期。"
+    },
+    {
+      "id": "BENCH-assetmgmt-2",
+      "archetypeId": "assetmgmt",
+      "archetypeName": "资产管理",
+      "market": "港股",
+      "companyId": "HK-015",
+      "companyName": "中国平安",
+      "ticker": "02318",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "financial",
+      "seedScores": {
+        "assetmgmt": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 3,
+          "answer": "AUM、管理费率和净流入"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 3,
+          "answer": "资本约束较弱，主要看客户资产"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 3,
+          "answer": "期初AUM、净流入、市场表现、费率"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 3,
+          "answer": "赎回、业绩费和客户集中度"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "AUM驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "assetmgmt",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初AUM",
+        "净流入",
+        "市场表现",
+        "管理费率"
+      ],
+      "prohibitedMethodReason": "只按期末AUM或当期业绩报酬估值会放大周期。"
+    },
+    {
+      "id": "BENCH-assetmgmt-3",
+      "archetypeId": "assetmgmt",
+      "archetypeName": "资产管理",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 资产管理 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "financial",
+      "seedScores": {
+        "assetmgmt": 3
+      },
+      "answers": [
+        {
+          "questionId": "fi-engine",
+          "question": "金融公司的核心盈利引擎是什么？",
+          "optionIndex": 3,
+          "answer": "AUM、管理费率和净流入"
+        },
+        {
+          "questionId": "fi-capital",
+          "question": "哪一类资本约束最重要？",
+          "optionIndex": 3,
+          "answer": "资本约束较弱，主要看客户资产"
+        },
+        {
+          "questionId": "fi-kpi",
+          "question": "哪组KPI最适合做预测？",
+          "optionIndex": 3,
+          "answer": "期初AUM、净流入、市场表现、费率"
+        },
+        {
+          "questionId": "fi-risk",
+          "question": "估值最容易在哪种情况下失效？",
+          "optionIndex": 3,
+          "answer": "赎回、业绩费和客户集中度"
+        },
+        {
+          "questionId": "fi-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "AUM驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "assetmgmt",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "期初AUM",
+        "净流入",
+        "市场表现",
+        "管理费率"
+      ],
+      "prohibitedMethodReason": "只按期末AUM或当期业绩报酬估值会放大周期。"
+    },
+    {
+      "id": "BENCH-developer-1",
+      "archetypeId": "developer",
+      "archetypeName": "房地产开发",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 房地产开发 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "real_assets",
+      "seedScores": {
+        "developer": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 0,
+          "answer": "土地储备、在建和待售项目"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 0,
+          "answer": "可售货值 × 售价 × 去化率"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 0,
+          "answer": "项目层和公司层债务、预售资金"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 0,
+          "answer": "去化、税费和完工成本折价"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "RNAV + P/NAV"
+        }
+      ],
+      "expectedPrimary": "developer",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可售货值",
+        "售价",
+        "去化率",
+        "建安成本"
+      ],
+      "prohibitedMethodReason": "P/E会受结转节奏影响；忽略债务和受限现金会高估。"
+    },
+    {
+      "id": "BENCH-developer-2",
+      "archetypeId": "developer",
+      "archetypeName": "房地产开发",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 房地产开发 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "real_assets",
+      "seedScores": {
+        "developer": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 0,
+          "answer": "土地储备、在建和待售项目"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 0,
+          "answer": "可售货值 × 售价 × 去化率"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 0,
+          "answer": "项目层和公司层债务、预售资金"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 0,
+          "answer": "去化、税费和完工成本折价"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "RNAV + P/NAV"
+        }
+      ],
+      "expectedPrimary": "developer",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可售货值",
+        "售价",
+        "去化率",
+        "建安成本"
+      ],
+      "prohibitedMethodReason": "P/E会受结转节奏影响；忽略债务和受限现金会高估。"
+    },
+    {
+      "id": "BENCH-developer-3",
+      "archetypeId": "developer",
+      "archetypeName": "房地产开发",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 房地产开发 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "real_assets",
+      "seedScores": {
+        "developer": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 0,
+          "answer": "土地储备、在建和待售项目"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 0,
+          "answer": "可售货值 × 售价 × 去化率"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 0,
+          "answer": "项目层和公司层债务、预售资金"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 0,
+          "answer": "去化、税费和完工成本折价"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "RNAV + P/NAV"
+        }
+      ],
+      "expectedPrimary": "developer",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可售货值",
+        "售价",
+        "去化率",
+        "建安成本"
+      ],
+      "prohibitedMethodReason": "P/E会受结转节奏影响；忽略债务和受限现金会高估。"
+    },
+    {
+      "id": "BENCH-reit-1",
+      "archetypeId": "reit",
+      "archetypeName": "REIT与经营性物业",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · REIT与经营性物业 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "real_assets",
+      "seedScores": {
+        "reit": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 1,
+          "answer": "可出租物业和稳定租金"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 1,
+          "answer": "可租面积 × 出租率 × 单位租金"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 1,
+          "answer": "物业抵押债务和FFO覆盖"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 1,
+          "answer": "资本化率、维护资本开支"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "NAV + FFO/AFFO倍数"
+        }
+      ],
+      "expectedPrimary": "reit",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可出租面积",
+        "出租率",
+        "单位租金",
+        "NOI率"
+      ],
+      "prohibitedMethodReason": "P/E受折旧和公允价值变动影响，不宜作为唯一方法。"
+    },
+    {
+      "id": "BENCH-reit-2",
+      "archetypeId": "reit",
+      "archetypeName": "REIT与经营性物业",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · REIT与经营性物业 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "real_assets",
+      "seedScores": {
+        "reit": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 1,
+          "answer": "可出租物业和稳定租金"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 1,
+          "answer": "可租面积 × 出租率 × 单位租金"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 1,
+          "answer": "物业抵押债务和FFO覆盖"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 1,
+          "answer": "资本化率、维护资本开支"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "NAV + FFO/AFFO倍数"
+        }
+      ],
+      "expectedPrimary": "reit",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可出租面积",
+        "出租率",
+        "单位租金",
+        "NOI率"
+      ],
+      "prohibitedMethodReason": "P/E受折旧和公允价值变动影响，不宜作为唯一方法。"
+    },
+    {
+      "id": "BENCH-reit-3",
+      "archetypeId": "reit",
+      "archetypeName": "REIT与经营性物业",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · REIT与经营性物业 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "real_assets",
+      "seedScores": {
+        "reit": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 1,
+          "answer": "可出租物业和稳定租金"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 1,
+          "answer": "可租面积 × 出租率 × 单位租金"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 1,
+          "answer": "物业抵押债务和FFO覆盖"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 1,
+          "answer": "资本化率、维护资本开支"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "NAV + FFO/AFFO倍数"
+        }
+      ],
+      "expectedPrimary": "reit",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可出租面积",
+        "出租率",
+        "单位租金",
+        "NOI率"
+      ],
+      "prohibitedMethodReason": "P/E受折旧和公允价值变动影响，不宜作为唯一方法。"
+    },
+    {
+      "id": "BENCH-holding-1",
+      "archetypeId": "holding",
+      "archetypeName": "控股集团",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 控股集团 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "real_assets",
+      "seedScores": {
+        "holding": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 2,
+          "answer": "多个上市/非上市股权分部"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 2,
+          "answer": "各分部独立预测后汇总"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 2,
+          "answer": "母公司净债务和担保"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 2,
+          "answer": "控股折价、税费和双重成本"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "SOTP/NAV + 折价分析"
+        }
+      ],
+      "expectedPrimary": "holding",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "分部价值",
+        "持股比例",
+        "净债务",
+        "潜在税费"
+      ],
+      "prohibitedMethodReason": "合并报表P/E无法反映资产组合与少数股东。"
+    },
+    {
+      "id": "BENCH-holding-2",
+      "archetypeId": "holding",
+      "archetypeName": "控股集团",
+      "market": "港股",
+      "companyId": "HK-005",
+      "companyName": "阿里巴巴-W",
+      "ticker": "09988",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "real_assets",
+      "seedScores": {
+        "holding": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 2,
+          "answer": "多个上市/非上市股权分部"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 2,
+          "answer": "各分部独立预测后汇总"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 2,
+          "answer": "母公司净债务和担保"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 2,
+          "answer": "控股折价、税费和双重成本"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "SOTP/NAV + 折价分析"
+        }
+      ],
+      "expectedPrimary": "holding",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "分部价值",
+        "持股比例",
+        "净债务",
+        "潜在税费"
+      ],
+      "prohibitedMethodReason": "合并报表P/E无法反映资产组合与少数股东。"
+    },
+    {
+      "id": "BENCH-holding-3",
+      "archetypeId": "holding",
+      "archetypeName": "控股集团",
+      "market": "美股",
+      "companyId": "US-003",
+      "companyName": "谷歌-A",
+      "ticker": "GOOGL",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "real_assets",
+      "seedScores": {
+        "holding": 3
+      },
+      "answers": [
+        {
+          "questionId": "ra-source",
+          "question": "价值主要来自哪类资产？",
+          "optionIndex": 2,
+          "answer": "多个上市/非上市股权分部"
+        },
+        {
+          "questionId": "ra-forecast",
+          "question": "核心预测结构是什么？",
+          "optionIndex": 2,
+          "answer": "各分部独立预测后汇总"
+        },
+        {
+          "questionId": "ra-debt",
+          "question": "债务和资本承诺应如何处理？",
+          "optionIndex": 2,
+          "answer": "母公司净债务和担保"
+        },
+        {
+          "questionId": "ra-discount",
+          "question": "哪种折价最需要明确？",
+          "optionIndex": 2,
+          "answer": "控股折价、税费和双重成本"
+        },
+        {
+          "questionId": "ra-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "SOTP/NAV + 折价分析"
+        }
+      ],
+      "expectedPrimary": "holding",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "分部价值",
+        "持股比例",
+        "净债务",
+        "潜在税费"
+      ],
+      "prohibitedMethodReason": "合并报表P/E无法反映资产组合与少数股东。"
+    },
+    {
+      "id": "BENCH-mining-1",
+      "archetypeId": "mining",
+      "archetypeName": "矿业",
+      "market": "A股",
+      "companyId": "CN-018",
+      "companyName": "紫金矿业",
+      "ticker": "601899",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "resources",
+      "seedScores": {
+        "mining": 3
+      },
+      "answers": [
+        {
+          "questionId": "rs-reserve",
+          "question": "资源业务的核心资产单位是什么？",
+          "optionIndex": 0,
+          "answer": "可采储量、品位和矿山寿命"
+        },
+        {
+          "questionId": "rs-price",
+          "question": "价格假设应如何设置？",
+          "optionIndex": 0,
+          "answer": "分矿种使用长期商品价格"
+        },
+        {
+          "questionId": "rs-cost",
+          "question": "最关键的成本和资本开支是什么？",
+          "optionIndex": 0,
+          "answer": "现金成本、剥采比和维持资本开支"
+        },
+        {
+          "questionId": "rs-scenario",
+          "question": "需要怎样的情景分析？",
+          "optionIndex": 0,
+          "answer": "品位、产量、矿价和项目投产"
+        },
+        {
+          "questionId": "rs-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "矿山NAV + 中周期EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "mining",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可采储量",
+        "品位",
+        "产量",
+        "商品价格"
+      ],
+      "prohibitedMethodReason": "现货价格下P/E和忽略维持资本开支的DCF会失真。"
+    },
+    {
+      "id": "BENCH-mining-2",
+      "archetypeId": "mining",
+      "archetypeName": "矿业",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 矿业 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "resources",
+      "seedScores": {
+        "mining": 3
+      },
+      "answers": [
+        {
+          "questionId": "rs-reserve",
+          "question": "资源业务的核心资产单位是什么？",
+          "optionIndex": 0,
+          "answer": "可采储量、品位和矿山寿命"
+        },
+        {
+          "questionId": "rs-price",
+          "question": "价格假设应如何设置？",
+          "optionIndex": 0,
+          "answer": "分矿种使用长期商品价格"
+        },
+        {
+          "questionId": "rs-cost",
+          "question": "最关键的成本和资本开支是什么？",
+          "optionIndex": 0,
+          "answer": "现金成本、剥采比和维持资本开支"
+        },
+        {
+          "questionId": "rs-scenario",
+          "question": "需要怎样的情景分析？",
+          "optionIndex": 0,
+          "answer": "品位、产量、矿价和项目投产"
+        },
+        {
+          "questionId": "rs-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "矿山NAV + 中周期EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "mining",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可采储量",
+        "品位",
+        "产量",
+        "商品价格"
+      ],
+      "prohibitedMethodReason": "现货价格下P/E和忽略维持资本开支的DCF会失真。"
+    },
+    {
+      "id": "BENCH-mining-3",
+      "archetypeId": "mining",
+      "archetypeName": "矿业",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 矿业 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "resources",
+      "seedScores": {
+        "mining": 3
+      },
+      "answers": [
+        {
+          "questionId": "rs-reserve",
+          "question": "资源业务的核心资产单位是什么？",
+          "optionIndex": 0,
+          "answer": "可采储量、品位和矿山寿命"
+        },
+        {
+          "questionId": "rs-price",
+          "question": "价格假设应如何设置？",
+          "optionIndex": 0,
+          "answer": "分矿种使用长期商品价格"
+        },
+        {
+          "questionId": "rs-cost",
+          "question": "最关键的成本和资本开支是什么？",
+          "optionIndex": 0,
+          "answer": "现金成本、剥采比和维持资本开支"
+        },
+        {
+          "questionId": "rs-scenario",
+          "question": "需要怎样的情景分析？",
+          "optionIndex": 0,
+          "answer": "品位、产量、矿价和项目投产"
+        },
+        {
+          "questionId": "rs-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "矿山NAV + 中周期EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "mining",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "可采储量",
+        "品位",
+        "产量",
+        "商品价格"
+      ],
+      "prohibitedMethodReason": "现货价格下P/E和忽略维持资本开支的DCF会失真。"
+    },
+    {
+      "id": "BENCH-oilgas-1",
+      "archetypeId": "oilgas",
+      "archetypeName": "油气勘探生产",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 油气勘探生产 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "resources",
+      "seedScores": {
+        "oilgas": 3
+      },
+      "answers": [
+        {
+          "questionId": "rs-reserve",
+          "question": "资源业务的核心资产单位是什么？",
+          "optionIndex": 1,
+          "answer": "2P储量、产量和递减率"
+        },
+        {
+          "questionId": "rs-price",
+          "question": "价格假设应如何设置？",
+          "optionIndex": 1,
+          "answer": "使用油气价格曲线和区域价差"
+        },
+        {
+          "questionId": "rs-cost",
+          "question": "最关键的成本和资本开支是什么？",
+          "optionIndex": 1,
+          "answer": "举升成本、开发井和弃置义务"
+        },
+        {
+          "questionId": "rs-scenario",
+          "question": "需要怎样的情景分析？",
+          "optionIndex": 1,
+          "answer": "油价、产量、递减率和钻井计划"
+        },
+        {
+          "questionId": "rs-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "分区NAV + EV/2P储量"
+        }
+      ],
+      "expectedPrimary": "oilgas",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "2P储量",
+        "产量",
+        "递减率",
+        "实现价格"
+      ],
+      "prohibitedMethodReason": "静态P/E忽略储量耗竭和商品周期。"
+    },
+    {
+      "id": "BENCH-oilgas-2",
+      "archetypeId": "oilgas",
+      "archetypeName": "油气勘探生产",
+      "market": "港股",
+      "companyId": "HK-014",
+      "companyName": "中国海洋石油",
+      "ticker": "00883",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "resources",
+      "seedScores": {
+        "oilgas": 3
+      },
+      "answers": [
+        {
+          "questionId": "rs-reserve",
+          "question": "资源业务的核心资产单位是什么？",
+          "optionIndex": 1,
+          "answer": "2P储量、产量和递减率"
+        },
+        {
+          "questionId": "rs-price",
+          "question": "价格假设应如何设置？",
+          "optionIndex": 1,
+          "answer": "使用油气价格曲线和区域价差"
+        },
+        {
+          "questionId": "rs-cost",
+          "question": "最关键的成本和资本开支是什么？",
+          "optionIndex": 1,
+          "answer": "举升成本、开发井和弃置义务"
+        },
+        {
+          "questionId": "rs-scenario",
+          "question": "需要怎样的情景分析？",
+          "optionIndex": 1,
+          "answer": "油价、产量、递减率和钻井计划"
+        },
+        {
+          "questionId": "rs-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "分区NAV + EV/2P储量"
+        }
+      ],
+      "expectedPrimary": "oilgas",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "2P储量",
+        "产量",
+        "递减率",
+        "实现价格"
+      ],
+      "prohibitedMethodReason": "静态P/E忽略储量耗竭和商品周期。"
+    },
+    {
+      "id": "BENCH-oilgas-3",
+      "archetypeId": "oilgas",
+      "archetypeName": "油气勘探生产",
+      "market": "美股",
+      "companyId": "US-020",
+      "companyName": "埃克森美孚",
+      "ticker": "XOM",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "resources",
+      "seedScores": {
+        "oilgas": 3
+      },
+      "answers": [
+        {
+          "questionId": "rs-reserve",
+          "question": "资源业务的核心资产单位是什么？",
+          "optionIndex": 1,
+          "answer": "2P储量、产量和递减率"
+        },
+        {
+          "questionId": "rs-price",
+          "question": "价格假设应如何设置？",
+          "optionIndex": 1,
+          "answer": "使用油气价格曲线和区域价差"
+        },
+        {
+          "questionId": "rs-cost",
+          "question": "最关键的成本和资本开支是什么？",
+          "optionIndex": 1,
+          "answer": "举升成本、开发井和弃置义务"
+        },
+        {
+          "questionId": "rs-scenario",
+          "question": "需要怎样的情景分析？",
+          "optionIndex": 1,
+          "answer": "油价、产量、递减率和钻井计划"
+        },
+        {
+          "questionId": "rs-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "分区NAV + EV/2P储量"
+        }
+      ],
+      "expectedPrimary": "oilgas",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "2P储量",
+        "产量",
+        "递减率",
+        "实现价格"
+      ],
+      "prohibitedMethodReason": "静态P/E忽略储量耗竭和商品周期。"
+    },
+    {
+      "id": "BENCH-maturepharma-1",
+      "archetypeId": "maturepharma",
+      "archetypeName": "成熟制药",
+      "market": "A股",
+      "companyId": "CN-039",
+      "companyName": "恒瑞医药",
+      "ticker": "600276",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "pharma",
+      "seedScores": {
+        "maturepharma": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 0,
+          "answer": "已上市成熟产品销售"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 0,
+          "answer": "产品/区域销量 × 价格"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 0,
+          "answer": "产品组合成熟，现金流可预测"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 0,
+          "answer": "专利到期、集采和产品集中"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "产品DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "maturepharma",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "产品患者/销量",
+        "治疗价格",
+        "市场份额",
+        "专利剩余期"
+      ],
+      "prohibitedMethodReason": "仅看总收入增速会掩盖专利悬崖和单品集中。"
+    },
+    {
+      "id": "BENCH-maturepharma-2",
+      "archetypeId": "maturepharma",
+      "archetypeName": "成熟制药",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 成熟制药 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "pharma",
+      "seedScores": {
+        "maturepharma": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 0,
+          "answer": "已上市成熟产品销售"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 0,
+          "answer": "产品/区域销量 × 价格"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 0,
+          "answer": "产品组合成熟，现金流可预测"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 0,
+          "answer": "专利到期、集采和产品集中"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "产品DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "maturepharma",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "产品患者/销量",
+        "治疗价格",
+        "市场份额",
+        "专利剩余期"
+      ],
+      "prohibitedMethodReason": "仅看总收入增速会掩盖专利悬崖和单品集中。"
+    },
+    {
+      "id": "BENCH-maturepharma-3",
+      "archetypeId": "maturepharma",
+      "archetypeName": "成熟制药",
+      "market": "美股",
+      "companyId": "US-012",
+      "companyName": "礼来",
+      "ticker": "LLY",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "pharma",
+      "seedScores": {
+        "maturepharma": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 0,
+          "answer": "已上市成熟产品销售"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 0,
+          "answer": "产品/区域销量 × 价格"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 0,
+          "answer": "产品组合成熟，现金流可预测"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 0,
+          "answer": "专利到期、集采和产品集中"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "产品DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "maturepharma",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "产品患者/销量",
+        "治疗价格",
+        "市场份额",
+        "专利剩余期"
+      ],
+      "prohibitedMethodReason": "仅看总收入增速会掩盖专利悬崖和单品集中。"
+    },
+    {
+      "id": "BENCH-innovativepharma-1",
+      "archetypeId": "innovativepharma",
+      "archetypeName": "创新药",
+      "market": "A股",
+      "companyId": "CN-031",
+      "companyName": "百济神州",
+      "ticker": "688235",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "pharma",
+      "seedScores": {
+        "innovativepharma": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 1,
+          "answer": "已进入临床或商业化的创新管线"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 1,
+          "answer": "逐管线适应症 × 峰值销售 × 成功概率"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 1,
+          "answer": "部分产品商业化、部分管线在研"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 1,
+          "answer": "临床失败、上市延迟和峰值销售错误"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "逐管线rNPV + 产品SOTP"
+        }
+      ],
+      "expectedPrimary": "innovativepharma",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "目标患者",
+        "渗透率",
+        "治疗价格",
+        "研发成功率"
+      ],
+      "prohibitedMethodReason": "亏损期P/E、简单P/S和不分阶段的DCF均缺乏经济含义。"
+    },
+    {
+      "id": "BENCH-innovativepharma-2",
+      "archetypeId": "innovativepharma",
+      "archetypeName": "创新药",
+      "market": "港股",
+      "companyId": "HK-050",
+      "companyName": "百济神州",
+      "ticker": "06160",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "pharma",
+      "seedScores": {
+        "innovativepharma": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 1,
+          "answer": "已进入临床或商业化的创新管线"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 1,
+          "answer": "逐管线适应症 × 峰值销售 × 成功概率"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 1,
+          "answer": "部分产品商业化、部分管线在研"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 1,
+          "answer": "临床失败、上市延迟和峰值销售错误"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "逐管线rNPV + 产品SOTP"
+        }
+      ],
+      "expectedPrimary": "innovativepharma",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "目标患者",
+        "渗透率",
+        "治疗价格",
+        "研发成功率"
+      ],
+      "prohibitedMethodReason": "亏损期P/E、简单P/S和不分阶段的DCF均缺乏经济含义。"
+    },
+    {
+      "id": "BENCH-innovativepharma-3",
+      "archetypeId": "innovativepharma",
+      "archetypeName": "创新药",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 创新药 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "pharma",
+      "seedScores": {
+        "innovativepharma": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 1,
+          "answer": "已进入临床或商业化的创新管线"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 1,
+          "answer": "逐管线适应症 × 峰值销售 × 成功概率"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 1,
+          "answer": "部分产品商业化、部分管线在研"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 1,
+          "answer": "临床失败、上市延迟和峰值销售错误"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "逐管线rNPV + 产品SOTP"
+        }
+      ],
+      "expectedPrimary": "innovativepharma",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "目标患者",
+        "渗透率",
+        "治疗价格",
+        "研发成功率"
+      ],
+      "prohibitedMethodReason": "亏损期P/E、简单P/S和不分阶段的DCF均缺乏经济含义。"
+    },
+    {
+      "id": "BENCH-biotech-1",
+      "archetypeId": "biotech",
+      "archetypeName": "未盈利Biotech",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 未盈利Biotech · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "pharma",
+      "seedScores": {
+        "biotech": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 2,
+          "answer": "临床前/临床期管线且尚未盈利"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 2,
+          "answer": "逐管线rNPV + 现金跑道"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 2,
+          "answer": "持续烧钱并面临融资稀释"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 2,
+          "answer": "临床失败与现金跑道不足"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "管线rNPV + 现金净值"
+        }
+      ],
+      "expectedPrimary": "biotech",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "临床阶段",
+        "成功概率",
+        "里程碑时间",
+        "现金消耗"
+      ],
+      "prohibitedMethodReason": "P/E/EV EBITDA不可用；忽略融资稀释会显著高估每股价值。"
+    },
+    {
+      "id": "BENCH-biotech-2",
+      "archetypeId": "biotech",
+      "archetypeName": "未盈利Biotech",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 未盈利Biotech · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "pharma",
+      "seedScores": {
+        "biotech": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 2,
+          "answer": "临床前/临床期管线且尚未盈利"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 2,
+          "answer": "逐管线rNPV + 现金跑道"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 2,
+          "answer": "持续烧钱并面临融资稀释"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 2,
+          "answer": "临床失败与现金跑道不足"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "管线rNPV + 现金净值"
+        }
+      ],
+      "expectedPrimary": "biotech",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "临床阶段",
+        "成功概率",
+        "里程碑时间",
+        "现金消耗"
+      ],
+      "prohibitedMethodReason": "P/E/EV EBITDA不可用；忽略融资稀释会显著高估每股价值。"
+    },
+    {
+      "id": "BENCH-biotech-3",
+      "archetypeId": "biotech",
+      "archetypeName": "未盈利Biotech",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 未盈利Biotech · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "pharma",
+      "seedScores": {
+        "biotech": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 2,
+          "answer": "临床前/临床期管线且尚未盈利"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 2,
+          "answer": "逐管线rNPV + 现金跑道"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 2,
+          "answer": "持续烧钱并面临融资稀释"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 2,
+          "answer": "临床失败与现金跑道不足"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 2,
+          "answer": "管线rNPV + 现金净值"
+        }
+      ],
+      "expectedPrimary": "biotech",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "临床阶段",
+        "成功概率",
+        "里程碑时间",
+        "现金消耗"
+      ],
+      "prohibitedMethodReason": "P/E/EV EBITDA不可用；忽略融资稀释会显著高估每股价值。"
+    },
+    {
+      "id": "BENCH-crocmo-1",
+      "archetypeId": "crocmo",
+      "archetypeName": "CRO/CDMO",
+      "market": "A股",
+      "companyId": "CN-030",
+      "companyName": "药明康德",
+      "ticker": "603259",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "pharma",
+      "seedScores": {
+        "crocmo": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 3,
+          "answer": "研发外包订单、项目和产能"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 3,
+          "answer": "订单 × 转化率 × 产能利用率"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 3,
+          "answer": "盈利但订单和项目阶段决定增长"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 3,
+          "answer": "订单取消、产能利用率和客户集中"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "订单产能DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "crocmo",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "在手订单",
+        "新增订单",
+        "转化率",
+        "产能"
+      ],
+      "prohibitedMethodReason": "把订单全部当收入或忽略客户取消/阶段失败会高估。"
+    },
+    {
+      "id": "BENCH-crocmo-2",
+      "archetypeId": "crocmo",
+      "archetypeName": "CRO/CDMO",
+      "market": "港股",
+      "companyId": "HK-077",
+      "companyName": "药明生物",
+      "ticker": "02269",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "pharma",
+      "seedScores": {
+        "crocmo": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 3,
+          "answer": "研发外包订单、项目和产能"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 3,
+          "answer": "订单 × 转化率 × 产能利用率"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 3,
+          "answer": "盈利但订单和项目阶段决定增长"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 3,
+          "answer": "订单取消、产能利用率和客户集中"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "订单产能DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "crocmo",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "在手订单",
+        "新增订单",
+        "转化率",
+        "产能"
+      ],
+      "prohibitedMethodReason": "把订单全部当收入或忽略客户取消/阶段失败会高估。"
+    },
+    {
+      "id": "BENCH-crocmo-3",
+      "archetypeId": "crocmo",
+      "archetypeName": "CRO/CDMO",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · CRO/CDMO · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "pharma",
+      "seedScores": {
+        "crocmo": 3
+      },
+      "answers": [
+        {
+          "questionId": "ph-source",
+          "question": "医药业务的核心价值来源是什么？",
+          "optionIndex": 3,
+          "answer": "研发外包订单、项目和产能"
+        },
+        {
+          "questionId": "ph-unit",
+          "question": "哪种预测单位最合适？",
+          "optionIndex": 3,
+          "answer": "订单 × 转化率 × 产能利用率"
+        },
+        {
+          "questionId": "ph-stage",
+          "question": "研发和盈利阶段如何影响估值？",
+          "optionIndex": 3,
+          "answer": "盈利但订单和项目阶段决定增长"
+        },
+        {
+          "questionId": "ph-risk",
+          "question": "最重要的失效条件是什么？",
+          "optionIndex": 3,
+          "answer": "订单取消、产能利用率和客户集中"
+        },
+        {
+          "questionId": "ph-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "订单产能DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "crocmo",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "在手订单",
+        "新增订单",
+        "转化率",
+        "产能"
+      ],
+      "prohibitedMethodReason": "把订单全部当收入或忽略客户取消/阶段失败会高估。"
+    },
+    {
+      "id": "BENCH-meddevice-1",
+      "archetypeId": "meddevice",
+      "archetypeName": "医疗器械",
+      "market": "A股",
+      "companyId": "CN-084",
+      "companyName": "迈瑞医疗",
+      "ticker": "300760",
+      "sourceKind": "company-library",
+      "reviewStatus": "human-reviewed-company",
+      "packId": "healthcare_delivery",
+      "seedScores": {
+        "meddevice": 3
+      },
+      "answers": [
+        {
+          "questionId": "hd-engine",
+          "question": "医疗业务的收入引擎是什么？",
+          "optionIndex": 0,
+          "answer": "设备装机、耗材和维保"
+        },
+        {
+          "questionId": "hd-unit",
+          "question": "哪种经营单元最适合预测？",
+          "optionIndex": 0,
+          "answer": "新增装机 × 单价 + 存量装机 × 耗材复购"
+        },
+        {
+          "questionId": "hd-ramp",
+          "question": "业务成熟周期体现在哪里？",
+          "optionIndex": 0,
+          "answer": "装机后耗材和服务收入逐步释放"
+        },
+        {
+          "questionId": "hd-risk",
+          "question": "最关键的监管和经营风险是什么？",
+          "optionIndex": 0,
+          "answer": "注册证、集采、报销和产品迭代"
+        },
+        {
+          "questionId": "hd-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "装机耗材DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "meddevice",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新增装机",
+        "累计装机",
+        "单机耗材量",
+        "耗材价格"
+      ],
+      "prohibitedMethodReason": "只看设备收入会忽略装机基数与后续耗材，也可能漏看集采。"
+    },
+    {
+      "id": "BENCH-meddevice-2",
+      "archetypeId": "meddevice",
+      "archetypeName": "医疗器械",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 医疗器械 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "healthcare_delivery",
+      "seedScores": {
+        "meddevice": 3
+      },
+      "answers": [
+        {
+          "questionId": "hd-engine",
+          "question": "医疗业务的收入引擎是什么？",
+          "optionIndex": 0,
+          "answer": "设备装机、耗材和维保"
+        },
+        {
+          "questionId": "hd-unit",
+          "question": "哪种经营单元最适合预测？",
+          "optionIndex": 0,
+          "answer": "新增装机 × 单价 + 存量装机 × 耗材复购"
+        },
+        {
+          "questionId": "hd-ramp",
+          "question": "业务成熟周期体现在哪里？",
+          "optionIndex": 0,
+          "answer": "装机后耗材和服务收入逐步释放"
+        },
+        {
+          "questionId": "hd-risk",
+          "question": "最关键的监管和经营风险是什么？",
+          "optionIndex": 0,
+          "answer": "注册证、集采、报销和产品迭代"
+        },
+        {
+          "questionId": "hd-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "装机耗材DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "meddevice",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新增装机",
+        "累计装机",
+        "单机耗材量",
+        "耗材价格"
+      ],
+      "prohibitedMethodReason": "只看设备收入会忽略装机基数与后续耗材，也可能漏看集采。"
+    },
+    {
+      "id": "BENCH-meddevice-3",
+      "archetypeId": "meddevice",
+      "archetypeName": "医疗器械",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 医疗器械 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "healthcare_delivery",
+      "seedScores": {
+        "meddevice": 3
+      },
+      "answers": [
+        {
+          "questionId": "hd-engine",
+          "question": "医疗业务的收入引擎是什么？",
+          "optionIndex": 0,
+          "answer": "设备装机、耗材和维保"
+        },
+        {
+          "questionId": "hd-unit",
+          "question": "哪种经营单元最适合预测？",
+          "optionIndex": 0,
+          "answer": "新增装机 × 单价 + 存量装机 × 耗材复购"
+        },
+        {
+          "questionId": "hd-ramp",
+          "question": "业务成熟周期体现在哪里？",
+          "optionIndex": 0,
+          "answer": "装机后耗材和服务收入逐步释放"
+        },
+        {
+          "questionId": "hd-risk",
+          "question": "最关键的监管和经营风险是什么？",
+          "optionIndex": 0,
+          "answer": "注册证、集采、报销和产品迭代"
+        },
+        {
+          "questionId": "hd-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "装机耗材DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "meddevice",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "新增装机",
+        "累计装机",
+        "单机耗材量",
+        "耗材价格"
+      ],
+      "prohibitedMethodReason": "只看设备收入会忽略装机基数与后续耗材，也可能漏看集采。"
+    },
+    {
+      "id": "BENCH-healthservice-1",
+      "archetypeId": "healthservice",
+      "archetypeName": "医院与医疗服务",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 医院与医疗服务 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "healthcare_delivery",
+      "seedScores": {
+        "healthservice": 3
+      },
+      "answers": [
+        {
+          "questionId": "hd-engine",
+          "question": "医疗业务的收入引擎是什么？",
+          "optionIndex": 1,
+          "answer": "医院/门店、床位和诊疗服务"
+        },
+        {
+          "questionId": "hd-unit",
+          "question": "哪种经营单元最适合预测？",
+          "optionIndex": 1,
+          "answer": "床位/门店 × 利用率 × 客单价"
+        },
+        {
+          "questionId": "hd-ramp",
+          "question": "业务成熟周期体现在哪里？",
+          "optionIndex": 1,
+          "answer": "新院/新店爬坡和医生资源积累"
+        },
+        {
+          "questionId": "hd-risk",
+          "question": "最关键的监管和经营风险是什么？",
+          "optionIndex": 1,
+          "answer": "牌照、医生资源、医保和租赁成本"
+        },
+        {
+          "questionId": "hd-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "床位/门店DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "healthservice",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "床位/门店",
+        "利用率",
+        "就诊量",
+        "客单价"
+      ],
+      "prohibitedMethodReason": "只按收入倍数会忽略新院爬坡、租赁和医生成本。"
+    },
+    {
+      "id": "BENCH-healthservice-2",
+      "archetypeId": "healthservice",
+      "archetypeName": "医院与医疗服务",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 医院与医疗服务 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "healthcare_delivery",
+      "seedScores": {
+        "healthservice": 3
+      },
+      "answers": [
+        {
+          "questionId": "hd-engine",
+          "question": "医疗业务的收入引擎是什么？",
+          "optionIndex": 1,
+          "answer": "医院/门店、床位和诊疗服务"
+        },
+        {
+          "questionId": "hd-unit",
+          "question": "哪种经营单元最适合预测？",
+          "optionIndex": 1,
+          "answer": "床位/门店 × 利用率 × 客单价"
+        },
+        {
+          "questionId": "hd-ramp",
+          "question": "业务成熟周期体现在哪里？",
+          "optionIndex": 1,
+          "answer": "新院/新店爬坡和医生资源积累"
+        },
+        {
+          "questionId": "hd-risk",
+          "question": "最关键的监管和经营风险是什么？",
+          "optionIndex": 1,
+          "answer": "牌照、医生资源、医保和租赁成本"
+        },
+        {
+          "questionId": "hd-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "床位/门店DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "healthservice",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "床位/门店",
+        "利用率",
+        "就诊量",
+        "客单价"
+      ],
+      "prohibitedMethodReason": "只按收入倍数会忽略新院爬坡、租赁和医生成本。"
+    },
+    {
+      "id": "BENCH-healthservice-3",
+      "archetypeId": "healthservice",
+      "archetypeName": "医院与医疗服务",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 医院与医疗服务 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "healthcare_delivery",
+      "seedScores": {
+        "healthservice": 3
+      },
+      "answers": [
+        {
+          "questionId": "hd-engine",
+          "question": "医疗业务的收入引擎是什么？",
+          "optionIndex": 1,
+          "answer": "医院/门店、床位和诊疗服务"
+        },
+        {
+          "questionId": "hd-unit",
+          "question": "哪种经营单元最适合预测？",
+          "optionIndex": 1,
+          "answer": "床位/门店 × 利用率 × 客单价"
+        },
+        {
+          "questionId": "hd-ramp",
+          "question": "业务成熟周期体现在哪里？",
+          "optionIndex": 1,
+          "answer": "新院/新店爬坡和医生资源积累"
+        },
+        {
+          "questionId": "hd-risk",
+          "question": "最关键的监管和经营风险是什么？",
+          "optionIndex": 1,
+          "answer": "牌照、医生资源、医保和租赁成本"
+        },
+        {
+          "questionId": "hd-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "床位/门店DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "healthservice",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "床位/门店",
+        "利用率",
+        "就诊量",
+        "客单价"
+      ],
+      "prohibitedMethodReason": "只按收入倍数会忽略新院爬坡、租赁和医生成本。"
+    },
+    {
+      "id": "BENCH-distressed-1",
+      "archetypeId": "distressed",
+      "archetypeName": "困境与扭亏企业",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 困境与扭亏企业 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "distressed",
+      "seedScores": {
+        "distressed": 3
+      },
+      "answers": [
+        {
+          "questionId": "ds-cause",
+          "question": "公司陷入困境的主要原因是什么？",
+          "optionIndex": 1,
+          "answer": "经营模式持续恶化"
+        },
+        {
+          "questionId": "ds-runway",
+          "question": "未来两年的现金跑道如何？",
+          "optionIndex": 2,
+          "answer": "存在显著违约/稀释风险"
+        },
+        {
+          "questionId": "ds-waterfall",
+          "question": "债务和优先权是否可能耗尽股权价值？",
+          "optionIndex": 1,
+          "answer": "需按债务瀑布计算剩余股权"
+        },
+        {
+          "questionId": "ds-recovery",
+          "question": "扭亏最依赖哪种条件？",
+          "optionIndex": 2,
+          "answer": "出售资产或引入资本"
+        },
+        {
+          "questionId": "ds-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "持续经营/重组/清算情景加权"
+        }
+      ],
+      "expectedPrimary": "distressed",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "现金跑道",
+        "债务到期",
+        "资产处置价值",
+        "重组成本"
+      ],
+      "prohibitedMethodReason": "常规P/E与持续经营DCF会掩盖破产、稀释和重组风险。"
+    },
+    {
+      "id": "BENCH-distressed-2",
+      "archetypeId": "distressed",
+      "archetypeName": "困境与扭亏企业",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 困境与扭亏企业 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "distressed",
+      "seedScores": {
+        "distressed": 3
+      },
+      "answers": [
+        {
+          "questionId": "ds-cause",
+          "question": "公司陷入困境的主要原因是什么？",
+          "optionIndex": 1,
+          "answer": "经营模式持续恶化"
+        },
+        {
+          "questionId": "ds-runway",
+          "question": "未来两年的现金跑道如何？",
+          "optionIndex": 2,
+          "answer": "存在显著违约/稀释风险"
+        },
+        {
+          "questionId": "ds-waterfall",
+          "question": "债务和优先权是否可能耗尽股权价值？",
+          "optionIndex": 1,
+          "answer": "需按债务瀑布计算剩余股权"
+        },
+        {
+          "questionId": "ds-recovery",
+          "question": "扭亏最依赖哪种条件？",
+          "optionIndex": 2,
+          "answer": "出售资产或引入资本"
+        },
+        {
+          "questionId": "ds-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "持续经营/重组/清算情景加权"
+        }
+      ],
+      "expectedPrimary": "distressed",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "现金跑道",
+        "债务到期",
+        "资产处置价值",
+        "重组成本"
+      ],
+      "prohibitedMethodReason": "常规P/E与持续经营DCF会掩盖破产、稀释和重组风险。"
+    },
+    {
+      "id": "BENCH-distressed-3",
+      "archetypeId": "distressed",
+      "archetypeName": "困境与扭亏企业",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 困境与扭亏企业 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "distressed",
+      "seedScores": {
+        "distressed": 3
+      },
+      "answers": [
+        {
+          "questionId": "ds-cause",
+          "question": "公司陷入困境的主要原因是什么？",
+          "optionIndex": 1,
+          "answer": "经营模式持续恶化"
+        },
+        {
+          "questionId": "ds-runway",
+          "question": "未来两年的现金跑道如何？",
+          "optionIndex": 1,
+          "answer": "需要再融资或资产出售"
+        },
+        {
+          "questionId": "ds-waterfall",
+          "question": "债务和优先权是否可能耗尽股权价值？",
+          "optionIndex": 1,
+          "answer": "需按债务瀑布计算剩余股权"
+        },
+        {
+          "questionId": "ds-recovery",
+          "question": "扭亏最依赖哪种条件？",
+          "optionIndex": 1,
+          "answer": "成本削减与业务重组"
+        },
+        {
+          "questionId": "ds-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "持续经营/重组/清算情景加权"
+        }
+      ],
+      "expectedPrimary": "distressed",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "现金跑道",
+        "债务到期",
+        "资产处置价值",
+        "重组成本"
+      ],
+      "prohibitedMethodReason": "常规P/E与持续经营DCF会掩盖破产、稀释和重组风险。"
+    },
+    {
+      "id": "BENCH-hospitality-1",
+      "archetypeId": "hospitality",
+      "archetypeName": "酒店餐饮与旅游",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 酒店餐饮与旅游 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "hospitality",
+      "seedScores": {
+        "hospitality": 3
+      },
+      "answers": [
+        {
+          "questionId": "ho-unit",
+          "question": "哪种经营单元最能解释收入与利润？",
+          "optionIndex": 0,
+          "answer": "可售房晚 × 入住率 × ADR，并跟踪RevPAR"
+        },
+        {
+          "questionId": "ho-ramp",
+          "question": "供给扩张和成熟周期应如何进入预测？",
+          "optionIndex": 0,
+          "answer": "按开业年份建立酒店爬坡、翻新和品牌层级模型"
+        },
+        {
+          "questionId": "ho-economics",
+          "question": "最关键的利润率与现金流变量是什么？",
+          "optionIndex": 0,
+          "answer": "RevPAR、人工、租金和管理费率"
+        },
+        {
+          "questionId": "ho-risk",
+          "question": "哪项风险最容易使基准预测失效？",
+          "optionIndex": 0,
+          "answer": "宏观与出行需求造成入住率、ADR明显偏离"
+        },
+        {
+          "questionId": "ho-anchor",
+          "question": "哪种估值框架最适合这类业务？",
+          "optionIndex": 0,
+          "answer": "酒店经营DCF + EV/EBITDA，并交叉验证EV/房间"
+        }
+      ],
+      "expectedPrimary": "hospitality",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "酒店/门店/景区数量",
+        "入住率/翻台率/客流",
+        "平均房价/客单价",
+        "单体成熟周期"
+      ],
+      "prohibitedMethodReason": "只按总收入或静态P/E会混淆直营与加盟、成熟与新开资产，并忽略租赁负债和周期波动。"
+    },
+    {
+      "id": "BENCH-hospitality-2",
+      "archetypeId": "hospitality",
+      "archetypeName": "酒店餐饮与旅游",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 酒店餐饮与旅游 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "hospitality",
+      "seedScores": {
+        "hospitality": 3
+      },
+      "answers": [
+        {
+          "questionId": "ho-unit",
+          "question": "哪种经营单元最能解释收入与利润？",
+          "optionIndex": 0,
+          "answer": "可售房晚 × 入住率 × ADR，并跟踪RevPAR"
+        },
+        {
+          "questionId": "ho-ramp",
+          "question": "供给扩张和成熟周期应如何进入预测？",
+          "optionIndex": 0,
+          "answer": "按开业年份建立酒店爬坡、翻新和品牌层级模型"
+        },
+        {
+          "questionId": "ho-economics",
+          "question": "最关键的利润率与现金流变量是什么？",
+          "optionIndex": 0,
+          "answer": "RevPAR、人工、租金和管理费率"
+        },
+        {
+          "questionId": "ho-risk",
+          "question": "哪项风险最容易使基准预测失效？",
+          "optionIndex": 0,
+          "answer": "宏观与出行需求造成入住率、ADR明显偏离"
+        },
+        {
+          "questionId": "ho-anchor",
+          "question": "哪种估值框架最适合这类业务？",
+          "optionIndex": 0,
+          "answer": "酒店经营DCF + EV/EBITDA，并交叉验证EV/房间"
+        }
+      ],
+      "expectedPrimary": "hospitality",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "酒店/门店/景区数量",
+        "入住率/翻台率/客流",
+        "平均房价/客单价",
+        "单体成熟周期"
+      ],
+      "prohibitedMethodReason": "只按总收入或静态P/E会混淆直营与加盟、成熟与新开资产，并忽略租赁负债和周期波动。"
+    },
+    {
+      "id": "BENCH-hospitality-3",
+      "archetypeId": "hospitality",
+      "archetypeName": "酒店餐饮与旅游",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 酒店餐饮与旅游 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "hospitality",
+      "seedScores": {
+        "hospitality": 3
+      },
+      "answers": [
+        {
+          "questionId": "ho-unit",
+          "question": "哪种经营单元最能解释收入与利润？",
+          "optionIndex": 0,
+          "answer": "可售房晚 × 入住率 × ADR，并跟踪RevPAR"
+        },
+        {
+          "questionId": "ho-ramp",
+          "question": "供给扩张和成熟周期应如何进入预测？",
+          "optionIndex": 2,
+          "answer": "按景区承载力、旺淡季和项目投产节奏预测"
+        },
+        {
+          "questionId": "ho-economics",
+          "question": "最关键的利润率与现金流变量是什么？",
+          "optionIndex": 0,
+          "answer": "RevPAR、人工、租金和管理费率"
+        },
+        {
+          "questionId": "ho-risk",
+          "question": "哪项风险最容易使基准预测失效？",
+          "optionIndex": 2,
+          "answer": "景区客流、天气、票价监管或重大项目延期"
+        },
+        {
+          "questionId": "ho-anchor",
+          "question": "哪种估值框架最适合这类业务？",
+          "optionIndex": 0,
+          "answer": "酒店经营DCF + EV/EBITDA，并交叉验证EV/房间"
+        }
+      ],
+      "expectedPrimary": "hospitality",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "酒店/门店/景区数量",
+        "入住率/翻台率/客流",
+        "平均房价/客单价",
+        "单体成熟周期"
+      ],
+      "prohibitedMethodReason": "只按总收入或静态P/E会混淆直营与加盟、成熟与新开资产，并忽略租赁负债和周期波动。"
+    },
+    {
+      "id": "BENCH-distribution-1",
+      "archetypeId": "distribution",
+      "archetypeName": "批发分销与医药商业",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 批发分销与医药商业 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "distribution",
+      "seedScores": {
+        "distribution": 3
+      },
+      "answers": [
+        {
+          "questionId": "dt-engine",
+          "question": "分销业务的收入与毛利主要由什么驱动？",
+          "optionIndex": 0,
+          "answer": "采购额/销售额 × 稳定购销价差"
+        },
+        {
+          "questionId": "dt-workingcapital",
+          "question": "哪项营运资本最需要单独建模？",
+          "optionIndex": 0,
+          "answer": "库存周转、存货跌价与采购返利"
+        },
+        {
+          "questionId": "dt-moat",
+          "question": "分销商的竞争优势最可能来自哪里？",
+          "optionIndex": 0,
+          "answer": "仓配网络、客户密度和履约效率"
+        },
+        {
+          "questionId": "dt-margin",
+          "question": "利润率与风险应采用怎样的基准？",
+          "optionIndex": 0,
+          "answer": "低毛利高周转，按品类与客户组合预测"
+        },
+        {
+          "questionId": "dt-anchor",
+          "question": "哪种估值框架最能解释分销价值？",
+          "optionIndex": 0,
+          "answer": "营运资本驱动DCF + EV/EBITDA/P/E"
+        }
+      ],
+      "expectedPrimary": "distribution",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "配送/分销量",
+        "综合毛利率",
+        "库存周转天数",
+        "应收账款天数"
+      ],
+      "prohibitedMethodReason": "只比较收入规模或毛利率会忽略应收风险、两票制/集采影响、库存减值和供应商返利质量。"
+    },
+    {
+      "id": "BENCH-distribution-2",
+      "archetypeId": "distribution",
+      "archetypeName": "批发分销与医药商业",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 批发分销与医药商业 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "distribution",
+      "seedScores": {
+        "distribution": 3
+      },
+      "answers": [
+        {
+          "questionId": "dt-engine",
+          "question": "分销业务的收入与毛利主要由什么驱动？",
+          "optionIndex": 0,
+          "answer": "采购额/销售额 × 稳定购销价差"
+        },
+        {
+          "questionId": "dt-workingcapital",
+          "question": "哪项营运资本最需要单独建模？",
+          "optionIndex": 0,
+          "answer": "库存周转、存货跌价与采购返利"
+        },
+        {
+          "questionId": "dt-moat",
+          "question": "分销商的竞争优势最可能来自哪里？",
+          "optionIndex": 0,
+          "answer": "仓配网络、客户密度和履约效率"
+        },
+        {
+          "questionId": "dt-margin",
+          "question": "利润率与风险应采用怎样的基准？",
+          "optionIndex": 0,
+          "answer": "低毛利高周转，按品类与客户组合预测"
+        },
+        {
+          "questionId": "dt-anchor",
+          "question": "哪种估值框架最能解释分销价值？",
+          "optionIndex": 0,
+          "answer": "营运资本驱动DCF + EV/EBITDA/P/E"
+        }
+      ],
+      "expectedPrimary": "distribution",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "配送/分销量",
+        "综合毛利率",
+        "库存周转天数",
+        "应收账款天数"
+      ],
+      "prohibitedMethodReason": "只比较收入规模或毛利率会忽略应收风险、两票制/集采影响、库存减值和供应商返利质量。"
+    },
+    {
+      "id": "BENCH-distribution-3",
+      "archetypeId": "distribution",
+      "archetypeName": "批发分销与医药商业",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 批发分销与医药商业 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "distribution",
+      "seedScores": {
+        "distribution": 3
+      },
+      "answers": [
+        {
+          "questionId": "dt-engine",
+          "question": "分销业务的收入与毛利主要由什么驱动？",
+          "optionIndex": 0,
+          "answer": "采购额/销售额 × 稳定购销价差"
+        },
+        {
+          "questionId": "dt-workingcapital",
+          "question": "哪项营运资本最需要单独建模？",
+          "optionIndex": 1,
+          "answer": "应收账款账期、坏账和客户信用"
+        },
+        {
+          "questionId": "dt-moat",
+          "question": "分销商的竞争优势最可能来自哪里？",
+          "optionIndex": 0,
+          "answer": "仓配网络、客户密度和履约效率"
+        },
+        {
+          "questionId": "dt-margin",
+          "question": "利润率与风险应采用怎样的基准？",
+          "optionIndex": 2,
+          "answer": "集采、两票制或终端回款变化压缩价差"
+        },
+        {
+          "questionId": "dt-anchor",
+          "question": "哪种估值框架最能解释分销价值？",
+          "optionIndex": 0,
+          "answer": "营运资本驱动DCF + EV/EBITDA/P/E"
+        }
+      ],
+      "expectedPrimary": "distribution",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "配送/分销量",
+        "综合毛利率",
+        "库存周转天数",
+        "应收账款天数"
+      ],
+      "prohibitedMethodReason": "只比较收入规模或毛利率会忽略应收风险、两票制/集采影响、库存减值和供应商返利质量。"
+    },
+    {
+      "id": "BENCH-educationservices-1",
+      "archetypeId": "educationservices",
+      "archetypeName": "教育与专业服务",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 教育与专业服务 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "educationservices",
+      "seedScores": {
+        "educationservices": 3
+      },
+      "answers": [
+        {
+          "questionId": "es-unit",
+          "question": "哪种经营单元最适合自下而上预测？",
+          "optionIndex": 0,
+          "answer": "学员数 × 学费 × 续费率/升学率"
+        },
+        {
+          "questionId": "es-capacity",
+          "question": "增长最主要受什么供给约束？",
+          "optionIndex": 0,
+          "answer": "招生获客、教师供给与校区容量"
+        },
+        {
+          "questionId": "es-economics",
+          "question": "哪组指标最能判断单位经济是否成立？",
+          "optionIndex": 0,
+          "answer": "获客成本、续费率、班容和教师成本"
+        },
+        {
+          "questionId": "es-risk",
+          "question": "哪项风险最可能改变长期价值？",
+          "optionIndex": 1,
+          "answer": "核心教师/专业人员流失和声誉损害"
+        },
+        {
+          "questionId": "es-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "学员/校区驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "educationservices",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "学员/合同数量",
+        "续费率/合同留存",
+        "客单价/费率",
+        "教师/顾问利用率"
+      ],
+      "prohibitedMethodReason": "忽略预收款、合同负债、教师/顾问留存或监管变化的收入倍数，无法反映真实可持续性。"
+    },
+    {
+      "id": "BENCH-educationservices-2",
+      "archetypeId": "educationservices",
+      "archetypeName": "教育与专业服务",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 教育与专业服务 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "educationservices",
+      "seedScores": {
+        "educationservices": 3
+      },
+      "answers": [
+        {
+          "questionId": "es-unit",
+          "question": "哪种经营单元最适合自下而上预测？",
+          "optionIndex": 0,
+          "answer": "学员数 × 学费 × 续费率/升学率"
+        },
+        {
+          "questionId": "es-capacity",
+          "question": "增长最主要受什么供给约束？",
+          "optionIndex": 0,
+          "answer": "招生获客、教师供给与校区容量"
+        },
+        {
+          "questionId": "es-economics",
+          "question": "哪组指标最能判断单位经济是否成立？",
+          "optionIndex": 0,
+          "answer": "获客成本、续费率、班容和教师成本"
+        },
+        {
+          "questionId": "es-risk",
+          "question": "哪项风险最可能改变长期价值？",
+          "optionIndex": 1,
+          "answer": "核心教师/专业人员流失和声誉损害"
+        },
+        {
+          "questionId": "es-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "学员/校区驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "educationservices",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "学员/合同数量",
+        "续费率/合同留存",
+        "客单价/费率",
+        "教师/顾问利用率"
+      ],
+      "prohibitedMethodReason": "忽略预收款、合同负债、教师/顾问留存或监管变化的收入倍数，无法反映真实可持续性。"
+    },
+    {
+      "id": "BENCH-educationservices-3",
+      "archetypeId": "educationservices",
+      "archetypeName": "教育与专业服务",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 教育与专业服务 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "educationservices",
+      "seedScores": {
+        "educationservices": 3
+      },
+      "answers": [
+        {
+          "questionId": "es-unit",
+          "question": "哪种经营单元最适合自下而上预测？",
+          "optionIndex": 0,
+          "answer": "学员数 × 学费 × 续费率/升学率"
+        },
+        {
+          "questionId": "es-capacity",
+          "question": "增长最主要受什么供给约束？",
+          "optionIndex": 1,
+          "answer": "专业人员招聘、晋升杠杆和可计费工时"
+        },
+        {
+          "questionId": "es-economics",
+          "question": "哪组指标最能判断单位经济是否成立？",
+          "optionIndex": 0,
+          "answer": "获客成本、续费率、班容和教师成本"
+        },
+        {
+          "questionId": "es-risk",
+          "question": "哪项风险最可能改变长期价值？",
+          "optionIndex": 0,
+          "answer": "办学许可、收费、课程或招生监管变化"
+        },
+        {
+          "questionId": "es-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "学员/校区驱动DCF + P/E"
+        }
+      ],
+      "expectedPrimary": "educationservices",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "学员/合同数量",
+        "续费率/合同留存",
+        "客单价/费率",
+        "教师/顾问利用率"
+      ],
+      "prohibitedMethodReason": "忽略预收款、合同负债、教师/顾问留存或监管变化的收入倍数，无法反映真实可持续性。"
+    },
+    {
+      "id": "BENCH-logisticsinfra-1",
+      "archetypeId": "logisticsinfra",
+      "archetypeName": "物流、铁路与收费公路",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 物流、铁路与收费公路 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "logisticsinfra",
+      "seedScores": {
+        "logisticsinfra": 3
+      },
+      "answers": [
+        {
+          "questionId": "li-unit",
+          "question": "哪种业务量单位最能连接收入？",
+          "optionIndex": 0,
+          "answer": "包裹/票数 × 单票收入 × 市场份额"
+        },
+        {
+          "questionId": "li-network",
+          "question": "网络效应或资产瓶颈体现在哪里？",
+          "optionIndex": 0,
+          "answer": "分拨密度、线路装载率和末端履约成本"
+        },
+        {
+          "questionId": "li-capital",
+          "question": "资本开支和债务应如何进入模型？",
+          "optionIndex": 0,
+          "answer": "轻资产网络，重点预测营运资本与自动化投入"
+        },
+        {
+          "questionId": "li-price",
+          "question": "价格与回报由什么机制决定？",
+          "optionIndex": 0,
+          "answer": "市场化单票/吨公里价格和竞争格局"
+        },
+        {
+          "questionId": "li-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "件量/吨公里驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "logisticsinfra",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "货量/车流量",
+        "单票/通行费率",
+        "仓网/线路利用率",
+        "特许经营剩余期"
+      ],
+      "prohibitedMethodReason": "不区分轻资产物流、重资产线路和特许经营权的统一P/E，会忽略期限、租赁与维保责任。"
+    },
+    {
+      "id": "BENCH-logisticsinfra-2",
+      "archetypeId": "logisticsinfra",
+      "archetypeName": "物流、铁路与收费公路",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 物流、铁路与收费公路 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "logisticsinfra",
+      "seedScores": {
+        "logisticsinfra": 3
+      },
+      "answers": [
+        {
+          "questionId": "li-unit",
+          "question": "哪种业务量单位最能连接收入？",
+          "optionIndex": 0,
+          "answer": "包裹/票数 × 单票收入 × 市场份额"
+        },
+        {
+          "questionId": "li-network",
+          "question": "网络效应或资产瓶颈体现在哪里？",
+          "optionIndex": 0,
+          "answer": "分拨密度、线路装载率和末端履约成本"
+        },
+        {
+          "questionId": "li-capital",
+          "question": "资本开支和债务应如何进入模型？",
+          "optionIndex": 0,
+          "answer": "轻资产网络，重点预测营运资本与自动化投入"
+        },
+        {
+          "questionId": "li-price",
+          "question": "价格与回报由什么机制决定？",
+          "optionIndex": 0,
+          "answer": "市场化单票/吨公里价格和竞争格局"
+        },
+        {
+          "questionId": "li-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "件量/吨公里驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "logisticsinfra",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "货量/车流量",
+        "单票/通行费率",
+        "仓网/线路利用率",
+        "特许经营剩余期"
+      ],
+      "prohibitedMethodReason": "不区分轻资产物流、重资产线路和特许经营权的统一P/E，会忽略期限、租赁与维保责任。"
+    },
+    {
+      "id": "BENCH-logisticsinfra-3",
+      "archetypeId": "logisticsinfra",
+      "archetypeName": "物流、铁路与收费公路",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 物流、铁路与收费公路 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "logisticsinfra",
+      "seedScores": {
+        "logisticsinfra": 3
+      },
+      "answers": [
+        {
+          "questionId": "li-unit",
+          "question": "哪种业务量单位最能连接收入？",
+          "optionIndex": 0,
+          "answer": "包裹/票数 × 单票收入 × 市场份额"
+        },
+        {
+          "questionId": "li-network",
+          "question": "网络效应或资产瓶颈体现在哪里？",
+          "optionIndex": 1,
+          "answer": "枢纽、仓储、专线与客户合同形成网络壁垒"
+        },
+        {
+          "questionId": "li-capital",
+          "question": "资本开支和债务应如何进入模型？",
+          "optionIndex": 0,
+          "answer": "轻资产网络，重点预测营运资本与自动化投入"
+        },
+        {
+          "questionId": "li-price",
+          "question": "价格与回报由什么机制决定？",
+          "optionIndex": 1,
+          "answer": "长期合同费率与燃油附加费联动"
+        },
+        {
+          "questionId": "li-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "件量/吨公里驱动DCF + EV/EBITDA"
+        }
+      ],
+      "expectedPrimary": "logisticsinfra",
+      "expectedAlternatives": [],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "货量/车流量",
+        "单票/通行费率",
+        "仓网/线路利用率",
+        "特许经营剩余期"
+      ],
+      "prohibitedMethodReason": "不区分轻资产物流、重资产线路和特许经营权的统一P/E，会忽略期限、租赁与维保责任。"
+    },
+    {
+      "id": "BENCH-fintech-1",
+      "archetypeId": "fintech",
+      "archetypeName": "支付、金融科技与特色金融",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 支付、金融科技与特色金融 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "fintech",
+      "seedScores": {
+        "fintech": 3
+      },
+      "answers": [
+        {
+          "questionId": "ft-engine",
+          "question": "核心收入引擎是什么？",
+          "optionIndex": 3,
+          "answer": "租赁、担保、保理或多种特色金融并存"
+        },
+        {
+          "questionId": "ft-unit",
+          "question": "哪组KPI最能连接收入与现金流？",
+          "optionIndex": 0,
+          "answer": "TPV、活跃商户、支付笔数和净费率"
+        },
+        {
+          "questionId": "ft-regulation",
+          "question": "哪类监管约束最影响可持续回报？",
+          "optionIndex": 0,
+          "answer": "支付牌照、备付金、数据和反洗钱要求"
+        },
+        {
+          "questionId": "ft-risk",
+          "question": "哪项风险最可能使估值假设失效？",
+          "optionIndex": 0,
+          "answer": "费率下行、欺诈损失或商户流失"
+        },
+        {
+          "questionId": "ft-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "TPV驱动DCF + EV/Revenue/P/E"
+        }
+      ],
+      "expectedPrimary": "fintech",
+      "expectedAlternatives": [
+        "platform",
+        "holding"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "交易支付额/AUM",
+        "综合变现率",
+        "活跃商户/客户",
+        "获客与技术成本"
+      ],
+      "prohibitedMethodReason": "把支付流水当收入、忽略备付金/信用风险，或对持牌信贷业务机械使用EV/Revenue都会高估价值。"
+    },
+    {
+      "id": "BENCH-fintech-2",
+      "archetypeId": "fintech",
+      "archetypeName": "支付、金融科技与特色金融",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 支付、金融科技与特色金融 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "fintech",
+      "seedScores": {
+        "fintech": 3
+      },
+      "answers": [
+        {
+          "questionId": "ft-engine",
+          "question": "核心收入引擎是什么？",
+          "optionIndex": 3,
+          "answer": "租赁、担保、保理或多种特色金融并存"
+        },
+        {
+          "questionId": "ft-unit",
+          "question": "哪组KPI最能连接收入与现金流？",
+          "optionIndex": 0,
+          "answer": "TPV、活跃商户、支付笔数和净费率"
+        },
+        {
+          "questionId": "ft-regulation",
+          "question": "哪类监管约束最影响可持续回报？",
+          "optionIndex": 0,
+          "answer": "支付牌照、备付金、数据和反洗钱要求"
+        },
+        {
+          "questionId": "ft-risk",
+          "question": "哪项风险最可能使估值假设失效？",
+          "optionIndex": 0,
+          "answer": "费率下行、欺诈损失或商户流失"
+        },
+        {
+          "questionId": "ft-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "TPV驱动DCF + EV/Revenue/P/E"
+        }
+      ],
+      "expectedPrimary": "fintech",
+      "expectedAlternatives": [
+        "platform",
+        "holding"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "交易支付额/AUM",
+        "综合变现率",
+        "活跃商户/客户",
+        "获客与技术成本"
+      ],
+      "prohibitedMethodReason": "把支付流水当收入、忽略备付金/信用风险，或对持牌信贷业务机械使用EV/Revenue都会高估价值。"
+    },
+    {
+      "id": "BENCH-fintech-3",
+      "archetypeId": "fintech",
+      "archetypeName": "支付、金融科技与特色金融",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 支付、金融科技与特色金融 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "fintech",
+      "seedScores": {
+        "fintech": 3
+      },
+      "answers": [
+        {
+          "questionId": "ft-engine",
+          "question": "核心收入引擎是什么？",
+          "optionIndex": 3,
+          "answer": "租赁、担保、保理或多种特色金融并存"
+        },
+        {
+          "questionId": "ft-unit",
+          "question": "哪组KPI最能连接收入与现金流？",
+          "optionIndex": 1,
+          "answer": "资产余额、获客成本、逾期率、损失率和资金成本"
+        },
+        {
+          "questionId": "ft-regulation",
+          "question": "哪类监管约束最影响可持续回报？",
+          "optionIndex": 0,
+          "answer": "支付牌照、备付金、数据和反洗钱要求"
+        },
+        {
+          "questionId": "ft-risk",
+          "question": "哪项风险最可能使估值假设失效？",
+          "optionIndex": 1,
+          "answer": "信用损失、资金成本或表外风险被低估"
+        },
+        {
+          "questionId": "ft-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "TPV驱动DCF + EV/Revenue/P/E"
+        }
+      ],
+      "expectedPrimary": "fintech",
+      "expectedAlternatives": [
+        "bank",
+        "platform"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "交易支付额/AUM",
+        "综合变现率",
+        "活跃商户/客户",
+        "获客与技术成本"
+      ],
+      "prohibitedMethodReason": "把支付流水当收入、忽略备付金/信用风险，或对持牌信贷业务机械使用EV/Revenue都会高估价值。"
+    },
+    {
+      "id": "BENCH-defense-1",
+      "archetypeId": "defense",
+      "archetypeName": "航空航天与国防",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航空航天与国防 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "defense",
+      "seedScores": {
+        "defense": 3
+      },
+      "answers": [
+        {
+          "questionId": "df-program",
+          "question": "收入预测应以什么为核心单元？",
+          "optionIndex": 0,
+          "answer": "型号/项目列装量 × 单价 × 交付节奏"
+        },
+        {
+          "questionId": "df-cycle",
+          "question": "型号研制与放量周期如何影响预测？",
+          "optionIndex": 0,
+          "answer": "研制定型后进入批量列装，收入呈阶梯式释放"
+        },
+        {
+          "questionId": "df-economics",
+          "question": "哪组指标决定项目盈利和现金转换？",
+          "optionIndex": 0,
+          "answer": "订单质量、成本曲线、良率和批量效应"
+        },
+        {
+          "questionId": "df-risk",
+          "question": "哪项风险最可能使订单价值无法兑现？",
+          "optionIndex": 0,
+          "answer": "型号延迟、验收不通过或采购计划调整"
+        },
+        {
+          "questionId": "df-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "订单/型号驱动DCF + EV/EBITDA/P/E"
+        }
+      ],
+      "expectedPrimary": "defense",
+      "expectedAlternatives": [
+        "engineering"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "在手订单",
+        "型号交付量",
+        "批产/验收节奏",
+        "单套价格"
+      ],
+      "prohibitedMethodReason": "只外推单年利润会忽略型号批产节奏、军品定价、验收回款、保密限制和一次性研发补偿。"
+    },
+    {
+      "id": "BENCH-defense-2",
+      "archetypeId": "defense",
+      "archetypeName": "航空航天与国防",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航空航天与国防 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "defense",
+      "seedScores": {
+        "defense": 3
+      },
+      "answers": [
+        {
+          "questionId": "df-program",
+          "question": "收入预测应以什么为核心单元？",
+          "optionIndex": 0,
+          "answer": "型号/项目列装量 × 单价 × 交付节奏"
+        },
+        {
+          "questionId": "df-cycle",
+          "question": "型号研制与放量周期如何影响预测？",
+          "optionIndex": 0,
+          "answer": "研制定型后进入批量列装，收入呈阶梯式释放"
+        },
+        {
+          "questionId": "df-economics",
+          "question": "哪组指标决定项目盈利和现金转换？",
+          "optionIndex": 0,
+          "answer": "订单质量、成本曲线、良率和批量效应"
+        },
+        {
+          "questionId": "df-risk",
+          "question": "哪项风险最可能使订单价值无法兑现？",
+          "optionIndex": 0,
+          "answer": "型号延迟、验收不通过或采购计划调整"
+        },
+        {
+          "questionId": "df-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "订单/型号驱动DCF + EV/EBITDA/P/E"
+        }
+      ],
+      "expectedPrimary": "defense",
+      "expectedAlternatives": [
+        "engineering"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "在手订单",
+        "型号交付量",
+        "批产/验收节奏",
+        "单套价格"
+      ],
+      "prohibitedMethodReason": "只外推单年利润会忽略型号批产节奏、军品定价、验收回款、保密限制和一次性研发补偿。"
+    },
+    {
+      "id": "BENCH-defense-3",
+      "archetypeId": "defense",
+      "archetypeName": "航空航天与国防",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 航空航天与国防 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "defense",
+      "seedScores": {
+        "defense": 3
+      },
+      "answers": [
+        {
+          "questionId": "df-program",
+          "question": "收入预测应以什么为核心单元？",
+          "optionIndex": 0,
+          "answer": "型号/项目列装量 × 单价 × 交付节奏"
+        },
+        {
+          "questionId": "df-cycle",
+          "question": "型号研制与放量周期如何影响预测？",
+          "optionIndex": 2,
+          "answer": "成熟型号稳定交付，并依赖升级和维护"
+        },
+        {
+          "questionId": "df-economics",
+          "question": "哪组指标决定项目盈利和现金转换？",
+          "optionIndex": 0,
+          "answer": "订单质量、成本曲线、良率和批量效应"
+        },
+        {
+          "questionId": "df-risk",
+          "question": "哪项风险最可能使订单价值无法兑现？",
+          "optionIndex": 1,
+          "answer": "单一客户/项目集中与价格审定变化"
+        },
+        {
+          "questionId": "df-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 0,
+          "answer": "订单/型号驱动DCF + EV/EBITDA/P/E"
+        }
+      ],
+      "expectedPrimary": "defense",
+      "expectedAlternatives": [
+        "engineering",
+        "stable"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "在手订单",
+        "型号交付量",
+        "批产/验收节奏",
+        "单套价格"
+      ],
+      "prohibitedMethodReason": "只外推单年利润会忽略型号批产节奏、军品定价、验收回款、保密限制和一次性研发补偿。"
+    },
+    {
+      "id": "BENCH-processmaterials-1",
+      "archetypeId": "processmaterials",
+      "archetypeName": "化工与流程材料",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 化工与流程材料 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "processmaterials",
+      "seedScores": {
+        "processmaterials": 3
+      },
+      "answers": [
+        {
+          "questionId": "pm-unit",
+          "question": "哪种产销单位最能解释收入和利润？",
+          "optionIndex": 1,
+          "answer": "产品销量 × 单位加工费/价差"
+        },
+        {
+          "questionId": "pm-position",
+          "question": "企业在成本曲线和产品结构中处于什么位置？",
+          "optionIndex": 0,
+          "answer": "上游资源/能源优势形成低成本曲线"
+        },
+        {
+          "questionId": "pm-capital",
+          "question": "资本开支和投产节奏应如何建模？",
+          "optionIndex": 0,
+          "answer": "按产线建设、爬坡和维护资本开支逐年预测"
+        },
+        {
+          "questionId": "pm-cycle",
+          "question": "盈利预测应采用怎样的价格和利润率基准？",
+          "optionIndex": 3,
+          "answer": "环保、能耗或产能政策决定供给边界"
+        },
+        {
+          "questionId": "pm-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "分产品价差DCF + 重置成本交叉验证"
+        }
+      ],
+      "expectedPrimary": "processmaterials",
+      "expectedAlternatives": [
+        "cyclical"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "有效产能",
+        "开工率",
+        "产品价格",
+        "原料与能源成本"
+      ],
+      "prohibitedMethodReason": "用现货价差下的单年P/E，或不区分商品材料与高附加值配方材料，会放大周期和产品结构偏差。"
+    },
+    {
+      "id": "BENCH-processmaterials-2",
+      "archetypeId": "processmaterials",
+      "archetypeName": "化工与流程材料",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 化工与流程材料 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "processmaterials",
+      "seedScores": {
+        "processmaterials": 3
+      },
+      "answers": [
+        {
+          "questionId": "pm-unit",
+          "question": "哪种产销单位最能解释收入和利润？",
+          "optionIndex": 1,
+          "answer": "产品销量 × 单位加工费/价差"
+        },
+        {
+          "questionId": "pm-position",
+          "question": "企业在成本曲线和产品结构中处于什么位置？",
+          "optionIndex": 0,
+          "answer": "上游资源/能源优势形成低成本曲线"
+        },
+        {
+          "questionId": "pm-capital",
+          "question": "资本开支和投产节奏应如何建模？",
+          "optionIndex": 0,
+          "answer": "按产线建设、爬坡和维护资本开支逐年预测"
+        },
+        {
+          "questionId": "pm-cycle",
+          "question": "盈利预测应采用怎样的价格和利润率基准？",
+          "optionIndex": 3,
+          "answer": "环保、能耗或产能政策决定供给边界"
+        },
+        {
+          "questionId": "pm-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "分产品价差DCF + 重置成本交叉验证"
+        }
+      ],
+      "expectedPrimary": "processmaterials",
+      "expectedAlternatives": [
+        "cyclical"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "有效产能",
+        "开工率",
+        "产品价格",
+        "原料与能源成本"
+      ],
+      "prohibitedMethodReason": "用现货价差下的单年P/E，或不区分商品材料与高附加值配方材料，会放大周期和产品结构偏差。"
+    },
+    {
+      "id": "BENCH-processmaterials-3",
+      "archetypeId": "processmaterials",
+      "archetypeName": "化工与流程材料",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 化工与流程材料 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "processmaterials",
+      "seedScores": {
+        "processmaterials": 3
+      },
+      "answers": [
+        {
+          "questionId": "pm-unit",
+          "question": "哪种产销单位最能解释收入和利润？",
+          "optionIndex": 1,
+          "answer": "产品销量 × 单位加工费/价差"
+        },
+        {
+          "questionId": "pm-position",
+          "question": "企业在成本曲线和产品结构中处于什么位置？",
+          "optionIndex": 1,
+          "answer": "工艺、配方、认证和客户黏性形成特种材料溢价"
+        },
+        {
+          "questionId": "pm-capital",
+          "question": "资本开支和投产节奏应如何建模？",
+          "optionIndex": 0,
+          "answer": "按产线建设、爬坡和维护资本开支逐年预测"
+        },
+        {
+          "questionId": "pm-cycle",
+          "question": "盈利预测应采用怎样的价格和利润率基准？",
+          "optionIndex": 1,
+          "answer": "分产品使用供需曲线和边际成本定价"
+        },
+        {
+          "questionId": "pm-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 1,
+          "answer": "分产品价差DCF + 重置成本交叉验证"
+        }
+      ],
+      "expectedPrimary": "processmaterials",
+      "expectedAlternatives": [
+        "brand",
+        "cyclical"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "有效产能",
+        "开工率",
+        "产品价格",
+        "原料与能源成本"
+      ],
+      "prohibitedMethodReason": "用现货价差下的单年P/E，或不区分商品材料与高附加值配方材料，会放大周期和产品结构偏差。"
+    },
+    {
+      "id": "BENCH-midstreamrefining-1",
+      "archetypeId": "midstreamrefining",
+      "archetypeName": "炼化、贸易与中游",
+      "market": "A股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 炼化、贸易与中游 · A股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "midstreamrefining",
+      "seedScores": {
+        "midstreamrefining": 3
+      },
+      "answers": [
+        {
+          "questionId": "mr-engine",
+          "question": "核心利润最主要来自哪种业务机制？",
+          "optionIndex": 0,
+          "answer": "原油加工量 × 综合炼化价差"
+        },
+        {
+          "questionId": "mr-spread",
+          "question": "价格与价差应采用怎样的预测基准？",
+          "optionIndex": 1,
+          "answer": "费率受合同或监管约束，按吞吐量和通胀调整"
+        },
+        {
+          "questionId": "mr-capital",
+          "question": "资本开支和资产结构如何影响价值？",
+          "optionIndex": 0,
+          "answer": "检修周期、环保升级和维持资本开支"
+        },
+        {
+          "questionId": "mr-risk",
+          "question": "哪项风险最可能令盈利和现金流偏离？",
+          "optionIndex": 1,
+          "answer": "检修、装置事故、开工率和产品收率"
+        },
+        {
+          "questionId": "mr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "项目NAV + 运营倍数交叉验证"
+        }
+      ],
+      "expectedPrimary": "midstreamrefining",
+      "expectedAlternatives": [
+        "cyclical",
+        "stable"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "原油加工/吞吐量",
+        "炼化综合价差",
+        "成品率与产品结构",
+        "贸易周转及单位利润"
+      ],
+      "prohibitedMethodReason": "对上游、炼化、贸易和管输采用同一油价敏感度或统一P/E，会掩盖库存损益、价差与监管现金流差异。"
+    },
+    {
+      "id": "BENCH-midstreamrefining-2",
+      "archetypeId": "midstreamrefining",
+      "archetypeName": "炼化、贸易与中游",
+      "market": "港股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 炼化、贸易与中游 · 港股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "midstreamrefining",
+      "seedScores": {
+        "midstreamrefining": 3
+      },
+      "answers": [
+        {
+          "questionId": "mr-engine",
+          "question": "核心利润最主要来自哪种业务机制？",
+          "optionIndex": 0,
+          "answer": "原油加工量 × 综合炼化价差"
+        },
+        {
+          "questionId": "mr-spread",
+          "question": "价格与价差应采用怎样的预测基准？",
+          "optionIndex": 1,
+          "answer": "费率受合同或监管约束，按吞吐量和通胀调整"
+        },
+        {
+          "questionId": "mr-capital",
+          "question": "资本开支和资产结构如何影响价值？",
+          "optionIndex": 0,
+          "answer": "检修周期、环保升级和维持资本开支"
+        },
+        {
+          "questionId": "mr-risk",
+          "question": "哪项风险最可能令盈利和现金流偏离？",
+          "optionIndex": 1,
+          "answer": "检修、装置事故、开工率和产品收率"
+        },
+        {
+          "questionId": "mr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "项目NAV + 运营倍数交叉验证"
+        }
+      ],
+      "expectedPrimary": "midstreamrefining",
+      "expectedAlternatives": [
+        "cyclical",
+        "stable"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "原油加工/吞吐量",
+        "炼化综合价差",
+        "成品率与产品结构",
+        "贸易周转及单位利润"
+      ],
+      "prohibitedMethodReason": "对上游、炼化、贸易和管输采用同一油价敏感度或统一P/E，会掩盖库存损益、价差与监管现金流差异。"
+    },
+    {
+      "id": "BENCH-midstreamrefining-3",
+      "archetypeId": "midstreamrefining",
+      "archetypeName": "炼化、贸易与中游",
+      "market": "美股",
+      "companyId": null,
+      "companyName": "标准经营画像 · 炼化、贸易与中游 · 美股",
+      "ticker": "",
+      "sourceKind": "methodology-profile",
+      "reviewStatus": "rule-benchmark-pending-human-evidence",
+      "packId": "midstreamrefining",
+      "seedScores": {
+        "midstreamrefining": 3
+      },
+      "answers": [
+        {
+          "questionId": "mr-engine",
+          "question": "核心利润最主要来自哪种业务机制？",
+          "optionIndex": 0,
+          "answer": "原油加工量 × 综合炼化价差"
+        },
+        {
+          "questionId": "mr-spread",
+          "question": "价格与价差应采用怎样的预测基准？",
+          "optionIndex": 2,
+          "answer": "贸易利润使用正常化单位毛利并限制方向性敞口"
+        },
+        {
+          "questionId": "mr-capital",
+          "question": "资本开支和资产结构如何影响价值？",
+          "optionIndex": 0,
+          "answer": "检修周期、环保升级和维持资本开支"
+        },
+        {
+          "questionId": "mr-risk",
+          "question": "哪项风险最可能令盈利和现金流偏离？",
+          "optionIndex": 2,
+          "answer": "价格管制、管输费率或成品油机制变化"
+        },
+        {
+          "questionId": "mr-anchor",
+          "question": "哪种估值框架最适合？",
+          "optionIndex": 3,
+          "answer": "项目NAV + 运营倍数交叉验证"
+        }
+      ],
+      "expectedPrimary": "midstreamrefining",
+      "expectedAlternatives": [
+        "cyclical",
+        "distribution"
+      ],
+      "expectedSotp": false,
+      "decisiveFeatures": [
+        "原油加工/吞吐量",
+        "炼化综合价差",
+        "成品率与产品结构",
+        "贸易周转及单位利润"
+      ],
+      "prohibitedMethodReason": "对上游、炼化、贸易和管输采用同一油价敏感度或统一P/E，会掩盖库存损益、价差与监管现金流差异。"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "industry-valuation-learning-system",
+  "version": "0.1.0",
+  "private": true,
+  "description": "中文行业估值与交易建模学习系统",
+  "scripts": {
+    "validate": "node scripts/validate-content.mjs",
+    "serve": "python -m http.server 4173",
+    "build": "node scripts/validate-content.mjs"
+  }
+}

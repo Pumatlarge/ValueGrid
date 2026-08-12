@@ -1,0 +1,36 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-08-11T09:25:47.230Z",
+  "sourceWorkbook": "../../Category Projects/01-个股研究/A股全市场研究系统/outputs/01_A股研究系统/A股研究主工作簿.xlsx",
+  "sourceSheet": "Universe",
+  "sourceRows": 5533,
+  "sourceSnapshotDate": "2026-08-01",
+  "sourceDescription": "本地A股全市场研究主工作簿；原始名单来自新浪公开行情接口，字段范围按交易所名单继续复核",
+  "counts": {
+    "companies": 14220,
+    "markets": {
+      "A": 5533,
+      "HK": 2778,
+      "US": 5909
+    },
+    "aShareBoards": {
+      "创业板": 1400,
+      "北交所": 331,
+      "沪市主板": 1698,
+      "深市主板": 1493,
+      "科创板": 611
+    }
+  },
+  "mappingConfidenceBands": {
+    "high": 226,
+    "medium": 837,
+    "low": 4470
+  },
+  "preservedExistingA": 120,
+  "snapshotMissingPreserved": [],
+  "rules": {
+    "high": "mappingConfidence >= 70，人工核验代表或特殊状态规则",
+    "medium": "40–69，已有行业标签或较明确简称关键词",
+    "low": "< 40，仅作候选，点击后进入动态诊断"
+  }
+}

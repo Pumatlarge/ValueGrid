@@ -1,0 +1,22 @@
+{
+  "name": "valuegrid",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build:data": "node scripts/build-data.mjs",
+    "build:diagnostics": "node scripts/build-diagnostic-engine.mjs",
+    "build:diagnostic-benchmarks": "node scripts/build-diagnostic-benchmarks.mjs",
+    "build:archetype-expansion": "node scripts/build-archetype-expansion.mjs",
+    "build:a-share": "node scripts/import-a-share-universe.mjs",
+    "build:global-universe": "node scripts/import-global-company-universe.mjs",
+    "build:models": "node scripts/build-workbooks.mjs",
+    "build:i18n": ".cache\\envs\\localization-venv\\Scripts\\python.exe scripts\\build-english-localization-offline.py",
+    "verify:diagnostics": "node scripts/verify-diagnostic-expansion.mjs",
+    "verify:diagnostic-benchmarks": "node scripts/verify-diagnostic-benchmarks.mjs",
+    "verify": "node scripts/verify-system.mjs",
+    "verify:a-share-ui": "node scripts/verify-a-share-ui.mjs",
+    "verify:global-universe": "node scripts/verify-global-company-universe.mjs",
+    "verify:i18n": "node scripts/verify-i18n.mjs"
+  }
+}

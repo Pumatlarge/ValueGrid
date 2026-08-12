@@ -1,0 +1,68 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-08-11T15:19:47.372Z",
+  "definition": "官方交易所名录中的公司型证券",
+  "counts": {
+    "companies": 14220,
+    "markets": {
+      "A": 5533,
+      "HK": 2778,
+      "US": 5909
+    },
+    "hkSourceRows": 2810,
+    "usSourceRows": 13128
+  },
+  "sources": {
+    "hk": {
+      "page": "https://www.hkex.com.hk/Market-Data/Securities-Prices/Equities?sc_lang=en",
+      "api": "https://www1.hkex.com.hk/hkexwidget/data/getequityfilter",
+      "snapshot": "11 Aug 2026 16:30 HKT"
+    },
+    "us": {
+      "nasdaq": "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt",
+      "otherListed": "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt",
+      "secTickerExchange": "https://www.sec.gov/files/company_tickers_exchange.json",
+      "snapshot": "2026-08-11T15:19:47.227Z"
+    }
+  },
+  "filters": {
+    "hk": {
+      "includedAssetSubtypes": [
+        "ODSH",
+        "UNIT",
+        "DPRC"
+      ],
+      "excluded": {
+        "asset_subtype:WRNT": 6,
+        "asset_subtype:RGHT": 1,
+        "asset_subtype:PFSH": 1,
+        "RMB duplicate counter": 24
+      }
+    },
+    "us": {
+      "rule": "ETF=N、Test Issue=N，并排除权证/权利/优先股/债务/基金ETP/组合单位",
+      "excluded": {
+        "ETF": 5597,
+        "Right": 137,
+        "SPAC/composite unit": 257,
+        "Warrant": 478,
+        "Preferred": 478,
+        "Debt": 191,
+        "Fund/ETP": 47,
+        "Test issue": 33,
+        "Duplicate normalized ticker": 1
+      }
+    }
+  },
+  "preservation": {
+    "aShares": 5533,
+    "existingHkMatched": 2778,
+    "existingUsMatched": 5909,
+    "aShareHash": "2e1c4f15fd272fa55412172b241224f4c99f6ce125542a5dfb1b35b3e2c28bed",
+    "workspaceHash": "baaddff067d15dba5a648cfba63204ed89253417ec858558be65ceda98473412"
+  },
+  "quality": {
+    "secCikCoverage": 5875,
+    "secCikCoverageRate": 0.9942
+  }
+}

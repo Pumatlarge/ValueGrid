@@ -1,0 +1,91 @@
+{
+  "version": "2.1",
+  "asOf": "2026-08-11",
+  "classification": {
+    "gics": "GICS methodology February 2025; official sub-industry snapshot generated separately",
+    "sw": "申万行业分类标准2021名称骨架；代码为本系统内部研究代码，非授权官方代码文件"
+  },
+  "counts": {
+    "archetypes": 40,
+    "companies": 14220,
+    "markets": {
+      "A": 5533,
+      "HK": 2778,
+      "US": 5909
+    },
+    "swNodes": 150,
+    "aShareBoards": {
+      "创业板": 1400,
+      "北交所": 331,
+      "沪市主板": 1698,
+      "深市主板": 1493,
+      "科创板": 611
+    },
+    "newArchetypeCompanyCandidates": {
+      "hospitality": 2,
+      "distribution": 0,
+      "educationservices": 0,
+      "logisticsinfra": 2,
+      "fintech": 0,
+      "defense": 3,
+      "processmaterials": 3,
+      "midstreamrefining": 1
+    },
+    "newArchetypeCandidatesByMarket": {
+      "A股": {
+        "hospitality": 0,
+        "distribution": 0,
+        "educationservices": 0,
+        "logisticsinfra": 2,
+        "fintech": 0,
+        "defense": 3,
+        "processmaterials": 3,
+        "midstreamrefining": 1
+      },
+      "港股": {
+        "hospitality": 2,
+        "distribution": 0,
+        "educationservices": 0,
+        "logisticsinfra": 0,
+        "fintech": 0,
+        "defense": 0,
+        "processmaterials": 0,
+        "midstreamrefining": 0
+      },
+      "美股": {
+        "hospitality": 0,
+        "distribution": 0,
+        "educationservices": 0,
+        "logisticsinfra": 0,
+        "fintech": 0,
+        "defense": 0,
+        "processmaterials": 0,
+        "midstreamrefining": 0
+      }
+    },
+    "hkBoards": {
+      "Depositary Receipt": 2,
+      "Main Board / GEM": 2773,
+      "Stapled/Unit": 3
+    },
+    "usExchanges": {
+      "Cboe": 1,
+      "NASDAQ": 3397,
+      "NYSE": 2236,
+      "NYSE American": 269,
+      "NYSE Arca": 6
+    }
+  },
+  "limitations": [
+    "公司教学扩展记录不是独立上市主体，使用前必须按最新披露复核",
+    "系统不提供实时价格、财务和一致预期",
+    "行业标签只是入口，最终原型取决于商业模式与生命周期",
+    "A股全量证券主表与估值原型分层管理：自动初筛不是人工核验结论",
+    "低置信度公司点击后先进入动态诊断，不直接给出确定估值方法",
+    "在原32类估值原型上增量增加8类基础原型；行业映射仍需通过商业模式、生命周期和分部诊断确认。",
+    "M33–M40模型清单与方法论已登记；只有在对应Excel文件通过重开、公式与情景检查后，状态才可升级为screen-grade。",
+    "M33–M40已通过重开、必需工作表、公式与行业结构检查，模型清单状态为screen-grade。",
+    "港美股全量目录仅覆盖公司型上市证券；ETF、权证、权利、优先股、债券及港股重复人民币柜台已排除",
+    "港美股新增记录只完成证券身份导入与低置信度原型初筛，行业、主营、分部和生命周期仍须按最新披露诊断"
+  ]
+}

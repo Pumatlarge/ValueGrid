@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "SW-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-01",
+    "name": "农林牧渔",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-01-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-01-01",
+    "name": "种植业",
+    "parentId": "SW-01",
+    "aliases": []
+  },
+  {
+    "id": "SW-01-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-01-02",
+    "name": "养殖业",
+    "parentId": "SW-01",
+    "aliases": []
+  },
+  {
+    "id": "SW-01-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-01-03",
+    "name": "饲料",
+    "parentId": "SW-01",
+    "aliases": []
+  },
+  {
+    "id": "SW-01-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-01-04",
+    "name": "农产品加工",
+    "parentId": "SW-01",
+    "aliases": []
+  },
+  {
+    "id": "SW-01-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-01-05",
+    "name": "动物保健",
+    "parentId": "SW-01",
+    "aliases": []
+  },
+  {
+    "id": "SW-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-02",
+    "name": "基础化工",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-02-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-02-01",
+    "name": "化学原料",
+    "parentId": "SW-02",
+    "aliases": []
+  },
+  {
+    "id": "SW-02-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-02-02",
+    "name": "化学制品",
+    "parentId": "SW-02",
+    "aliases": []
+  },
+  {
+    "id": "SW-02-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-02-03",
+    "name": "农化制品",
+    "parentId": "SW-02",
+    "aliases": []
+  },
+  {
+    "id": "SW-02-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-02-04",
+    "name": "塑料",
+    "parentId": "SW-02",
+    "aliases": []
+  },
+  {
+    "id": "SW-02-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-02-05",
+    "name": "橡胶",
+    "parentId": "SW-02",
+    "aliases": []
+  },
+  {
+    "id": "SW-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-03",
+    "name": "钢铁",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-03-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-03-01",
+    "name": "普钢",
+    "parentId": "SW-03",
+    "aliases": []
+  },
+  {
+    "id": "SW-03-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-03-02",
+    "name": "特钢",
+    "parentId": "SW-03",
+    "aliases": []
+  },
+  {
+    "id": "SW-03-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-03-03",
+    "name": "冶钢原料",
+    "parentId": "SW-03",
+    "aliases": []
+  },
+  {
+    "id": "SW-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-04",
+    "name": "有色金属",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-04-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-04-01",
+    "name": "工业金属",
+    "parentId": "SW-04",
+    "aliases": []
+  },
+  {
+    "id": "SW-04-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-04-02",
+    "name": "贵金属",
+    "parentId": "SW-04",
+    "aliases": []
+  },
+  {
+    "id": "SW-04-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-04-03",
+    "name": "能源金属",
+    "parentId": "SW-04",
+    "aliases": []
+  },
+  {
+    "id": "SW-04-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-04-04",
+    "name": "小金属",
+    "parentId": "SW-04",
+    "aliases": []
+  },
+  {
+    "id": "SW-04-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-04-05",
+    "name": "金属新材料",
+    "parentId": "SW-04",
+    "aliases": []
+  },
+  {
+    "id": "SW-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-05",
+    "name": "电子",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-05-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-05-01",
+    "name": "半导体",
+    "parentId": "SW-05",
+    "aliases": []
+  },
+  {
+    "id": "SW-05-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-05-02",
+    "name": "消费电子",
+    "parentId": "SW-05",
+    "aliases": []
+  },
+  {
+    "id": "SW-05-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-05-03",
+    "name": "元件",
+    "parentId": "SW-05",
+    "aliases": []
+  },
+  {
+    "id": "SW-05-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-05-04",
+    "name": "光学光电子",
+    "parentId": "SW-05",
+    "aliases": []
+  },
+  {
+    "id": "SW-05-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-05-05",
+    "name": "电子化学品",
+    "parentId": "SW-05",
+    "aliases": []
+  },
+  {
+    "id": "SW-06",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-06",
+    "name": "家用电器",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-06-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-06-01",
+    "name": "白色家电",
+    "parentId": "SW-06",
+    "aliases": []
+  },
+  {
+    "id": "SW-06-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-06-02",
+    "name": "黑色家电",
+    "parentId": "SW-06",
+    "aliases": []
+  },
+  {
+    "id": "SW-06-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-06-03",
+    "name": "小家电",
+    "parentId": "SW-06",
+    "aliases": []
+  },
+  {
+    "id": "SW-06-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-06-04",
+    "name": "厨卫电器",
+    "parentId": "SW-06",
+    "aliases": []
+  },
+  {
+    "id": "SW-06-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-06-05",
+    "name": "照明设备",
+    "parentId": "SW-06",
+    "aliases": []
+  },
+  {
+    "id": "SW-07",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-07",
+    "name": "食品饮料",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-07-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-07-01",
+    "name": "白酒",
+    "parentId": "SW-07",
+    "aliases": []
+  },
+  {
+    "id": "SW-07-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-07-02",
+    "name": "非白酒",
+    "parentId": "SW-07",
+    "aliases": []
+  },
+  {
+    "id": "SW-07-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-07-03",
+    "name": "饮料乳品",
+    "parentId": "SW-07",
+    "aliases": []
+  },
+  {
+    "id": "SW-07-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-07-04",
+    "name": "休闲食品",
+    "parentId": "SW-07",
+    "aliases": []
+  },
+  {
+    "id": "SW-07-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-07-05",
+    "name": "调味发酵品",
+    "parentId": "SW-07",
+    "aliases": []
+  },
+  {
+    "id": "SW-08",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-08",
+    "name": "纺织服饰",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-08-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-08-01",
+    "name": "服装家纺",
+    "parentId": "SW-08",
+    "aliases": []
+  },
+  {
+    "id": "SW-08-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-08-02",
+    "name": "纺织制造",
+    "parentId": "SW-08",
+    "aliases": []
+  },
+  {
+    "id": "SW-08-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-08-03",
+    "name": "饰品",
+    "parentId": "SW-08",
+    "aliases": []
+  },
+  {
+    "id": "SW-09",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-09",
+    "name": "轻工制造",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-09-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-09-01",
+    "name": "造纸",
+    "parentId": "SW-09",
+    "aliases": []
+  },
+  {
+    "id": "SW-09-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-09-02",
+    "name": "包装印刷",
+    "parentId": "SW-09",
+    "aliases": []
+  },
+  {
+    "id": "SW-09-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-09-03",
+    "name": "家居用品",
+    "parentId": "SW-09",
+    "aliases": []
+  },
+  {
+    "id": "SW-09-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-09-04",
+    "name": "文娱用品",
+    "parentId": "SW-09",
+    "aliases": []
+  },
+  {
+    "id": "SW-10",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-10",
+    "name": "医药生物",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-10-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-10-01",
+    "name": "化学制药",
+    "parentId": "SW-10",
+    "aliases": []
+  },
+  {
+    "id": "SW-10-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-10-02",
+    "name": "中药",
+    "parentId": "SW-10",
+    "aliases": []
+  },
+  {
+    "id": "SW-10-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-10-03",
+    "name": "生物制品",
+    "parentId": "SW-10",
+    "aliases": []
+  },
+  {
+    "id": "SW-10-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-10-04",
+    "name": "医疗器械",
+    "parentId": "SW-10",
+    "aliases": []
+  },
+  {
+    "id": "SW-10-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-10-05",
+    "name": "医疗服务",
+    "parentId": "SW-10",
+    "aliases": []
+  },
+  {
+    "id": "SW-10-06",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-10-06",
+    "name": "医药商业",
+    "parentId": "SW-10",
+    "aliases": []
+  },
+  {
+    "id": "SW-11",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-11",
+    "name": "公用事业",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-11-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-11-01",
+    "name": "电力",
+    "parentId": "SW-11",
+    "aliases": []
+  },
+  {
+    "id": "SW-11-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-11-02",
+    "name": "燃气",
+    "parentId": "SW-11",
+    "aliases": []
+  },
+  {
+    "id": "SW-11-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-11-03",
+    "name": "环境治理",
+    "parentId": "SW-11",
+    "aliases": []
+  },
+  {
+    "id": "SW-11-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-11-04",
+    "name": "水务",
+    "parentId": "SW-11",
+    "aliases": []
+  },
+  {
+    "id": "SW-12",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-12",
+    "name": "交通运输",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-12-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-12-01",
+    "name": "航空机场",
+    "parentId": "SW-12",
+    "aliases": []
+  },
+  {
+    "id": "SW-12-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-12-02",
+    "name": "航运港口",
+    "parentId": "SW-12",
+    "aliases": []
+  },
+  {
+    "id": "SW-12-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-12-03",
+    "name": "物流",
+    "parentId": "SW-12",
+    "aliases": []
+  },
+  {
+    "id": "SW-12-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-12-04",
+    "name": "铁路公路",
+    "parentId": "SW-12",
+    "aliases": []
+  },
+  {
+    "id": "SW-13",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-13",
+    "name": "房地产",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-13-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-13-01",
+    "name": "房地产开发",
+    "parentId": "SW-13",
+    "aliases": []
+  },
+  {
+    "id": "SW-13-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-13-02",
+    "name": "房地产服务",
+    "parentId": "SW-13",
+    "aliases": []
+  },
+  {
+    "id": "SW-14",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-14",
+    "name": "商贸零售",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-14-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-14-01",
+    "name": "一般零售",
+    "parentId": "SW-14",
+    "aliases": []
+  },
+  {
+    "id": "SW-14-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-14-02",
+    "name": "专业连锁",
+    "parentId": "SW-14",
+    "aliases": []
+  },
+  {
+    "id": "SW-14-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-14-03",
+    "name": "互联网电商",
+    "parentId": "SW-14",
+    "aliases": []
+  },
+  {
+    "id": "SW-14-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-14-04",
+    "name": "旅游零售",
+    "parentId": "SW-14",
+    "aliases": []
+  },
+  {
+    "id": "SW-15",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-15",
+    "name": "社会服务",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-15-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-15-01",
+    "name": "旅游及景区",
+    "parentId": "SW-15",
+    "aliases": []
+  },
+  {
+    "id": "SW-15-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-15-02",
+    "name": "酒店餐饮",
+    "parentId": "SW-15",
+    "aliases": []
+  },
+  {
+    "id": "SW-15-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-15-03",
+    "name": "教育",
+    "parentId": "SW-15",
+    "aliases": []
+  },
+  {
+    "id": "SW-15-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-15-04",
+    "name": "专业服务",
+    "parentId": "SW-15",
+    "aliases": []
+  },
+  {
+    "id": "SW-15-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-15-05",
+    "name": "体育",
+    "parentId": "SW-15",
+    "aliases": []
+  },
+  {
+    "id": "SW-16",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-16",
+    "name": "综合",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-16-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-16-01",
+    "name": "综合",
+    "parentId": "SW-16",
+    "aliases": []
+  },
+  {
+    "id": "SW-17",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-17",
+    "name": "建筑材料",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-17-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-17-01",
+    "name": "水泥",
+    "parentId": "SW-17",
+    "aliases": []
+  },
+  {
+    "id": "SW-17-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-17-02",
+    "name": "玻璃玻纤",
+    "parentId": "SW-17",
+    "aliases": []
+  },
+  {
+    "id": "SW-17-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-17-03",
+    "name": "装修建材",
+    "parentId": "SW-17",
+    "aliases": []
+  },
+  {
+    "id": "SW-18",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-18",
+    "name": "建筑装饰",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-18-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-18-01",
+    "name": "房屋建设",
+    "parentId": "SW-18",
+    "aliases": []
+  },
+  {
+    "id": "SW-18-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-18-02",
+    "name": "基础建设",
+    "parentId": "SW-18",
+    "aliases": []
+  },
+  {
+    "id": "SW-18-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-18-03",
+    "name": "专业工程",
+    "parentId": "SW-18",
+    "aliases": []
+  },
+  {
+    "id": "SW-18-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-18-04",
+    "name": "工程咨询服务",
+    "parentId": "SW-18",
+    "aliases": []
+  },
+  {
+    "id": "SW-19",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-19",
+    "name": "电力设备",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-19-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-19-01",
+    "name": "电机",
+    "parentId": "SW-19",
+    "aliases": []
+  },
+  {
+    "id": "SW-19-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-19-02",
+    "name": "电网设备",
+    "parentId": "SW-19",
+    "aliases": []
+  },
+  {
+    "id": "SW-19-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-19-03",
+    "name": "光伏设备",
+    "parentId": "SW-19",
+    "aliases": []
+  },
+  {
+    "id": "SW-19-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-19-04",
+    "name": "风电设备",
+    "parentId": "SW-19",
+    "aliases": []
+  },
+  {
+    "id": "SW-19-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-19-05",
+    "name": "电池",
+    "parentId": "SW-19",
+    "aliases": []
+  },
+  {
+    "id": "SW-20",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-20",
+    "name": "国防军工",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-20-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-20-01",
+    "name": "航空装备",
+    "parentId": "SW-20",
+    "aliases": []
+  },
+  {
+    "id": "SW-20-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-20-02",
+    "name": "航海装备",
+    "parentId": "SW-20",
+    "aliases": []
+  },
+  {
+    "id": "SW-20-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-20-03",
+    "name": "地面兵装",
+    "parentId": "SW-20",
+    "aliases": []
+  },
+  {
+    "id": "SW-20-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-20-04",
+    "name": "军工电子",
+    "parentId": "SW-20",
+    "aliases": []
+  },
+  {
+    "id": "SW-21",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-21",
+    "name": "计算机",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-21-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-21-01",
+    "name": "计算机设备",
+    "parentId": "SW-21",
+    "aliases": []
+  },
+  {
+    "id": "SW-21-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-21-02",
+    "name": "软件开发",
+    "parentId": "SW-21",
+    "aliases": []
+  },
+  {
+    "id": "SW-21-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-21-03",
+    "name": "IT服务",
+    "parentId": "SW-21",
+    "aliases": []
+  },
+  {
+    "id": "SW-22",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-22",
+    "name": "传媒",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-22-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-22-01",
+    "name": "游戏",
+    "parentId": "SW-22",
+    "aliases": []
+  },
+  {
+    "id": "SW-22-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-22-02",
+    "name": "广告营销",
+    "parentId": "SW-22",
+    "aliases": []
+  },
+  {
+    "id": "SW-22-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-22-03",
+    "name": "影视院线",
+    "parentId": "SW-22",
+    "aliases": []
+  },
+  {
+    "id": "SW-22-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-22-04",
+    "name": "数字媒体",
+    "parentId": "SW-22",
+    "aliases": []
+  },
+  {
+    "id": "SW-22-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-22-05",
+    "name": "出版",
+    "parentId": "SW-22",
+    "aliases": []
+  },
+  {
+    "id": "SW-23",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-23",
+    "name": "通信",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-23-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-23-01",
+    "name": "通信服务",
+    "parentId": "SW-23",
+    "aliases": []
+  },
+  {
+    "id": "SW-23-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-23-02",
+    "name": "通信设备",
+    "parentId": "SW-23",
+    "aliases": []
+  },
+  {
+    "id": "SW-24",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-24",
+    "name": "银行",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-24-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-24-01",
+    "name": "国有大型银行",
+    "parentId": "SW-24",
+    "aliases": []
+  },
+  {
+    "id": "SW-24-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-24-02",
+    "name": "股份制银行",
+    "parentId": "SW-24",
+    "aliases": []
+  },
+  {
+    "id": "SW-24-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-24-03",
+    "name": "城商行",
+    "parentId": "SW-24",
+    "aliases": []
+  },
+  {
+    "id": "SW-24-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-24-04",
+    "name": "农商行",
+    "parentId": "SW-24",
+    "aliases": []
+  },
+  {
+    "id": "SW-25",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-25",
+    "name": "非银金融",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-25-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-25-01",
+    "name": "证券",
+    "parentId": "SW-25",
+    "aliases": []
+  },
+  {
+    "id": "SW-25-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-25-02",
+    "name": "保险",
+    "parentId": "SW-25",
+    "aliases": []
+  },
+  {
+    "id": "SW-25-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-25-03",
+    "name": "多元金融",
+    "parentId": "SW-25",
+    "aliases": []
+  },
+  {
+    "id": "SW-26",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-26",
+    "name": "汽车",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-26-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-26-01",
+    "name": "乘用车",
+    "parentId": "SW-26",
+    "aliases": []
+  },
+  {
+    "id": "SW-26-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-26-02",
+    "name": "商用车",
+    "parentId": "SW-26",
+    "aliases": []
+  },
+  {
+    "id": "SW-26-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-26-03",
+    "name": "汽车零部件",
+    "parentId": "SW-26",
+    "aliases": []
+  },
+  {
+    "id": "SW-26-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-26-04",
+    "name": "汽车服务",
+    "parentId": "SW-26",
+    "aliases": []
+  },
+  {
+    "id": "SW-26-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-26-05",
+    "name": "摩托车",
+    "parentId": "SW-26",
+    "aliases": []
+  },
+  {
+    "id": "SW-27",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-27",
+    "name": "机械设备",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-27-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-27-01",
+    "name": "通用设备",
+    "parentId": "SW-27",
+    "aliases": []
+  },
+  {
+    "id": "SW-27-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-27-02",
+    "name": "专用设备",
+    "parentId": "SW-27",
+    "aliases": []
+  },
+  {
+    "id": "SW-27-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-27-03",
+    "name": "轨交设备",
+    "parentId": "SW-27",
+    "aliases": []
+  },
+  {
+    "id": "SW-27-04",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-27-04",
+    "name": "工程机械",
+    "parentId": "SW-27",
+    "aliases": []
+  },
+  {
+    "id": "SW-27-05",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-27-05",
+    "name": "自动化设备",
+    "parentId": "SW-27",
+    "aliases": []
+  },
+  {
+    "id": "SW-28",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-28",
+    "name": "煤炭",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-28-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-28-01",
+    "name": "煤炭开采",
+    "parentId": "SW-28",
+    "aliases": []
+  },
+  {
+    "id": "SW-28-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-28-02",
+    "name": "焦炭",
+    "parentId": "SW-28",
+    "aliases": []
+  },
+  {
+    "id": "SW-29",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-29",
+    "name": "石油石化",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-29-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-29-01",
+    "name": "油气开采",
+    "parentId": "SW-29",
+    "aliases": []
+  },
+  {
+    "id": "SW-29-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-29-02",
+    "name": "油服工程",
+    "parentId": "SW-29",
+    "aliases": []
+  },
+  {
+    "id": "SW-29-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-29-03",
+    "name": "炼化及贸易",
+    "parentId": "SW-29",
+    "aliases": []
+  },
+  {
+    "id": "SW-30",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-30",
+    "name": "环保",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-30-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-30-01",
+    "name": "环境治理",
+    "parentId": "SW-30",
+    "aliases": []
+  },
+  {
+    "id": "SW-30-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-30-02",
+    "name": "环保设备",
+    "parentId": "SW-30",
+    "aliases": []
+  },
+  {
+    "id": "SW-31",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 1,
+    "code": "SW-31",
+    "name": "美容护理",
+    "parentId": null,
+    "sourceStatus": "官方名称骨架/内部估值映射"
+  },
+  {
+    "id": "SW-31-01",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-31-01",
+    "name": "化妆品",
+    "parentId": "SW-31",
+    "aliases": []
+  },
+  {
+    "id": "SW-31-02",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-31-02",
+    "name": "医疗美容",
+    "parentId": "SW-31",
+    "aliases": []
+  },
+  {
+    "id": "SW-31-03",
+    "standard": "申万研究映射",
+    "version": "2021-snapshot",
+    "level": 3,
+    "code": "SW-31-03",
+    "name": "个护用品",
+    "parentId": "SW-31",
+    "aliases": []
+  }
+]
