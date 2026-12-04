@@ -30,7 +30,8 @@ WORKSPACE_FILE = "data/user-workspace-codex.json"
 ATTACHMENT_DIR = "data/user-files"
 MODEL_COPY_DIR = "workspace/models"
 APP_ID = "valuegrid"
-APP_VERSION = "0.1.0"
+_version_root = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parent.parent))
+APP_VERSION = json.loads((_version_root / "package.json").read_text(encoding="utf-8"))["version"]
 MODEL_TEMPLATE_VERSION = "3.0.0"
 MAX_JSON_BYTES = 12 * 1024 * 1024
 MAX_UPLOAD_BYTES = 60 * 1024 * 1024
@@ -244,6 +245,7 @@ class LocalHandler(BaseHTTPRequestHandler):
                 "modelTemplateVersion": MODEL_TEMPLATE_VERSION,
                 "workspace": WORKSPACE_FILE,
                 "appRoot": str(self.app_root),
+                "dataRoot": str(self.data_root),
             })
             return
         if path == "/api/workspace":
@@ -488,7 +490,8 @@ def local_port_open(port: int) -> bool:
         probe.close()
 
 
-def running_app_port(start: int = 4173, end: int = 4299, expected_version: str = APP_VERSION) -> int | None:
+def running_app_port(start: int = 4173, end: int = 4299, expected_version: str = APP_VERSION,
+                     app_root: Path | None = None, data_root: Path | None = None) -> int | None:
     for port in range(start, end + 1):
         if not local_port_open(port):
             continue
@@ -499,6 +502,8 @@ def running_app_port(start: int = 4173, end: int = 4299, expected_version: str =
                     response.status == 200
                     and payload.get("appId") == APP_ID
                     and payload.get("version") == expected_version
+                    and (app_root is None or payload.get("appRoot") == str(app_root))
+                    and (data_root is None or payload.get("dataRoot") == str(data_root))
                 ):
                     return port
         except (OSError, ValueError):
@@ -584,7 +589,7 @@ def main() -> None:
         data_root = app_root
     marker_requested = bool(os.environ.get("VALUEGRID_BROWSER_OPEN_MARKER", "").strip())
     if args.port == 0 and not marker_requested:
-        existing_port = running_app_port()
+        existing_port = running_app_port(app_root=app_root, data_root=data_root)
         if existing_port is not None:
             if open_browser:
                 open_application_url(f"http://127.0.0.1:{existing_port}/index.html")

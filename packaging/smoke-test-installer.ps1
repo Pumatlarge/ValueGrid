@@ -1,4 +1,4 @@
-param([string]$Version = "0.1.0", [int]$Port = 4288)
+param([string]$Version = "0.1.1", [int]$Port = 4288)
 
 $ErrorActionPreference = "Stop"
 $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path

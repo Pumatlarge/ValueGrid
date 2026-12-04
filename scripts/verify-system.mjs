@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import path from "node:path";
-import { FileBlob, SpreadsheetFile } from "@oai/artifact-tool";
+import { execFileSync } from "node:child_process";
 import { expansionIndustryMappings } from "./archetype-expansion-definition.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
@@ -372,13 +372,7 @@ add(
   ]))
 );
 
-const readRange = (workbook, sheetName, address = "A1:Z200") => {
-  const range = workbook.worksheets.getItem(sheetName).getRange(address);
-  return {
-    values: range.values || [],
-    formulas: range.formulas || []
-  };
-};
+const workbookInspection = JSON.parse(execFileSync(process.env.VALUEGRID_PYTHON || "python", [path.join(root, "scripts", "inspect-workbooks.py"), root], { encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }));
 const formulaCount = (matrix) => matrix.flat().filter((value) => typeof value === "string" && value.startsWith("=")).length;
 const rangeText = (range) => [...range.values.flat(), ...range.formulas.flat()]
   .filter((value) => value !== null && value !== undefined && value !== "")
@@ -397,26 +391,16 @@ const inspectWorkbook = async (item) => {
   if (!base.exists) return { ...base, error: "workbook file is missing" };
 
   try {
-    const workbook = await SpreadsheetFile.importXlsx(await FileBlob.load(workbookPath));
-    const sheetInspection = await workbook.inspect({ kind: "sheet", include: "name", maxChars: 8000 });
-    const sheetNames = parseNdjson(sheetInspection.ndjson)
-      .filter((entry) => entry.kind === "sheet")
-      .map((entry) => entry.name);
+    const inspection = workbookInspection[item.modelId];
+    if (!inspection || inspection.error) throw new Error(inspection?.error || "missing workbook inspection");
+    const sheetNames = inspection.sheetNames;
     const requiredSheets = [...new Set([...REQUIRED_SHEETS, ...(item.sheets || [])])];
     const missingSheets = requiredSheets.filter((sheet) => !sheetNames.includes(sheet));
-    const errorInspection = await workbook.inspect({
-      kind: "match",
-      searchTerm: "#REF!|#DIV/0!|#VALUE!|#NAME\\?|#N/A|#NUM!|#NULL!",
-      options: { useRegex: true, maxResults: 100 },
-      summary: "formula errors"
-    });
-    const formulaErrors = parseNdjson(errorInspection.ndjson).filter((entry) => entry.kind !== "notice");
+    const formulaErrors = inspection.formulaErrors;
 
     let structure = null;
     if (Object.hasOwn(EXPANSION_MODELS, item.archetypeId) && missingSheets.length === 0) {
-      const drivers = readRange(workbook, "Drivers");
-      const forecast = readRange(workbook, "Forecast");
-      const valuation = readRange(workbook, "Valuation");
+      const { Drivers: drivers, Forecast: forecast, Valuation: valuation } = inspection.ranges;
       const combinedText = `${rangeText(drivers)}\n${rangeText(forecast)}`;
       const matchedTerms = EXPANSION_TERMS[item.archetypeId].filter((term) => (
         combinedText.includes(term.toLocaleLowerCase("en-US"))

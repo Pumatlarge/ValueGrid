@@ -1,16 +1,19 @@
 param(
-    [string]$Version = "0.1.0",
+    [string]$Version = "",
     [switch]$SkipInstaller
 )
 
 $ErrorActionPreference = "Stop"
 $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
+$projectVersion = (Get-Content -LiteralPath (Join-Path $projectRoot "package.json") -Raw | ConvertFrom-Json).version
+if (-not $Version) { $Version = $projectVersion }
+if ($Version -ne $projectVersion) { throw "Release version must match package.json ($projectVersion)." }
 $generatedRoot = Join-Path $projectRoot ".cache\build"
 $buildRoot = Join-Path $generatedRoot "release"
 $pyinstallerRoot = Join-Path $buildRoot "pyinstaller"
 $modelPackageRoot = Join-Path $buildRoot "models"
 $releaseFolderName = "Release"
-$releaseRoot = (Resolve-Path (Join-Path (Split-Path $projectRoot -Parent) $releaseFolderName)).Path
+$releaseRoot = [IO.Path]::GetFullPath((Join-Path (Split-Path $projectRoot -Parent) $releaseFolderName))
 $portableName = "ValueGrid-v$Version-portable"
 $portableRoot = Join-Path $releaseRoot $portableName
 $zipPath = Join-Path $releaseRoot "$portableName.zip"
@@ -29,8 +32,9 @@ function Reset-GeneratedDirectory([string]$Path, [string]$AllowedRoot) {
 
 function Find-PackagingPython {
     $candidates = @(
+        $env:VALUEGRID_PACKAGING_PYTHON,
+        (Join-Path $projectRoot ".venv\Scripts\python.exe"),
         (Join-Path $projectRoot ".cache\envs\packaging-venv\Scripts\python.exe"),
-        "D:\Softwares\Python 3.13.7\python.exe",
         (Get-Command python.exe -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source -First 1)
     ) | Where-Object { $_ -and (Test-Path -LiteralPath $_) }
     foreach ($candidate in $candidates) {
@@ -109,7 +113,9 @@ $arguments = @(
     "--add-data", "$(Join-Path $projectRoot 'src\favicon.svg');src",
     "--add-data", "$iconPath;.",
     "--add-data", "$(Join-Path $projectRoot 'src\assets');src\assets",
-    "--add-data", "$(Join-Path $projectRoot 'archive\v0.1-course-first');archive\v0.1-course-first",
+    "--add-data", "$(Join-Path $projectRoot 'LICENSE');.",
+    "--add-data", "$(Join-Path $projectRoot 'NOTICE.md');.",
+    "--add-data", "$(Join-Path $projectRoot 'package.json');.",
     "--add-data", "$modelPackageRoot;workbooks\models",
     "--add-data", "$(Join-Path $PSScriptRoot 'README-release.md');."
 )

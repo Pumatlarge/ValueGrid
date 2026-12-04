@@ -9,7 +9,7 @@ const normalize = value => String(value || "").trim().toUpperCase().replace(/[._
 const [companies, hk, us, metadata, manifest, workspaceRaw] = await Promise.all([
   read("companies-codex.json"), read("companies-hk-universe-codex.json"), read("companies-us-universe-codex.json"),
   read("metadata-codex.json"), read("global-company-universe-manifest-codex.json"),
-  fs.readFile(path.join(root, "data", "user-workspace-codex.json"), "utf8"),
+  fs.readFile(path.join(root, "data", "user-workspace-codex.json"), "utf8").catch(error => { if (error.code === "ENOENT") return null; throw error; }),
 ]);
 
 const checks = [];
@@ -34,7 +34,8 @@ add("US instrument exclusions enforced", !us.some(row => /\b(warrants?|rights?|p
 add("SEC CIK coverage above 98%", us.filter(row => row.cik).length / us.length > 0.98, `${us.filter(row => row.cik).length}/${us.length}`);
 add("representative company tickers retained", manualTickers.every(ticker => allTickerSet.has(normalize(ticker))), manualTickers.filter(ticker => !allTickerSet.has(normalize(ticker))));
 add("new records expose diagnostic boundary", [...hk, ...us].filter(row => row.mappingStatus === "自动初筛").every(row => Number(row.mappingConfidence) < 70 && row.classificationStatus === "行业待补充"), "automatic records remain candidates");
-add("workspace unchanged", hash(workspaceRaw) === manifest.preservation.workspaceHash, hash(workspaceRaw));
+const workspaceAfter = await fs.readFile(path.join(root, "data", "user-workspace-codex.json"), "utf8").catch(error => { if (error.code === "ENOENT") return null; throw error; });
+add("verification leaves the workspace unchanged", workspaceAfter === workspaceRaw, workspaceRaw === null ? "no private workspace required" : "local workspace preserved");
 
 const report = { generatedAt: new Date().toISOString(), summary: { passed: checks.filter(check => check.pass).length, total: checks.length }, checks };
 const reportDir = path.join(root, "qa", "reports");

@@ -4,7 +4,7 @@ import path from "node:path";
 import { chromium } from "playwright";
 
 const base=process.env.APP_URL||"http://127.0.0.1:4173/index.html";
-const browser=await chromium.launch({headless:true,executablePath:"C:/Program Files/Google/Chrome/Application/chrome.exe"});
+const browser=await chromium.launch({headless:true,...(process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE?{executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE}:{})});
 const page=await browser.newPage({viewport:{width:1400,height:820}});
 await page.goto(`${base}?view=map`,{waitUntil:"networkidle"});
 

@@ -15,11 +15,9 @@ Thank you for helping improve ValueGrid. Issues and pull requests should be focu
 Use Node.js 20+ and Python 3.11+. From PowerShell run the relevant checks, normally:
 
 ```powershell
-npm.cmd run verify:i18n
-npm.cmd run verify:diagnostics
-npm.cmd run verify:diagnostic-benchmarks
-npm.cmd run verify:global-universe
-npm.cmd run verify
+python -m pip install -r requirements.txt
+npm.cmd ci
+npm.cmd test
 ```
 
 Do not commit generated build folders, caches, user workspace data, company-specific model copies, or local credentials. See `README.md` for packaging requirements.

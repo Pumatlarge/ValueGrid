@@ -4,8 +4,8 @@ $ErrorActionPreference = "Stop"
 
 $launcherRoot = Split-Path -Parent $MyInvocation.MyCommand.Path
 $projectRoot = Split-Path -Parent $launcherRoot
-$runtimeRoot = Join-Path $env:USERPROFILE ".cache\codex-runtimes\codex-primary-runtime\dependencies"
-$bundledPython = Join-Path $runtimeRoot "python\python.exe"
+$expectedVersion = (Get-Content -LiteralPath (Join-Path $projectRoot "package.json") -Raw | ConvertFrom-Json).version
+$venvPython = Join-Path $projectRoot ".venv\Scripts\python.exe"
 $stateDir = Join-Path $projectRoot ".launcher"
 $stdoutLog = Join-Path $stateDir "server-output.log"
 $serverLog = Join-Path $stateDir "server.log"
@@ -19,7 +19,7 @@ function Test-AppReady([int]$port) {
         $response = Invoke-WebRequest -Uri "http://127.0.0.1:$port/api/health" -UseBasicParsing -TimeoutSec 1
         if ($response.StatusCode -ne 200) { return $false }
         $health = $response.Content | ConvertFrom-Json
-        return $health.status -eq "ok" -and $health.appId -eq "valuegrid"
+        return $health.status -eq "ok" -and $health.appId -eq "valuegrid" -and $health.version -eq $expectedVersion -and $health.appRoot -eq $projectRoot -and $health.dataRoot -eq $projectRoot
     }
     catch {
         return $false
@@ -44,7 +44,7 @@ function Test-PortAvailable([int]$port) {
 }
 
 try {
-    $existingPort = 4173..4183 | Where-Object { Test-AppReady $_ } | Select-Object -First 1
+    $existingPort = 4173..4299 | Where-Object { if (Test-PortAvailable $_) { $false } else { Test-AppReady $_ } } | Select-Object -First 1
     if ($null -ne $existingPort) {
         if (-not $NoBrowser) { Start-Process "http://127.0.0.1:$existingPort/index.html" }
         exit 0
@@ -52,15 +52,15 @@ try {
 
     $port = 4173
     if (-not (Test-PortAvailable $port)) {
-        $port = (4174..4183 | Where-Object { Test-PortAvailable $_ } | Select-Object -First 1)
+        $port = (4174..4299 | Where-Object { Test-PortAvailable $_ } | Select-Object -First 1)
     }
     if ($null -eq $port) {
-        throw "No available local port was found in the 4173-4183 range."
+        throw "No available local port was found in the 4173-4299 range."
     }
 
     $python = $null
-    if (Test-Path -LiteralPath $bundledPython) {
-        $python = $bundledPython
+    if (Test-Path -LiteralPath $venvPython) {
+        $python = $venvPython
     }
     else {
         $pythonCommand = Get-Command python.exe -ErrorAction SilentlyContinue
@@ -69,7 +69,7 @@ try {
         }
     }
     if ($null -eq $python) {
-        throw "Python was not found. Reopen this task in Codex or install Python 3."
+        throw "Python 3.11+ was not found. Install Python and follow README.md."
     }
 
     Remove-Item -LiteralPath $stdoutLog -Force -ErrorAction SilentlyContinue

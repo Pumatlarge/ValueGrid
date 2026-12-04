@@ -18,9 +18,10 @@ spec.loader.exec_module(server)
 
 
 class FakeResponse:
-    def __init__(self, version: str):
+    def __init__(self, version: str, root: str = ""):
         self.status = 200
         self.version = version
+        self.root = root
 
     def __enter__(self):
         return self
@@ -29,7 +30,7 @@ class FakeResponse:
         return False
 
     def read(self) -> bytes:
-        return json.dumps({"appId": "valuegrid", "version": self.version}).encode("utf-8")
+        return json.dumps({"appId": "valuegrid", "version": self.version, "appRoot": self.root, "dataRoot": self.root}).encode("utf-8")
 
 
 def fake_urlopen(url: str, timeout: float):
@@ -52,6 +53,17 @@ with patch.object(server, "local_port_open", return_value=True), patch.object(
     assert selected is None, f"legacy-only service must not be reused, got {selected}"
 
 print(json.dumps({"ok": True, "appVersion": server.APP_VERSION, "legacyReuse": False}))
+
+with patch.object(server, "local_port_open", return_value=True), patch.object(
+    server, "urlopen", return_value=FakeResponse(server.APP_VERSION, "other-installation")
+):
+    assert server.running_app_port(4173, 4173, app_root=server_path.parent.parent) is None
+
+project_root = server_path.parent.parent
+manifest = json.loads((project_root / "data/model-manifest-codex.json").read_text(encoding="utf-8"))
+assert len(manifest) == 40 and all(model["version"] == server.MODEL_TEMPLATE_VERSION for model in manifest)
+version_info = (project_root / "packaging/version-info.txt").read_text(encoding="utf-8")
+assert f"u'{server.APP_VERSION}'" in version_info
 
 
 if "--integration" in sys.argv:

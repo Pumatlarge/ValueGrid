@@ -17,6 +17,10 @@ node_modules(*)/
 .playwright-cli/
 qa/
 .cache/
+.venv/
+archive/
+localization/
+workbooks/previews/
 .tmp/
 build/
 coverage/
