@@ -1,19 +1,571 @@
 {
-  "schemaVersion": "1.0",
-  "updatedAt": "2026-08-11",
+  "schemaVersion": "3.0",
+  "updatedAt": "2026-08-12T07:47:01.947Z",
   "levelDefinitions": {
-    "screen-grade": "教学演示版：结构和公式可运行，示例数据不代表最新事实。",
-    "research-candidate": "研究候选版：已选入研究升级清单并通过结构复核，仍需真实披露数据和人工勾稽。",
-    "research-grade": "研究可用版：真实历史数据、来源台账、关键公式和估值勾稽均经人工复核。"
+    "validated-template": "已通过结构、公式依赖、重开扫描与模板级校验；示例数据仍是虚构占位。",
+    "research-grade": "公司副本已填入真实历史数据、完成来源台账、Excel原生重算与人工勾稽。",
+    "legacy-v2": "由旧模板创建的公司副本；保留不覆盖，建议重新复制v3模板。"
   },
   "models": [
-    {"archetypeId":"brand","modelId":"M02","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}},
-    {"archetypeId":"saas","modelId":"M04","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}},
-    {"archetypeId":"semiconductor","modelId":"M07","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}},
-    {"archetypeId":"bank","modelId":"M17","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}},
-    {"archetypeId":"developer","modelId":"M21","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}},
-    {"archetypeId":"mining","modelId":"M24","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}},
-    {"archetypeId":"innovativepharma","modelId":"M27","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}},
-    {"archetypeId":"crocmo","modelId":"M29","level":"research-candidate","referenceCompany":"待选择并登记证据","checks":{"structureVerified":true,"formulaScan":true,"historicalEvidence":false,"manualTieOut":false}}
+    {
+      "archetypeId": "stable",
+      "modelId": "M01",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "3bbf6206eedde86f7c8272b4575e29be950be9753c593b8881b6cd392b87f6a3",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "brand",
+      "modelId": "M02",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "136d95720332f842840019ba2c510d3bff94d2e367f9b83b88521881733a44d2",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "retail",
+      "modelId": "M03",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "956170637807632da2ac29efda19a960519728cc583efd8125af791d8165b9d4",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "saas",
+      "modelId": "M04",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "c128c8269490f49bd5e5f863df92d5108cc7e3ac2f80e406d2942a5a9630170a",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "platform",
+      "modelId": "M05",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "d6d43c878c9862458a7f5daaccec191e8d6fbed4a128d106732d67c2de726ea3",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "media",
+      "modelId": "M06",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "eeddf5d51c0fcb04dedb70936417e0a0d71d49c6efffbbde24a60af9824d2156",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "semiconductor",
+      "modelId": "M07",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "14a6fd7643f067e3fab2afda83deb8de65f3f476f9eaa43e1b476ff0889fbb74",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "hardware",
+      "modelId": "M08",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "c7b96f5a98666785e1fa8a3ac747950ac8422cc713d58ff92aa9dad90e28b416",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "cyclical",
+      "modelId": "M09",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "9b8fef4cfcbe203090346a66372676c979baf127c17090b27713e173930510b7",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "engineering",
+      "modelId": "M10",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "257b5cc0899d5220c1f10c4ac5b6c3cf370d9ec20e02fac49f67b67889452ebd",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "auto",
+      "modelId": "M11",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "6554e0e373deed4208670e8eecc7bc49a9b7282a37af5354c980a8459964eba1",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "airline",
+      "modelId": "M12",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "0115aa9c16569d329300bfd4a9ca35de4bc52dbe497e80d63b58fed6541294f8",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "shipping",
+      "modelId": "M13",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "4172986ff0312156a478717e80ec0ac6d3d2e06aca4ad76c196f609b7eb86f95",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "utility",
+      "modelId": "M14",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "f8a93f14d79dbc33a6f697643be6c6ab0a9cfa1cfb738879a892fc498b524a81",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "renewable",
+      "modelId": "M15",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "86b61aeaafa3e977e648cb67920bc902965fdc31d7a8314dfbe0c925906f5270",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "telecom",
+      "modelId": "M16",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "86725ae94c116c545a0602a328702582077b860cd984e71e4b85ec196b38bb36",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "bank",
+      "modelId": "M17",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "60084923652a7ea81b25ebef1d4973291c309480cee192f6a4587f5b57750f2f",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "insurance",
+      "modelId": "M18",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "b18d0f2201388ee3230e84bb42cd9dcc1633dcbeaf5ec324d61939bfbe8109c2",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "broker",
+      "modelId": "M19",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "33b3a2d0be84b2be89fcde96b449484edf08c56803a15e2d904452aebc6988aa",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "assetmgmt",
+      "modelId": "M20",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "646c3f2c741664c25cf2477c870a3ef8f8e6511ae94fd98dcac62e36dc780bd6",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "developer",
+      "modelId": "M21",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "90b527ec322f16ef1f8036407a0e77990fe42c4c1a97717896badda8df676d66",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "reit",
+      "modelId": "M22",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "5036adfb9015bfe52e93f30b1f1b69de05162e91d5f3329b817ca5efddcec9a9",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "holding",
+      "modelId": "M23",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "992184635d7498ce0653a17900c878f8919d92d87b85c5cd043105854c31a78e",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "mining",
+      "modelId": "M24",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "bf398b8d9664c1088b95b00c7033559156cda7c619c91f77bc1aae332859939a",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "oilgas",
+      "modelId": "M25",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "73dbd1ee963fa0917b5c17338d45446c4f1358f766e083379eb172881e6bc1a8",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "maturepharma",
+      "modelId": "M26",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "8936b485bcfafaa6de8e42403982731bd7c87211c37d17996858fe8f5a3a230b",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "innovativepharma",
+      "modelId": "M27",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "b781535741658806dca9db8d395c5f0b84c8428b63b4027842617b0c1e797006",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "biotech",
+      "modelId": "M28",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "c131cca186ccb3d02083c29e83e06872eb8e549699270f6083a9f2a697dab894",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "crocmo",
+      "modelId": "M29",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "1e921111746d7ae935e3f1b85778c62ac5bbc271987ff067a920365f4b23421c",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "meddevice",
+      "modelId": "M30",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "77537ab6709dffa15bb2fdf8a292a2229561bbfad4f74749ffd9a3e23d345097",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "healthservice",
+      "modelId": "M31",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "bd7acae07c104b1946b3d7d27461d427d16ea197b8970e8914064f7a40cc0bf6",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "distressed",
+      "modelId": "M32",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "0f9037bf872e5cbda7908b23b2f3a37a762fcdc9c11b05e1289e903bc3261202",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "hospitality",
+      "modelId": "M33",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "1a956de88cb36f8f730c21903df7e1bfb51d51462a8e5250ac3058955495b781",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "distribution",
+      "modelId": "M34",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "309e156e313306f7e8e5dfbced89712c358ee06fdfec9a5a7a696136245d39f0",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "educationservices",
+      "modelId": "M35",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "64040dd481fa30c25133d391bbcc8856795d907400feaad3a5088e232d1c8f3f",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "logisticsinfra",
+      "modelId": "M36",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "de54bdee321cbbdfdbc5f6762f6a7b9b50de033c3278cabf5de4426d1b1bfb73",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "fintech",
+      "modelId": "M37",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "bbd890be306523c73acf463e3018191ccbb4205f9c6a6aa79af97afe87a8c58f",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "defense",
+      "modelId": "M38",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "c1ffcbfe9f79bf32c54a404e5d11edea1299d9cae457449ad468c4da6903b224",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "processmaterials",
+      "modelId": "M39",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "4360e9071752e19f9021be4831e59075ccbe2cc254b78073618a9bbd2de71380",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    },
+    {
+      "archetypeId": "midstreamrefining",
+      "modelId": "M40",
+      "level": "validated-template",
+      "templateVersion": "3.0.0",
+      "templateHash": "390b6067690501bb2dd88716bff7051e123f0e2c0365630c5cacc4bd9039728d",
+      "checks": {
+        "structureVerified": true,
+        "formulaScan": true,
+        "dependencyGraph": true,
+        "historicalEvidence": false,
+        "manualTieOut": false
+      }
+    }
   ]
 }

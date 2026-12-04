@@ -23,6 +23,7 @@ coverage/
 __pycache__/
 *.py[cod]
 *.log
+*.xlsx.inspect.ndjson
 packaging/valuation-desk.ico
 .baoyu-skills/
 

@@ -1,0 +1,162 @@
+﻿[
+    {
+        "File":  "models\\01-stable-稳定经营企业.xlsx",
+        "Hash":  "8EB1DA60C5E53862407EFEE3218846754F0E734D55362807CF44F5017CED7890"
+    },
+    {
+        "File":  "models\\02-brand-品牌消费.xlsx",
+        "Hash":  "436D573D6EBF799DB272CE310B16F229EDB7DA5EA9E9448BDD2DC6C8EC41CF70"
+    },
+    {
+        "File":  "models\\03-retail-零售与门店.xlsx",
+        "Hash":  "2F8CAD919A19983DFCD82B9BBF94E4002A0D1BB400B9B2E8EE741D77F8BB3851"
+    },
+    {
+        "File":  "models\\04-saas-SaaS订阅.xlsx",
+        "Hash":  "0FE8A2FB865CF9D016FFE9652C7CA6E87689B1F19AF49D13453F9490239ADE97"
+    },
+    {
+        "File":  "models\\05-platform-平台与市场.xlsx",
+        "Hash":  "7E07B5D9C6DFB6E7CD2D089A204D059022D11B15E16C9ADE1C61EEC6FBACDB42"
+    },
+    {
+        "File":  "models\\06-media-广告内容与游戏.xlsx",
+        "Hash":  "A455C5C2409547AF7F8B9B9B5FC8B17DAAAD8008E5A46EEAED335133B380FDE0"
+    },
+    {
+        "File":  "models\\07-semiconductor-半导体.xlsx",
+        "Hash":  "64030295B0A962AF6DB5D9F2ED2F8BA98B7210CAF673BE4E07E1B7F730136D2E"
+    },
+    {
+        "File":  "models\\08-hardware-电子硬件.xlsx",
+        "Hash":  "672DA7FA9DEC1CA5D941071866092B45E7341DACE53E111BDC6EB6EAF4511B71"
+    },
+    {
+        "File":  "models\\09-cyclical-周期制造.xlsx",
+        "Hash":  "7BC34582A75A3C32306DE5B73A1D9082ABA7B2DA06F6888A583F15B147BFCACA"
+    },
+    {
+        "File":  "models\\10-engineering-工程与项目.xlsx",
+        "Hash":  "DD556F4E5484814E080E03C15CB665FA1B4420828FF2CE91ED83A600C2EE97D3"
+    },
+    {
+        "File":  "models\\11-auto-汽车与新能源车.xlsx",
+        "Hash":  "954F1AA03C860026B978007B9F45CC13CE5F7A3650B5B0196940FBEA63AB89D2"
+    },
+    {
+        "File":  "models\\12-airline-航空.xlsx",
+        "Hash":  "6D21CF8FFF236BB8BDD61BC3E50F2FE9A9A5418350278CBA1FBC809238D96959"
+    },
+    {
+        "File":  "models\\13-shipping-航运.xlsx",
+        "Hash":  "1712A7C6CE33D294E5C703704C003F9819692DC860FEDB5B901E9314D17B989C"
+    },
+    {
+        "File":  "models\\14-utility-公用事业.xlsx",
+        "Hash":  "E588BEBC9777E490F27B2BE0B3A36D4617527F815387D1FAD8AF2B2A4EDF0AC7"
+    },
+    {
+        "File":  "models\\15-renewable-可再生能源项目.xlsx",
+        "Hash":  "A7C2BABDC76A1F02FC2B0096E3B6F43BDB74DBD2658914D74FC05C7804A02EE6"
+    },
+    {
+        "File":  "models\\16-telecom-通信与铁塔.xlsx",
+        "Hash":  "EFF2CB6962CDA007A4A682C5AB6A99C6ECFADC01FEEEDED7B59BE4D3D99C2B19"
+    },
+    {
+        "File":  "models\\17-bank-银行.xlsx",
+        "Hash":  "0BB27DEF46C712BB20648B85ACC5135FA64ED20CCA89760DAA8EFF8203B2DDE2"
+    },
+    {
+        "File":  "models\\18-insurance-保险.xlsx",
+        "Hash":  "4F6BFD42095FCB6CE683DF43854732504FC77E2F2988E6C0EC08BE51601B3F4B"
+    },
+    {
+        "File":  "models\\19-broker-券商与交易所.xlsx",
+        "Hash":  "49C07F649E0C3C2875923803DCEEF49FBE83AA2C1CBF8E63D6EEA21BE8287618"
+    },
+    {
+        "File":  "models\\20-assetmgmt-资产管理.xlsx",
+        "Hash":  "5A05E42364AAFE9B7C1BF25681D095FE5A5DBFD02F63AEEB05A35C74F93731BE"
+    },
+    {
+        "File":  "models\\21-developer-房地产开发.xlsx",
+        "Hash":  "991BDFB85FAF1CBCE73E14228E28AB1AB97329A1AF427C18A55777CA1F0579ED"
+    },
+    {
+        "File":  "models\\22-reit-REIT与经营性物业.xlsx",
+        "Hash":  "C70E0E8912B7EF536D3C7BBBD908AA0313E8026D04A8281320281000DA82C3EC"
+    },
+    {
+        "File":  "models\\23-holding-控股集团.xlsx",
+        "Hash":  "AF76F0F5B755416452B04AE4F06684C1DCE6900E5C278257E48B7B7C64850FDD"
+    },
+    {
+        "File":  "models\\24-mining-矿业.xlsx",
+        "Hash":  "A0BE9741327BB2FA4CC10D97B6481F91640FFED3DF000F2EB781FE3BD8A8D7D2"
+    },
+    {
+        "File":  "models\\25-oilgas-油气勘探生产.xlsx",
+        "Hash":  "9C679708C60D08A6EACD2E8561F20CEA51EFDDF513F2F14A1C6E73865C45079B"
+    },
+    {
+        "File":  "models\\26-maturepharma-成熟制药.xlsx",
+        "Hash":  "E1E1225FC6195886A36726461FC3BC45DB193826FF24CE9DDA836DA3647A7CB6"
+    },
+    {
+        "File":  "models\\27-innovativepharma-创新药.xlsx",
+        "Hash":  "8F5331470B77B4334B709275231876B7F36A2AAC7105D4507A0DAAA6979BD107"
+    },
+    {
+        "File":  "models\\28-biotech-未盈利Biotech.xlsx",
+        "Hash":  "C104FDB105FD1F3209E8DF59730D4BC7E043DBE9F1475FF978768A12DB01C64E"
+    },
+    {
+        "File":  "models\\29-crocmo-CRO-CDMO.xlsx",
+        "Hash":  "9C4325FAA6E97011F8489BEEE157F04166CE9837E6903D3AAF44D1CA72FADA62"
+    },
+    {
+        "File":  "models\\30-meddevice-医疗器械.xlsx",
+        "Hash":  "C36740AE53522CF6B04789E2BFE803633094925F4852667D9A763C86CDCFC635"
+    },
+    {
+        "File":  "models\\31-healthservice-医院与医疗服务.xlsx",
+        "Hash":  "BA65E02334AB14F7B44FC8646E9C60D0CE70C4079E2A3C7866309E0C3529CD94"
+    },
+    {
+        "File":  "models\\32-distressed-困境与扭亏企业.xlsx",
+        "Hash":  "A435B519982D75DFDDFE4D38C5D8389E0034F922375C3541FC40BC6A5DB99E6B"
+    },
+    {
+        "File":  "models\\33-hospitality-酒店餐饮与旅游.xlsx",
+        "Hash":  "50765278C2601079FB6DC4D7FE6150C0812454C636E40DEF8BD3F255A5298AAA"
+    },
+    {
+        "File":  "models\\34-distribution-批发分销与医药商业.xlsx",
+        "Hash":  "43E46C93CA1D9DF2E424E2EF3440E4C5CE7143421E67C629416B047700F24BDD"
+    },
+    {
+        "File":  "models\\35-educationservices-教育与专业服务.xlsx",
+        "Hash":  "392D93E558B4DC608879925EF4A893724FA9612B88AF2ADF5E3E6AEDA3860838"
+    },
+    {
+        "File":  "models\\36-logisticsinfra-物流、铁路与收费公路.xlsx",
+        "Hash":  "C5DF8B5EFE4117C38828B2C0AA4B3C0631E01B6689E45AACB5EEE79D13B38477"
+    },
+    {
+        "File":  "models\\37-fintech-支付、金融科技与特色金融.xlsx",
+        "Hash":  "B8A6611882ED1A17E8BD8BE23F47C0FACB6F2B4095FA5A5030E8658ED8694EAA"
+    },
+    {
+        "File":  "models\\38-defense-航空航天与国防.xlsx",
+        "Hash":  "3D74AADA09E1CCC6A683A8167ECA9156762F04443CD98A3F0DF8C2A78A68C012"
+    },
+    {
+        "File":  "models\\39-processmaterials-化工与流程材料.xlsx",
+        "Hash":  "D82E2CD7865798DBF1E35146B9B71C8F8248F187414E400A4D68B49319CB006A"
+    },
+    {
+        "File":  "models\\40-midstreamrefining-炼化、贸易与中游.xlsx",
+        "Hash":  "6A194F0A3712B522A3912CB869217518416CE8797493D4055F87AABA1E063742"
+    }
+]

@@ -18,5 +18,17 @@ These images are local, offline copies of photographs downloaded from Unsplash i
 - Healthcare: `photo-1576091160399-112ba8d25d1d`
 - Energy/industry: `photo-1513828583688-c52646db42da`
 - Mining/materials: `photo-1578319439584-104c94d37305`
+- Agriculture: Ivan Bandura, `photo-1662967551799-88cfeaa7f21d`, <https://unsplash.com/photos/UIcxKsUwNjo>
+- Apparel: Tobias van Schneider, `photo-1499971442178-8c10fdf5f6ac`
+- Textile manufacturing: `photo-1660980041852-230420b8f99f`, <https://unsplash.com/s/photos/textile-factory>
+- Jewelry: sheilabox, `photo-1647849208531-65544855dd46`, <https://unsplash.com/photos/STx_5wSQTjg>
+- Office interior: `photo-1497366811353-6870744d04b2`
+- Office team: `photo-1497215842964-222b430dc094`
+- Construction: `photo-1503387762-592deb58ef4e`
+- Warehouse: `photo-1553413077-190dd305871c`
+- Laboratory/clinical room: `photo-1582719478250-c89cae4dc85b`
+- Digital network: `photo-1451187580459-43490279c0fa`
+- Food service: `photo-1504674900247-0877df9cc836`
+- City infrastructure: `photo-1477959858617-67f85cf4f1df`
 
 Source service: <https://unsplash.com/>. Review the current Unsplash license before redistributing the photographs outside this local project.

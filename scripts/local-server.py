@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import io
 import json
 import mimetypes
@@ -28,6 +29,9 @@ from urllib.request import urlopen
 WORKSPACE_FILE = "data/user-workspace-codex.json"
 ATTACHMENT_DIR = "data/user-files"
 MODEL_COPY_DIR = "workspace/models"
+APP_ID = "valuegrid"
+APP_VERSION = "3.0.1"
+MODEL_TEMPLATE_VERSION = "3.0.0"
 MAX_JSON_BYTES = 12 * 1024 * 1024
 MAX_UPLOAD_BYTES = 60 * 1024 * 1024
 ALLOWED_ATTACHMENT_EXTENSIONS = {".pdf", ".xlsx", ".xls", ".csv", ".docx", ".doc", ".txt", ".html", ".htm"}
@@ -232,7 +236,15 @@ class LocalHandler(BaseHTTPRequestHandler):
     def do_GET(self) -> None:
         path = self._relative_request_path()
         if path == "/api/health":
-            self._json({"ok": True, "status": "ok", "appId": "valuegrid", "version": "2.2.1", "workspace": WORKSPACE_FILE})
+            self._json({
+                "ok": True,
+                "status": "ok",
+                "appId": APP_ID,
+                "version": APP_VERSION,
+                "modelTemplateVersion": MODEL_TEMPLATE_VERSION,
+                "workspace": WORKSPACE_FILE,
+                "appRoot": str(self.app_root),
+            })
             return
         if path == "/api/workspace":
             self._json({"ok": True, "workspace": read_workspace(self.data_root)})
@@ -395,8 +407,42 @@ class LocalHandler(BaseHTTPRequestHandler):
         target_dir.mkdir(parents=True, exist_ok=True)
         target = target_dir / f"{safe_name(case_id)}-{company_name}-{source_path.name}"
         shutil.copy2(source_path, target)
+        template_hash = hashlib.sha256(source_path.read_bytes()).hexdigest()
+        template_version = MODEL_TEMPLATE_VERSION
+        try:
+            from openpyxl import load_workbook
+
+            workbook = load_workbook(target)
+            if "Assumptions" not in workbook.sheetnames:
+                raise ValueError("template is missing Assumptions")
+            workbook["Assumptions"]["B5"] = "Company"
+            if "_TemplateInfo" in workbook.sheetnames:
+                del workbook["_TemplateInfo"]
+            info = workbook.create_sheet("_TemplateInfo")
+            info.sheet_state = "hidden"
+            info.append(["field", "value"])
+            info.append(["templateVersion", template_version])
+            info.append(["templateHash", template_hash])
+            info.append(["sourceFile", source])
+            info.append(["copiedAt", now_iso()])
+            info.append(["companyName", company_name])
+            info.append(["caseId", case_id])
+            temporary = target.with_suffix(".tmp.xlsx")
+            workbook.save(temporary)
+            workbook.close()
+            os.replace(temporary, target)
+        except ImportError as exc:
+            target.unlink(missing_ok=True)
+            raise ValueError(f"XLSX写入依赖不可用: {exc}") from exc
         relative = target.relative_to(self.data_root).as_posix()
-        self._json({"ok": True, "caseId": case_id, "path": f"/user-data/{relative}"})
+        self._json({
+            "ok": True,
+            "caseId": case_id,
+            "path": f"/user-data/{relative}",
+            "templateVersion": template_version,
+            "templateHash": template_hash,
+            "mode": "Company",
+        })
 
     def _serve_static(self, path: str) -> None:
         if path.startswith("/user-data/"):
@@ -433,19 +479,34 @@ class LocalHandler(BaseHTTPRequestHandler):
         return
 
 
-def running_app_port(start: int = 4173, end: int = 4183) -> int | None:
+def local_port_open(port: int) -> bool:
+    probe = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    probe.settimeout(0.02)
+    try:
+        return probe.connect_ex(("127.0.0.1", port)) == 0
+    finally:
+        probe.close()
+
+
+def running_app_port(start: int = 4173, end: int = 4299, expected_version: str = APP_VERSION) -> int | None:
     for port in range(start, end + 1):
+        if not local_port_open(port):
+            continue
         try:
             with urlopen(f"http://127.0.0.1:{port}/api/health", timeout=0.25) as response:
                 payload = json.loads(response.read().decode("utf-8"))
-                if response.status == 200 and payload.get("appId") in {"valuegrid", "valuation-desk"}:
+                if (
+                    response.status == 200
+                    and payload.get("appId") == APP_ID
+                    and payload.get("version") == expected_version
+                ):
                     return port
         except (OSError, ValueError):
             continue
     return None
 
 
-def available_port(start: int = 4173, end: int = 4183) -> int:
+def available_port(start: int = 4173, end: int = 4299) -> int:
     for port in range(start, end + 1):
         listener = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
         try:
@@ -499,7 +560,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Local offline research workspace server")
     parser.add_argument("--root", help="Read-only application root. Defaults to the executable folder when packaged.")
     parser.add_argument("--data-root", help="Writable user-data root. Defaults to --root for development compatibility.")
-    parser.add_argument("--port", type=int, default=0, help="Local port. Use 0 to select from 4173-4183 automatically.")
+    parser.add_argument("--port", type=int, default=0, help="Local port. Use 0 to select from 4173-4299 automatically.")
     browser_group = parser.add_mutually_exclusive_group()
     browser_group.add_argument("--open-browser", dest="open_browser", action="store_true", help="Open the application in the default browser after startup.")
     browser_group.add_argument("--no-open-browser", dest="open_browser", action="store_false", help="Do not open a browser after startup.")
@@ -521,12 +582,15 @@ def main() -> None:
             shutil.copytree(legacy_data_root, data_root, dirs_exist_ok=True)
     else:
         data_root = app_root
-    if args.port == 0:
+    marker_requested = bool(os.environ.get("VALUEGRID_BROWSER_OPEN_MARKER", "").strip())
+    if args.port == 0 and not marker_requested:
         existing_port = running_app_port()
         if existing_port is not None:
             if open_browser:
                 open_application_url(f"http://127.0.0.1:{existing_port}/index.html")
             return
+        port = available_port()
+    elif args.port == 0:
         port = available_port()
     else:
         port = args.port

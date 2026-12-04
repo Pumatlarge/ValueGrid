@@ -343,7 +343,9 @@ const expansionManifestMetrics = expansionIds.map((archetypeId) => {
     status: model?.status || null,
     requiredSheetsDeclared: REQUIRED_SHEETS.every((sheet) => model?.sheets?.includes(sheet)),
     ok: model?.modelId === expectedModelId
-      && model.status === "screen-grade"
+      && model.status === "validated-template"
+      && model.version === "3.0.0"
+      && /^[a-f0-9]{64}$/u.test(model.templateHash || "")
       && REQUIRED_SHEETS.every((sheet) => model.sheets?.includes(sheet))
   };
 });
@@ -357,13 +359,13 @@ add(
   { count: models.length, uniqueModelIds: new Set(modelIds).size, uniqueArchetypeIds: new Set(modelArchetypeIds).size }
 );
 add(
-  "M33-M40 manifest is screen-grade",
+  "M33-M40 manifest is validated-template v3",
   expansionManifestMetrics.every((item) => item.ok),
   expansionManifestMetrics
 );
 add(
-  "all model statuses are screen-grade",
-  models.every((item) => item.status === "screen-grade"),
+  "all model statuses are validated-template",
+  models.every((item) => item.status === "validated-template" && item.version === "3.0.0"),
   Object.fromEntries([...new Set(models.map((item) => item.status))].sort().map((status) => [
     status,
     models.filter((item) => item.status === status).length
@@ -515,7 +517,7 @@ const diagnosticReviewSignals = {
   manualCorrection: appSource.includes("diagnosticCorrectionForm") && appSource.includes("diagnosticReview"),
   preservesOriginalCandidates: appSource.includes("diagnosticCandidates"),
   nonStatisticalWarning: appSource.includes("非统计概率"),
-  sotpUsesSegments: appSource.includes('const isSotp=(context.company?.segments?.length||0)>1')
+  sotpUsesSegments: /const\s+isSotp\s*=\s*\(context\.company\?\.segments\?\.length\s*\|\|\s*0\)\s*>\s*1/u.test(appSource)
 };
 add(
   "diagnostic result is explainable and correctable",
@@ -544,14 +546,14 @@ add(
   }
 );
 add(
-  "eight-model research upgrade register",
-  modelReviews.models?.length === 8 && modelReviews.models.every((item) => item.level === "research-candidate" && item.checks?.structureVerified && item.checks?.formulaScan && !item.checks?.historicalEvidence && !item.checks?.manualTieOut),
-  { count: modelReviews.models?.length || 0, level: "research-candidate", evidenceBoundaryPreserved: true }
+  "40-model validated-template register",
+  modelReviews.models?.length === 40 && modelReviews.models.every((item) => item.level === "validated-template" && item.checks?.structureVerified && item.checks?.formulaScan && item.checks?.dependencyGraph && !item.checks?.historicalEvidence && !item.checks?.manualTieOut),
+  { count: modelReviews.models?.length || 0, level: "validated-template", evidenceBoundaryPreserved: true }
 );
 
 const report = {
   generatedAt: new Date().toISOString(),
-  schemaVersion: "2.1",
+  schemaVersion: "3.0",
   expected: {
     archetypes: EXPECTED_ARCHETYPE_COUNT,
     models: EXPECTED_ARCHETYPE_COUNT,

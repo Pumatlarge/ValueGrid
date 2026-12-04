@@ -4,9 +4,9 @@
     "archetypeId": "stable",
     "name": "稳定经营企业",
     "file": "workbooks/models/01-stable-稳定经营企业.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -16,17 +16,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "WorkingCapital",
+      "PP&E",
+      "Debt"
+    ],
+    "templateHash": "3bbf6206eedde86f7c8272b4575e29be950be9753c593b8881b6cd392b87f6a3",
+    "bytes": 43076,
+    "modules": [
+      "WorkingCapital",
+      "PP&E",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "9bcceccb4e7d1e805a54977ece0cbf166861bef57f4e471675fc24fb60c2a1b2",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M02",
     "archetypeId": "brand",
     "name": "品牌消费",
     "file": "workbooks/models/02-brand-品牌消费.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -36,17 +75,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "WorkingCapital"
+    ],
+    "templateHash": "136d95720332f842840019ba2c510d3bff94d2e367f9b83b88521881733a44d2",
+    "bytes": 41621,
+    "modules": [
+      "Segments",
+      "WorkingCapital",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "3bf5879baabe4ff471fb9b5c168fec78cd8f5c8559c0a2f1a6aa26f4fc8f15b8",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M03",
     "archetypeId": "retail",
     "name": "零售与门店",
     "file": "workbooks/models/03-retail-零售与门店.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -56,17 +132,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "PP&E",
+      "Debt"
+    ],
+    "templateHash": "956170637807632da2ac29efda19a960519728cc583efd8125af791d8165b9d4",
+    "bytes": 42748,
+    "modules": [
+      "Segments",
+      "PP&E",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "cde89de3d8c4bae087c1b15ff8197b29894b5406b8745a0619268eb7e0a570fa",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M04",
     "archetypeId": "saas",
     "name": "SaaS订阅",
     "file": "workbooks/models/04-saas-SaaS订阅.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -76,17 +191,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "c128c8269490f49bd5e5f863df92d5108cc7e3ac2f80e406d2942a5a9630170a",
+    "bytes": 40251,
+    "modules": [
+      "Segments",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 9,
+      "forecastSignature": "60de6852fc470d64a5654815a766e6b7b20a7c4c435361c9d20de2f24487f9f7",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M05",
     "archetypeId": "platform",
     "name": "平台与市场",
     "file": "workbooks/models/05-platform-平台与市场.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -96,17 +246,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "d6d43c878c9862458a7f5daaccec191e8d6fbed4a128d106732d67c2de726ea3",
+    "bytes": 39270,
+    "modules": [
+      "Segments",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 6,
+      "forecastSignature": "8f5c2ce2bbd992e347673dbd5ded9f77ac6b1d4dc1058fdd55d1c4a642766eb1",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M06",
     "archetypeId": "media",
     "name": "广告内容与游戏",
     "file": "workbooks/models/06-media-广告内容与游戏.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -116,17 +301,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "eeddf5d51c0fcb04dedb70936417e0a0d71d49c6efffbbde24a60af9824d2156",
+    "bytes": 39216,
+    "modules": [
+      "Segments",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "ab8536c801ea76850995678850da9a92e4d338b609744ba8985b42fc5a008dd6",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M07",
     "archetypeId": "semiconductor",
     "name": "半导体",
     "file": "workbooks/models/07-semiconductor-半导体.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -136,17 +356,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "PP&E",
+      "WorkingCapital",
+      "Debt"
+    ],
+    "templateHash": "14a6fd7643f067e3fab2afda83deb8de65f3f476f9eaa43e1b476ff0889fbb74",
+    "bytes": 43182,
+    "modules": [
+      "PP&E",
+      "WorkingCapital",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "18015cc14a32bdb942109bf4432e88ca62955eb12b27754b31074eb29bbff2a9",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M08",
     "archetypeId": "hardware",
     "name": "电子硬件",
     "file": "workbooks/models/08-hardware-电子硬件.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -156,17 +415,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "WorkingCapital"
+    ],
+    "templateHash": "c7b96f5a98666785e1fa8a3ac747950ac8422cc713d58ff92aa9dad90e28b416",
+    "bytes": 41598,
+    "modules": [
+      "Segments",
+      "WorkingCapital",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "dba660db1000905a24577c89160b3cd3a00a2b71a056319cf8171c0e4a134aec",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M09",
     "archetypeId": "cyclical",
     "name": "周期制造",
     "file": "workbooks/models/09-cyclical-周期制造.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -176,17 +472,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "WorkingCapital",
+      "PP&E"
+    ],
+    "templateHash": "9b8fef4cfcbe203090346a66372676c979baf127c17090b27713e173930510b7",
+    "bytes": 41474,
+    "modules": [
+      "WorkingCapital",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "b76222345af0c9f74cc847eba57e30a160ded210ada1fa4a22c0be9a22e52296",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M10",
     "archetypeId": "engineering",
     "name": "工程与项目",
     "file": "workbooks/models/10-engineering-工程与项目.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -196,17 +529,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Projects",
+      "WorkingCapital"
+    ],
+    "templateHash": "257b5cc0899d5220c1f10c4ac5b6c3cf370d9ec20e02fac49f67b67889452ebd",
+    "bytes": 41597,
+    "modules": [
+      "Projects",
+      "WorkingCapital",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "0a256625dd13e973110e9f50c90389f0cbf008e67ea3938f1085212f90f163a8",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M11",
     "archetypeId": "auto",
     "name": "汽车与新能源车",
     "file": "workbooks/models/11-auto-汽车与新能源车.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -216,17 +586,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "PP&E"
+    ],
+    "templateHash": "6554e0e373deed4208670e8eecc7bc49a9b7282a37af5354c980a8459964eba1",
+    "bytes": 41210,
+    "modules": [
+      "Segments",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "be00fc8229b481d0902511926d45ac447eaf746f4f38f4b33d1ea3a8b820aa58",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M12",
     "archetypeId": "airline",
     "name": "航空",
     "file": "workbooks/models/12-airline-航空.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -236,17 +643,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "PP&E",
+      "Debt"
+    ],
+    "templateHash": "0115aa9c16569d329300bfd4a9ca35de4bc52dbe497e80d63b58fed6541294f8",
+    "bytes": 42684,
+    "modules": [
+      "Assets",
+      "PP&E",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "893c3db0e80ee9faf0a78220d6a0c9a56b5ab0ac201e9c0182ce91e9f05b22ac",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M13",
     "archetypeId": "shipping",
     "name": "航运",
     "file": "workbooks/models/13-shipping-航运.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -256,17 +702,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "Debt"
+    ],
+    "templateHash": "4172986ff0312156a478717e80ec0ac6d3d2e06aca4ad76c196f609b7eb86f95",
+    "bytes": 41150,
+    "modules": [
+      "Assets",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "e6814116e8afe972c631da27b85f6ab5ffb9f901b4b2a79a0e3aa904b6bb0365",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M14",
     "archetypeId": "utility",
     "name": "公用事业",
     "file": "workbooks/models/14-utility-公用事业.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -276,17 +759,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "PP&E",
+      "Debt"
+    ],
+    "templateHash": "f8a93f14d79dbc33a6f697643be6c6ab0a9cfa1cfb738879a892fc498b524a81",
+    "bytes": 42767,
+    "modules": [
+      "Assets",
+      "PP&E",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "47e6f891f036a3ad5a6a357020484b5e9a6b24c5d7b732719e0535b09112ea28",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M15",
     "archetypeId": "renewable",
     "name": "可再生能源项目",
     "file": "workbooks/models/15-renewable-可再生能源项目.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -296,17 +818,69 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Projects",
+      "Debt"
+    ],
+    "templateHash": "86b61aeaafa3e977e648cb67920bc902965fdc31d7a8314dfbe0c925906f5270",
+    "bytes": 47103,
+    "modules": [
+      "Projects",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044,
+        2045
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 6,
+      "forecastSignature": "8890455be5472a214668023cb3d52dcbcb48056ce4c9c1d813ec9a9ac2075d56",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M16",
     "archetypeId": "telecom",
     "name": "通信与铁塔",
     "file": "workbooks/models/16-telecom-通信与铁塔.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -316,17 +890,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "PP&E",
+      "Debt"
+    ],
+    "templateHash": "86725ae94c116c545a0602a328702582077b860cd984e71e4b85ec196b38bb36",
+    "bytes": 42733,
+    "modules": [
+      "Assets",
+      "PP&E",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "9bf359e90f4927081bfadc53963c70a0b2fa83bca72005d211dcaed3c82b12d4",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M17",
     "archetypeId": "bank",
     "name": "银行",
     "file": "workbooks/models/17-bank-银行.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -336,17 +949,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "60084923652a7ea81b25ebef1d4973291c309480cee192f6a4587f5b57750f2f",
+    "bytes": 39825,
+    "modules": [
+      "Statements",
+      "Segments"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 9,
+      "forecastSignature": "4da1684869040407cdbad553df9c638c94a52e927838d58eaecbb65557f3ce15",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M18",
     "archetypeId": "insurance",
     "name": "保险",
     "file": "workbooks/models/18-insurance-保险.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -356,17 +1004,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "b18d0f2201388ee3230e84bb42cd9dcc1633dcbeaf5ec324d61939bfbe8109c2",
+    "bytes": 39886,
+    "modules": [
+      "Statements",
+      "Segments"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 9,
+      "forecastSignature": "7eb7ff573fff8bd8c196284e57530e7619dd0d40eb6864c65c67e6cdaaea03f8",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M19",
     "archetypeId": "broker",
     "name": "券商与交易所",
     "file": "workbooks/models/19-broker-券商与交易所.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -376,17 +1059,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "33b3a2d0be84b2be89fcde96b449484edf08c56803a15e2d904452aebc6988aa",
+    "bytes": 39367,
+    "modules": [
+      "Segments",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "a7c90ce4e8ddf6c7498b89a7acd810f00b1a8d9600ce64f20deef637bcdfe099",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M20",
     "archetypeId": "assetmgmt",
     "name": "资产管理",
     "file": "workbooks/models/20-assetmgmt-资产管理.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -396,17 +1114,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "646c3f2c741664c25cf2477c870a3ef8f8e6511ae94fd98dcac62e36dc780bd6",
+    "bytes": 39382,
+    "modules": [
+      "Segments",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "d2c8c1ca8b969f284bce5e208105b253a3b05f5a2f2320506f0c81f7cee1cff0",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M21",
     "archetypeId": "developer",
     "name": "房地产开发",
     "file": "workbooks/models/21-developer-房地产开发.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -416,17 +1169,59 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Projects",
+      "Debt"
+    ],
+    "templateHash": "90b527ec322f16ef1f8036407a0e77990fe42c4c1a97717896badda8df676d66",
+    "bytes": 42568,
+    "modules": [
+      "Projects",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 6,
+      "forecastSignature": "f9d593a195a16050f12beb11cf3cea68ba7b25a76a7fb1d22b5e758d0d3ccfec",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M22",
     "archetypeId": "reit",
     "name": "REIT与经营性物业",
     "file": "workbooks/models/22-reit-REIT与经营性物业.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -436,17 +1231,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "Debt"
+    ],
+    "templateHash": "5036adfb9015bfe52e93f30b1f1b69de05162e91d5f3329b817ca5efddcec9a9",
+    "bytes": 40860,
+    "modules": [
+      "Assets",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "0ec0c409ea1e5afa7a1b5958f0bb74bd881dc911149c6f8a1b9867a85ee03a28",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M23",
     "archetypeId": "holding",
     "name": "控股集团",
     "file": "workbooks/models/23-holding-控股集团.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -456,17 +1288,53 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "Debt"
+    ],
+    "templateHash": "992184635d7498ce0653a17900c878f8919d92d87b85c5cd043105854c31a78e",
+    "bytes": 40469,
+    "modules": [
+      "Segments",
+      "Debt"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "c8a7abaac16a8e84691c20056f073069da07dccee2c8c2104b19fbd5a739e3a8",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M24",
     "archetypeId": "mining",
     "name": "矿业",
     "file": "workbooks/models/24-mining-矿业.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -476,17 +1344,71 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "Projects",
+      "PP&E"
+    ],
+    "templateHash": "bf398b8d9664c1088b95b00c7033559156cda7c619c91f77bc1aae332859939a",
+    "bytes": 49082,
+    "modules": [
+      "Assets",
+      "Projects",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044,
+        2045
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "a49523d7051e9bf295ef80f2c394e903431e6d31e4d2edb702da7308b4e7ac3d",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M25",
     "archetypeId": "oilgas",
     "name": "油气勘探生产",
     "file": "workbooks/models/25-oilgas-油气勘探生产.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -496,17 +1418,71 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "Projects",
+      "PP&E"
+    ],
+    "templateHash": "73dbd1ee963fa0917b5c17338d45446c4f1358f766e083379eb172881e6bc1a8",
+    "bytes": 48932,
+    "modules": [
+      "Assets",
+      "Projects",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044,
+        2045
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "ec1460c40c97c42776b0d97dd246bedeffc7cc2388ad99c5f6f25ee0b09c36c3",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M26",
     "archetypeId": "maturepharma",
     "name": "成熟制药",
     "file": "workbooks/models/26-maturepharma-成熟制药.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -516,17 +1492,57 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "8936b485bcfafaa6de8e42403982731bd7c87211c37d17996858fe8f5a3a230b",
+    "bytes": 41672,
+    "modules": [
+      "Segments",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "408302ce8241907cc24a5d13b2a3f8c19f0f0edd77b3fc76763c39c8ea61c138",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M27",
     "archetypeId": "innovativepharma",
     "name": "创新药",
     "file": "workbooks/models/27-innovativepharma-创新药.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -536,17 +1552,67 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Pipeline"
+    ],
+    "templateHash": "b781535741658806dca9db8d395c5f0b84c8428b63b4027842617b0c1e797006",
+    "bytes": 46272,
+    "modules": [
+      "Pipeline",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044,
+        2045
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "66f378db418cfaee9cf2b8915df4c7515e06f4059182b75cf9404704011dab22",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M28",
     "archetypeId": "biotech",
     "name": "未盈利Biotech",
     "file": "workbooks/models/28-biotech-未盈利Biotech.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -556,17 +1622,68 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Pipeline",
+      "Debt"
+    ],
+    "templateHash": "c131cca186ccb3d02083c29e83e06872eb8e549699270f6083a9f2a697dab894",
+    "bytes": 46671,
+    "modules": [
+      "Pipeline",
+      "Debt"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044,
+        2045
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "493924d7eefb9152164914f75f320f06692a314329db963075f255b712f7381e",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M29",
     "archetypeId": "crocmo",
     "name": "CRO/CDMO",
     "file": "workbooks/models/29-crocmo-CRO-CDMO.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -576,17 +1693,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Projects",
+      "PP&E"
+    ],
+    "templateHash": "1e921111746d7ae935e3f1b85778c62ac5bbc271987ff067a920365f4b23421c",
+    "bytes": 41487,
+    "modules": [
+      "Projects",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "f78b0dd37d64f7c8c43390db909d1d583efbc025b71ddf7b406289f1b9ae2f1a",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M30",
     "archetypeId": "meddevice",
     "name": "医疗器械",
     "file": "workbooks/models/30-meddevice-医疗器械.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -596,17 +1750,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "PP&E"
+    ],
+    "templateHash": "77537ab6709dffa15bb2fdf8a292a2229561bbfad4f74749ffd9a3e23d345097",
+    "bytes": 41242,
+    "modules": [
+      "Segments",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "071ce67e3d571ef08b6716ff0785c1166b72000efdf248c44e2f91568767f8e6",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M31",
     "archetypeId": "healthservice",
     "name": "医院与医疗服务",
     "file": "workbooks/models/31-healthservice-医院与医疗服务.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -616,17 +1807,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "PP&E",
+      "Debt"
+    ],
+    "templateHash": "bd7acae07c104b1946b3d7d27461d427d16ea197b8970e8914064f7a40cc0bf6",
+    "bytes": 43235,
+    "modules": [
+      "Segments",
+      "PP&E",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "f300f1b638f11729b32ca81e59eef7bf1fefbbf33728c12d069d27aba0ab8452",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M32",
     "archetypeId": "distressed",
     "name": "困境与扭亏企业",
     "file": "workbooks/models/32-distressed-困境与扭亏企业.xlsx",
-    "version": "2.0",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -636,17 +1866,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Debt"
+    ],
+    "templateHash": "0f9037bf872e5cbda7908b23b2f3a37a762fcdc9c11b05e1289e903bc3261202",
+    "bytes": 39094,
+    "modules": [
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "ddefbf151f664b7f35ebf851cdd458653737fc02b46ab5eb3e2aab5f2f9747f8",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M33",
     "archetypeId": "hospitality",
     "name": "酒店餐饮与旅游",
     "file": "workbooks/models/33-hospitality-酒店餐饮与旅游.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -656,17 +1921,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "PP&E",
+      "Debt"
+    ],
+    "templateHash": "1a956de88cb36f8f730c21903df7e1bfb51d51462a8e5250ac3058955495b781",
+    "bytes": 43310,
+    "modules": [
+      "Segments",
+      "PP&E",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "568866477c092c7d402230a53c55a7e8f0eaa209517ceedd89854ba298a087b4",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M34",
     "archetypeId": "distribution",
     "name": "批发分销与医药商业",
     "file": "workbooks/models/34-distribution-批发分销与医药商业.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -676,17 +1980,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "WorkingCapital"
+    ],
+    "templateHash": "309e156e313306f7e8e5dfbced89712c358ee06fdfec9a5a7a696136245d39f0",
+    "bytes": 40118,
+    "modules": [
+      "WorkingCapital",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "a77e9a7628ae3e32f8f09e46f43ae995d176ae25d12ffeaf05e75ac386c22b8a",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M35",
     "archetypeId": "educationservices",
     "name": "教育与专业服务",
     "file": "workbooks/models/35-educationservices-教育与专业服务.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -696,17 +2035,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "WorkingCapital"
+    ],
+    "templateHash": "64040dd481fa30c25133d391bbcc8856795d907400feaad3a5088e232d1c8f3f",
+    "bytes": 41424,
+    "modules": [
+      "Segments",
+      "WorkingCapital",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "ae38b4872a9b8f85f5a3fdff6e0a7a726b00a9b44905f521750e7f5a3e928c5c",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M36",
     "archetypeId": "logisticsinfra",
     "name": "物流、铁路与收费公路",
     "file": "workbooks/models/36-logisticsinfra-物流、铁路与收费公路.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -716,17 +2092,71 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Assets",
+      "Projects",
+      "Debt"
+    ],
+    "templateHash": "de54bdee321cbbdfdbc5f6762f6a7b9b50de033c3278cabf5de4426d1b1bfb73",
+    "bytes": 49559,
+    "modules": [
+      "Assets",
+      "Projects",
+      "Debt",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030,
+        2031,
+        2032,
+        2033,
+        2034,
+        2035,
+        2036,
+        2037,
+        2038,
+        2039,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044,
+        2045
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "178b1e68846fcf27eb72b26b247635ca13fb218148a40f57dc03be9f429a3efb",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M37",
     "archetypeId": "fintech",
     "name": "支付、金融科技与特色金融",
     "file": "workbooks/models/37-fintech-支付、金融科技与特色金融.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -736,17 +2166,52 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments"
+    ],
+    "templateHash": "bbd890be306523c73acf463e3018191ccbb4205f9c6a6aa79af97afe87a8c58f",
+    "bytes": 39592,
+    "modules": [
+      "Segments",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "a80c37c5791986234b9e88ded69bed8f6d0c904030135339943ae49d35097f21",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M38",
     "archetypeId": "defense",
     "name": "航空航天与国防",
     "file": "workbooks/models/38-defense-航空航天与国防.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -756,17 +2221,56 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Projects",
+      "WorkingCapital",
+      "PP&E"
+    ],
+    "templateHash": "c1ffcbfe9f79bf32c54a404e5d11edea1299d9cae457449ad468c4da6903b224",
+    "bytes": 43353,
+    "modules": [
+      "Projects",
+      "WorkingCapital",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 8,
+      "forecastSignature": "5c0a65dc32edbdb2260ed71ceca224dc67194fb23b3fd22d49fc50b3a8915918",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M39",
     "archetypeId": "processmaterials",
     "name": "化工与流程材料",
     "file": "workbooks/models/39-processmaterials-化工与流程材料.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -776,17 +2280,54 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "WorkingCapital",
+      "PP&E"
+    ],
+    "templateHash": "4360e9071752e19f9021be4831e59075ccbe2cc254b78073618a9bbd2de71380",
+    "bytes": 41348,
+    "modules": [
+      "WorkingCapital",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "07325dea0d83ab51c7a34884dd64bba2bd96e59aab7882b55f7f2263f4dfb66d",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   },
   {
     "modelId": "M40",
     "archetypeId": "midstreamrefining",
     "name": "炼化、贸易与中游",
     "file": "workbooks/models/40-midstreamrefining-炼化、贸易与中游.xlsx",
-    "version": "2.1",
-    "status": "screen-grade",
-    "inputMode": "手工输入+教学示例",
+    "version": "3.0.0",
+    "status": "validated-template",
+    "inputMode": "教学示例 / 公司模式（3A+5E）",
     "sheets": [
       "Cover",
       "Assumptions",
@@ -796,7 +2337,46 @@
       "Scenarios",
       "Transaction",
       "Checks",
-      "Sources"
-    ]
+      "Sources",
+      "Historical",
+      "ReverseValuation",
+      "ModelMap",
+      "Statements",
+      "Segments",
+      "WorkingCapital",
+      "PP&E"
+    ],
+    "templateHash": "390b6067690501bb2dd88716bff7051e123f0e2c0365630c5cacc4bd9039728d",
+    "bytes": 42432,
+    "modules": [
+      "Segments",
+      "WorkingCapital",
+      "PP&E",
+      "Statements"
+    ],
+    "periodPolicy": {
+      "lastActualYear": 2025,
+      "historicalYears": 3,
+      "forecastYears": 5,
+      "generatedPeriods": [
+        2023,
+        2024,
+        2025,
+        2026,
+        2027,
+        2028,
+        2029,
+        2030
+      ]
+    },
+    "formulaAudit": {
+      "dependencyChain": "Drivers -> Forecast -> Valuation",
+      "driverCount": 6,
+      "lineItemCount": 7,
+      "forecastSignature": "8e04bb604206983577f7865562ccd659fef7a3f4165f4cd421b4a9e8826417a4",
+      "errorScan": "OK"
+    },
+    "evidenceBoundary": "illustrative placeholders; company mode requires sources",
+    "generatedAt": "2026-08-12T07:47:01.947Z"
   }
 ]
