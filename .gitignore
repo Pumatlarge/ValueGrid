@@ -24,7 +24,6 @@ __pycache__/
 *.py[cod]
 *.log
 *.xlsx.inspect.ndjson
-packaging/valuation-desk.ico
 .baoyu-skills/
 
 # Editors and operating systems

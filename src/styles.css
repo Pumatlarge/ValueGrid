@@ -74,7 +74,7 @@ table{border:1px solid var(--line);font-variant-numeric:tabular-nums}th{position
 
 /* 2026-08 usability and visual refinement */
 .topbar{gap:18px}.brand{min-width:300px}.topbar nav{margin-left:10px}.topbar nav button{padding-right:17px;padding-left:17px}
-.hero{background-image:linear-gradient(105deg,rgba(0,27,68,.97) 0%,rgba(0,45,114,.91) 55%,rgba(5,109,174,.72) 100%),url("assets/images/hero-financial-district.jpg");background-position:center;background-size:cover}
+.hero{background-image:linear-gradient(105deg,rgba(0,27,68,.97) 0%,rgba(0,45,114,.91) 55%,rgba(5,109,174,.82) 100%);background-position:center;background-size:cover}
 .hero:before{background:linear-gradient(90deg,transparent 0 70%,rgba(0,163,224,.10) 70% 70.3%,transparent 70.3%)}
 .result-head{padding:38px 56px}.result-head .result-save-action{margin-top:20px;padding:12px 18px;background:#fff;color:var(--navy);font-weight:800}
 .company-entry .search-row{align-items:stretch}.company-entry .search-row input{min-width:0}.company-entry .search-row .primary{flex:0 0 110px;white-space:nowrap}

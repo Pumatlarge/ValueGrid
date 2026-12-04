@@ -1,0 +1,29 @@
+name: Valuation model issue
+description: Report an economic logic, formula, or model QA issue
+title: "[Model] "
+labels: [model]
+body:
+  - type: markdown
+    attributes:
+      value: "Use fictional or public examples only. Do not upload proprietary research files."
+  - type: input
+    id: model
+    attributes:
+      label: Model ID / archetype
+      placeholder: M27 / Innovative pharma
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: Economic or formula issue
+      description: Explain why the behavior is wrong and what should happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Reproduction and evidence
+      description: Include units, sheet/cell references, assumptions, and expected output.
+    validations:
+      required: true

@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible ValueGrid problem
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include confidential company information, personal workspace data, or attachments containing private material."
+  - type: input
+    id: version
+    attributes:
+      label: ValueGrid version
+      placeholder: 0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include expected and actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Windows version, launch method, browser, and relevant logs with private data removed.
+    validations:
+      required: true

@@ -1,5 +1,5 @@
 #ifndef AppVersion
-#define AppVersion "3.0.1"
+#define AppVersion "0.1.0"
 #endif
 #ifndef SourceDir
   #error SourceDir must point to the PyInstaller application directory.

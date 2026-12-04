@@ -1,5 +1,7 @@
 # ValueGrid / 估值矩阵
 
+**Current release: v0.1.0** · **当前版本：v0.1.0**
+
 **ValueGrid** is a local-first, bilingual industry valuation research desk. It helps users move from an industry or company profile to a reasoned valuation framework, operating model, and evidence trail.
 
 **ValueGrid** 是一套本地运行的中英双语行业估值研究工作台，帮助用户从行业或公司画像出发，形成有依据的估值框架、经营模型和证据记录。
@@ -78,7 +80,7 @@ Some data-import and full workbook-validation scripts require additional Python 
 
 | Path | Purpose |
 | --- | --- |
-| `src/` | Bilingual web interface and industry imagery |
+| `src/` | Bilingual web interface and generated SVG artwork |
 | `data/` | Industry taxonomy, company universe, diagnostics, playbooks, and model manifest |
 | `scripts/` | Local server, data builders, model engine, and verification scripts |
 | `scripts/model-v3/` | Declarative model definitions and shared workbook engine |
@@ -93,7 +95,7 @@ Bug reports and pull requests are welcome. For model changes, include the affect
 
 ### License
 
-ValueGrid is distributed under the MIT License. See [LICENSE](LICENSE). Third-party imagery, taxonomy snapshots, and external-source-derived datasets may have separate terms; consult the notices bundled with the relevant assets and data before redistributing them.
+The ValueGrid software is distributed under the MIT License. See [LICENSE](LICENSE). The bundled company universe and industry taxonomy are source-derived reference data and are not relicensed by the software license; see [NOTICE](NOTICE) for origins, dates, and reuse limits. Visual cards use CSS artwork; the repository no longer distributes untraceable stock photos.
 
 ---
 
@@ -167,7 +169,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File packaging\build-release.
 
 | 路径 | 用途 |
 | --- | --- |
-| `src/` | 双语网页界面和行业图片 |
+| `src/` | 双语网页界面和程序生成的 SVG 视觉 |
 | `data/` | 行业分类、公司库、诊断、方法论和模型清单 |
 | `scripts/` | 本地服务、数据构建、模型引擎和验证脚本 |
 | `scripts/model-v3/` | 声明式模型定义和通用工作簿引擎 |
@@ -182,4 +184,4 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File packaging\build-release.
 
 ### 许可证
 
-ValueGrid 使用 MIT License，详见 [LICENSE](LICENSE)。第三方图片、行业分类快照和基于外部来源整理的数据可能适用各自的许可条款；重新分发前请查看相关素材和数据附带的声明。
+ValueGrid 软件使用 MIT License，详见 [LICENSE](LICENSE)。公司证券库和行业分类是基于外部来源整理的参考数据，不因软件许可证而自动获得再许可；来源、日期和复用边界见 [NOTICE](NOTICE)。行业卡片改用 CSS 绘制，仓库不再分发来源不明的图库照片。

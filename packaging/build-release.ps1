@@ -1,5 +1,5 @@
 param(
-    [string]$Version = "3.0.1",
+    [string]$Version = "0.1.0",
     [switch]$SkipInstaller
 )
 
@@ -8,6 +8,7 @@ $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
 $generatedRoot = Join-Path $projectRoot ".cache\build"
 $buildRoot = Join-Path $generatedRoot "release"
 $pyinstallerRoot = Join-Path $buildRoot "pyinstaller"
+$modelPackageRoot = Join-Path $buildRoot "models"
 $releaseFolderName = "Release"
 $releaseRoot = (Resolve-Path (Join-Path (Split-Path $projectRoot -Parent) $releaseFolderName)).Path
 $portableName = "ValueGrid-v$Version-portable"
@@ -50,6 +51,10 @@ function Find-InnoCompiler {
 }
 
 Reset-GeneratedDirectory $buildRoot $generatedRoot
+$modelFiles = @(Get-ChildItem -LiteralPath (Join-Path $projectRoot "workbooks\models") -Filter "*.xlsx" -File)
+if ($modelFiles.Count -ne 40) { throw "Expected 40 model templates, found $($modelFiles.Count)." }
+New-Item -ItemType Directory -Path $modelPackageRoot -Force | Out-Null
+foreach ($modelFile in $modelFiles) { Copy-Item -LiteralPath $modelFile.FullName -Destination $modelPackageRoot }
 if (Test-Path -LiteralPath $portableRoot) {
     $resolvedRelease = [System.IO.Path]::GetFullPath($releaseRoot).TrimEnd('\') + '\'
     $resolvedPortable = [System.IO.Path]::GetFullPath($portableRoot)
@@ -62,9 +67,14 @@ New-Item -ItemType Directory -Path $releaseRoot -Force | Out-Null
 
 $iconPath = Join-Path $PSScriptRoot "valuation-desk.ico"
 $magick = Get-Command magick.exe -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Source -First 1
-if (-not $magick) { throw "ImageMagick is required to create the Windows application icon." }
-& $magick (Join-Path $projectRoot "src\favicon.svg") -background none -define icon:auto-resize=256,128,64,48,32,16 $iconPath
-if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $iconPath)) { throw "Application icon generation failed." }
+if ($magick) {
+    & $magick (Join-Path $projectRoot "src\favicon.svg") -background none -define icon:auto-resize=256,128,64,48,32,16 $iconPath
+    if ($LASTEXITCODE -ne 0 -or -not (Test-Path -LiteralPath $iconPath)) { throw "Application icon generation failed." }
+} elseif (-not (Test-Path -LiteralPath $iconPath) -or (Get-Item -LiteralPath $iconPath).Length -lt 1024) {
+    throw "ImageMagick is unavailable and the checked-in ValueGrid icon is missing or invalid."
+} else {
+    Write-Host "ImageMagick not found; using the checked-in ValueGrid icon."
+}
 
 $python = Find-PackagingPython
 $dataFiles = @(
@@ -100,7 +110,7 @@ $arguments = @(
     "--add-data", "$iconPath;.",
     "--add-data", "$(Join-Path $projectRoot 'src\assets');src\assets",
     "--add-data", "$(Join-Path $projectRoot 'archive\v0.1-course-first');archive\v0.1-course-first",
-    "--add-data", "$(Join-Path $projectRoot 'workbooks\models');workbooks\models",
+    "--add-data", "$modelPackageRoot;workbooks\models",
     "--add-data", "$(Join-Path $PSScriptRoot 'README-release.md');."
 )
 foreach ($file in $dataFiles) {

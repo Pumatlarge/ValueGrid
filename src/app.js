@@ -279,147 +279,34 @@ const medicalTemplates = {
   },
 };
 const archetypeVisuals = {
-  stable: "finance.jpg",
-  brand: "retail.jpg",
-  retail: "retail.jpg",
-  saas: "digital.jpg",
-  platform: "digital.jpg",
-  media: "digital.jpg",
-  semiconductor: "semiconductor.jpg",
-  hardware: "semiconductor.jpg",
-  cyclical: "manufacturing.jpg",
-  engineering: "manufacturing.jpg",
-  auto: "auto.jpg",
-  airline: "airline.jpg",
-  shipping: "logistics.jpg",
-  utility: "energy.jpg",
-  renewable: "renewable.jpg",
-  telecom: "digital.jpg",
-  bank: "finance.jpg",
-  insurance: "finance.jpg",
-  broker: "finance.jpg",
-  assetmgmt: "finance.jpg",
-  developer: "real-estate.jpg",
-  reit: "real-estate.jpg",
-  holding: "finance.jpg",
-  mining: "mining.jpg",
-  oilgas: "energy.jpg",
-  maturepharma: "healthcare.jpg",
-  innovativepharma: "biotech.jpg",
-  biotech: "biotech.jpg",
-  crocmo: "biotech.jpg",
-  meddevice: "healthcare.jpg",
-  healthservice: "healthcare.jpg",
-  distressed: "real-estate.jpg",
-  hospitality: "hospitality.jpg",
-  distribution: "logistics.jpg",
-  educationservices: "digital.jpg",
-  logisticsinfra: "logistics.jpg",
-  fintech: "digital.jpg",
-  defense: "manufacturing.jpg",
-  processmaterials: "manufacturing.jpg",
-  midstreamrefining: "energy.jpg",
+  stable: 1, brand: 2, retail: 3, saas: 4, platform: 5, media: 6,
+  semiconductor: 7, hardware: 8, cyclical: 9, engineering: 10, auto: 11,
+  airline: 12, shipping: 13, utility: 14, renewable: 15, telecom: 16,
+  bank: 17, insurance: 18, broker: 19, assetmgmt: 20, developer: 21,
+  reit: 22, holding: 23, mining: 24, oilgas: 25, maturepharma: 26,
+  innovativepharma: 27, biotech: 28, crocmo: 29, meddevice: 30,
+  healthservice: 31, distressed: 32, hospitality: 33, distribution: 34,
+  educationservices: 35, logisticsinfra: 36, fintech: 37, defense: 38,
+  processmaterials: 39, midstreamrefining: 40,
 };
-const archetypeVisual = (id) =>
-  `assets/images/${archetypeVisuals[id] || "finance.jpg"}`;
+function visualArtwork(seed) {
+  const number = [...String(seed)].reduce((value, character) => (value * 31 + character.charCodeAt(0)) >>> 0, 7);
+  const hue = number % 360;
+  const accent = (hue + 42 + number % 95) % 360;
+  const bars = Array.from({ length: 7 }, (_, index) => {
+    const x = 32 + ((number >>> (index % 16)) + index * 43) % 540;
+    const y = 42 + ((number >>> ((index + 5) % 16)) + index * 23) % 185;
+    const width = 24 + (number + index * 17) % 64;
+    return `<path d="M${x} ${y}h${width}v${8 + index % 8}h-${width}z"/>`;
+  }).join("");
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="hsl(${hue} 70% 22%)"/><stop offset="1" stop-color="hsl(${accent} 76% 38%)"/></linearGradient><pattern id="p" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0v34" fill="none" stroke="#fff" stroke-opacity=".12"/></pattern></defs><rect width="640" height="260" fill="url(#g)"/><rect width="640" height="260" fill="url(#p)"/><g fill="#8ee6ff" fill-opacity=".38">${bars}</g><circle cx="520" cy="58" r="95" fill="#fff" fill-opacity=".07"/><path d="M0 220 170 150l110 54 150-108 210 79v85H0z" fill="#001b44" fill-opacity=".34"/></svg>`;
+  return `data:image/svg+xml,${encodeURIComponent(svg)}`;
+}
+const archetypeVisual = (id) => visualArtwork(archetypeVisuals[id] || id || "finance");
 function industryVisual(node, archetypeId, isGics = false) {
-  const parentNode = isGics
-      ? null
-      : data.industries.find((x) => x.id === node?.parentId),
-    parent = isGics ? node?.sector : parentNode?.name,
-    label = `${parent || ""} ${node?.name || ""}`.toLowerCase();
-  const leafRules = [
-    [/服装家纺|apparel/, "apparel.jpg"],
-    [/纺织制造|textile/, "textile.jpg"],
-    [/饰品|jewelry/, "jewelry.jpg"],
-    [/半导体|semiconductor/, "semiconductor.jpg"],
-    [/航空机场|airlines?|airport/, "airline.jpg"],
-    [/航运港口|物流|transportation|cargo|marine/, "logistics.jpg"],
-    [/乘用车|商用车|汽车零部件|automobiles?/, "auto.jpg"],
-    [/生物制品|biotech/, "biotech.jpg"],
-    [/医疗器械|医疗服务|health care/, "healthcare.jpg"],
-    [/光伏|风电|电池|renewable/, "renewable.jpg"],
-    [/旅游|酒店餐饮|hotels?|restaurants?|leisure/, "hospitality.jpg"],
-    [/房地产|房屋建设|real estate/, "real-estate.jpg"],
-  ];
-  const parentRules = [
-    [/农林牧渔|agriculture|food products/, "agriculture.jpg"],
-    [/基础化工|钢铁|有色金属|煤炭|materials|chemicals|metals/, "mining.jpg"],
-    [
-      /电子|计算机|传媒|通信|information technology|communication services/,
-      "digital.jpg",
-    ],
-    [
-      /家用电器|食品饮料|纺织服饰|轻工制造|商贸零售|美容护理|consumer staples|consumer discretionary/,
-      "retail.jpg",
-    ],
-    [/医药生物|health care/, "healthcare.jpg"],
-    [/公用事业|石油石化|energy|utilities/, "energy.jpg"],
-    [/交通运输|industrials/, "logistics.jpg"],
-    [/建筑材料|建筑装饰|real estate/, "real-estate.jpg"],
-    [/社会服务|综合|hotels|restaurants|leisure/, "hospitality.jpg"],
-    [/电力设备|环保|renewable/, "renewable.jpg"],
-    [/国防军工|机械设备|aerospace|defense|capital goods/, "manufacturing.jpg"],
-    [/银行|非银金融|financials/, "finance.jpg"],
-    [/汽车|automobiles/, "auto.jpg"],
-  ];
-  const base = (parentRules.find(([pattern]) =>
-      pattern.test(String(parent || "").toLowerCase()),
-    ) || [null, archetypeVisuals[archetypeId] || "finance.jpg"])[1],
-    visualPool = [
-      "apparel.jpg",
-      "textile.jpg",
-      "jewelry.jpg",
-      "agriculture.jpg",
-      "mining.jpg",
-      "digital.jpg",
-      "retail.jpg",
-      "healthcare.jpg",
-      "energy.jpg",
-      "logistics.jpg",
-      "real-estate.jpg",
-      "hospitality.jpg",
-      "renewable.jpg",
-      "manufacturing.jpg",
-      "finance.jpg",
-      "auto.jpg",
-      "semiconductor.jpg",
-      "airline.jpg",
-      "biotech.jpg",
-      "office.jpg",
-      "office-team.jpg",
-      "construction.jpg",
-      "warehouse.jpg",
-      "laboratory.jpg",
-      "network.jpg",
-      "food.jpg",
-      "city.jpg",
-    ];
-  const siblings = isGics
-      ? data.gics.filter((x) => x.sector === node?.sector)
-      : data.industries.filter(
-          (x) => x.level === 3 && x.parentId === node?.parentId,
-        ),
-    index = Math.max(
-      0,
-      siblings.findIndex((x) => x.id === node?.id),
-    ),
-    used = new Set();
-  let selected = base;
-  for (let i = 0; i <= index; i++) {
-    const sibling = siblings[i],
-      siblingLabel = `${parent || ""} ${sibling?.name || ""}`.toLowerCase(),
-      preferred =
-        (leafRules.find(([pattern]) => pattern.test(siblingLabel)) || [])[1] ||
-        base,
-      choices = [preferred, base, ...visualPool],
-      choice =
-        choices.find((image) => !used.has(image)) ||
-        visualPool[i % visualPool.length];
-    used.add(choice);
-    selected = choice;
-  }
-  return `assets/images/${selected}`;
+  const parentNode = isGics ? null : data.industries.find((x) => x.id === node?.parentId);
+  const parent = isGics ? node?.sector : parentNode?.name;
+  return visualArtwork(`${parent || archetypeId || "industry"}:${node?.id || node?.name || "unknown"}`);
 }
 const userCompany = (id) =>
   (data.workspace.companies || []).find((x) => x.id === id);

@@ -1,7 +1,27 @@
 {
   "name": "valuegrid",
-  "version": "3.0.1",
+  "version": "0.1.0",
   "private": true,
+  "description": "Local-first bilingual industry valuation research desk",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Pumatlarge/ValueGrid.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Pumatlarge/ValueGrid/issues"
+  },
+  "homepage": "https://github.com/Pumatlarge/ValueGrid#readme",
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "valuation",
+    "finance",
+    "industry-research",
+    "excel",
+    "bilingual"
+  ],
   "type": "module",
   "scripts": {
     "build:data": "node scripts/build-data.mjs",
