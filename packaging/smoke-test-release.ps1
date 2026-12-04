@@ -1,4 +1,4 @@
-param([string]$Version = "2.2.3", [int]$Port = 4197)
+param([string]$Version = "3.0.1", [int]$Port = 4287)
 
 $ErrorActionPreference = "Stop"
 $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot "..")).Path
@@ -79,7 +79,7 @@ try {
     if ($null -eq $doubleClickHealth) { throw "Double-click ValueGrid did not become ready." }
     if (-not (Test-Path -LiteralPath $doubleClickMarker)) { throw "Double-click ValueGrid did not request a browser open." }
     $openedUrl = (Get-Content -LiteralPath $doubleClickMarker -Raw).Trim()
-    if ($openedUrl -notmatch '^http://127\.0\.0\.1:41(7[3-9]|8[0-3])/index\.html$') {
+    if ($openedUrl -notmatch '^http://127\.0\.0\.1:(41(?:7[3-9]|[89][0-9])|42[0-9]{2})/index\.html$') {
         throw "Double-click ValueGrid requested an unexpected URL: $openedUrl"
     }
     $doubleClickWorkspace = Join-Path $doubleClickLocalAppData "ValueGrid\data\user-workspace-codex.json"

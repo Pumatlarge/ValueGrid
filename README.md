@@ -1,116 +1,64 @@
-# ValueGrid / 估值矩阵 v2.2.3
+# ValueGrid / 估值矩阵
 
-ValueGrid 是一套面向行业研究、估值方法选择、Excel 建模和证据复盘的本地研究应用。系统不会把行业分类机械等同于估值方法，而是结合商业模式、生命周期、资产结构和业务分部，生成可解释的估值路径。
+**ValueGrid** is a local-first, bilingual industry valuation research desk. It helps users move from an industry or company profile to a reasoned valuation framework, operating model, and evidence trail.
 
-核心流程：
+**ValueGrid** 是一套本地运行的中英双语行业估值研究工作台，帮助用户从行业或公司画像出发，形成有依据的估值框架、经营模型和证据记录。
 
-` 行业或公司识别 → 经营特征诊断 → 估值原型匹配 → 主辅方法选择 → Excel 建模 → 证据复盘 `
+[English](#english) · [简体中文](#简体中文) · [Releases / 下载](https://github.com/Pumatlarge/ValueGrid/releases) · [License / 许可证](LICENSE)
 
-## 快速开始
+---
 
-- 在源码目录中双击 `启动ValueGrid.cmd`。
-- 安装版和便携版位于 `Development` 同级的 `../Release/`。
-- 网页右上角可在中文和 English 之间切换，语言选择会保存在当前浏览器中。
-- 本地服务仅绑定 `127.0.0.1`，启动器会在 4173–4183 之间选择可用端口。
+## English
 
-旧版“课程优先”系统已完整保存在 `archive/v0.1-course-first/`，不再作为默认首页。
+### What it does
 
-## 主要功能
+ValueGrid does not equate an industry label with a valuation method. It combines business model, lifecycle, capital intensity, and segment mix to recommend valuation approaches and explain their assumptions, limitations, and required evidence.
 
-### 行业与公司诊断
+`Identify industry or company → Diagnose economics → Match an archetype → Select primary and cross-check methods → Build an Excel model → Review evidence`
 
-- 支持申万研究映射和 GICS 2025 子行业快照。
-- 公司库包含 14,220 个公司型上市证券记录：A股 5,533家、港股 2,778家、美股 5,909家。
-- 已识别行业或高置信度公司直接进入专业题组；未知公司先进行通用分流，再进入原型家族题组。
-- 诊断覆盖 40 类估值原型、22 个专业题组、7 个条件式边界题组和 8 个非互斥状态覆盖层。
-- 白酒等特定行业使用行业专属题组，不会调用无关的医疗或其他行业问题。
-- 边界模糊时展示候选原型、匹配度、证据完整度和需要补充的信息，不将匹配度解释为投资结论的可靠性。
+### Features
 
-### 估值作战卡
+- Industry navigation based on a versioned GICS snapshot and Shenwan research mappings.
+- A searchable teaching universe of A-share, Hong Kong, and US listed securities.
+- Diagnostic flows for 40 valuation archetypes, including industry-specific question sets and boundary cases.
+- Valuation playbooks covering method rationale, failure conditions, operating drivers, data requirements, scenarios, and cross-checks.
+- 40 Excel templates with distinct operating structures, stable line-item IDs, a ModelMap dependency index, and Example/Company modes.
+- A local research workspace for company profiles, segments, evidence, valuation cases, and model copies.
+- Chinese and English interface; local-only service bound to `127.0.0.1`.
+- No paid data API and no automatic retrieval of live financial data.
 
-每次诊断会输出：
+### Model status and data limits
 
-- 行业分类、估值原型和匹配依据。
-- 主方法、辅助方法、交叉验证和交易场景方法。
-- 为什么适用、什么情况下失效，以及不应使用哪些方法。
-- 经营驱动、核心 KPI、必需数据、可选数据和数据缺口。
-- 悲观、基准、乐观三种情景，关键敏感性和反向估值要求。
-- 对应 Excel 模型、代表案例和概念—判断—建模—实战四层学习入口。
+The 40 templates are marked `validated-template`. This means their structures and formula dependencies were reviewed, 120 driver-shock cases were exercised, and the workbooks were recalculated and reopened in desktop Excel. Example values are illustrative placeholders, not current company facts. A company workbook should only be treated as `research-grade` after real historical data, source references, and manual tie-outs are added.
 
-### 40 类估值原型与 Excel 模型
+Company coverage is an identification and teaching universe. Automatic industry mappings are candidates, not a claim that every security has been individually researched. ValueGrid provides valuation frameworks and evidence boundaries; it does not provide investment recommendations.
 
-每类原型都配有独立的方法论和 Excel 预测结构，不是将同一个通用 DCF 模板重复改名。模型位于 `workbooks/models/`，至少包含：
+### Download a Windows build
 
-`Cover` · `Assumptions` · `Drivers` · `Forecast` · `Valuation` · `Scenarios` · `Transaction` · `Checks` · `Sources`
+Get the latest portable ZIP or Windows installer from [GitHub Releases](https://github.com/Pumatlarge/ValueGrid/releases). The portable build can be extracted and launched with `ValueGrid.exe`. The installer creates a Windows application entry. User research data is stored locally and is not uploaded by the application.
 
-模型颜色约定：
+### Run from source (Windows)
 
-- 蓝字：用户输入或内部假设。
-- 黑字：公式与模型推导。
-- 绿字：外部历史事实或跨工作表引用。
-- 黄底：需要关注、补充或替换的假设。
-
-当前模型为 `screen-grade`：核心结构、公式和检查项已可用于学习、初筛和研究建模，但不等同于已完成某家公司的投资级尽调或审批级模型。
-
-### 我的研究
-
-“我的研究”用于持续维护公司估值档案，支持：
-
-- 新建、编辑和删除本地研究项目。
-- 通过网页表单或 Excel/CSV 批量导入公司档案。
-- 登记事实、管理层指引、市场预期、内部假设和公式推导。
-- 添加来源链接、披露日期、页码或章节、本地附件和核验状态。
-- 保存诊断记录、估值案例版本和前后变化。
-- 从原始模板复制公司专属 Excel 模型，不覆盖教学模板。
-
-本地数据默认保存在：
-
-- 主工作区：`data/user-workspace-codex.json`
-- 证据附件：`data/user-files/`
-- 公司专属模型：`workspace/models/`
-
-保存时会先写入临时文件，再替换正式文件。如果本地 API 暂时不可用，网页会保留浏览器草稿，并提供 JSON 导入和导出作为备份手段。
-
-## 数据与证据边界
-
-- 系统不自动抓取实时行情、财务报表或付费数据库内容。
-- 外部网页链接仅供用户手工打开和摘录，系统不自动读取网页。
-- 示例数字和 Excel 预填数据不代表最新公司事实。
-- 公司库中的自动初筛是估值原型候选，不是人工核验的行业结论。
-- 港美股“全量”指官方证券主表中适合公司估值的公司型证券，已排除 ETF、权证、权利、优先股、债券和港股重复人民币柜台。
-- 系统只输出方法选择、估值框架和证据边界，不直接生成投资建议。
-
-## 项目结构
-
-- `src/`：前端页面、样式、中英文界面、图标和行业图片。
-- `launcher/`：本地启动器实现；根目录只保留双击入口 `启动ValueGrid.cmd`。
-- `data/`：行业、公司、诊断、估值原型和本地工作区数据。
-- `scripts/`：数据生成、本地服务、诊断、公司库、模型和验收脚本。
-- `workbooks/models/`：40 套估值模型模板。
-- `workspace/models/`：用户生成的公司专属模型。
-- `archive/v0.1-course-first/`：旧版课程优先系统。
-- `packaging/`：Windows 发布和安装包配置。
-- `qa/`：按 `fixtures/`、`reports/`、`visual/` 和 `artifacts/` 分类的验收资料。
-- `.cache/`：可重建的 Python 环境、打包中间文件和工具缓存，不进入 Git。
-- `../Release/`：与 `Development` 目录物理分离，保存当前安装包、便携版 ZIP、SHA256 校验文件和历史版本。
-
-## 开发与验收
-
-Windows PowerShell 下建议使用 `npm.cmd`：
+Requirements: Windows 10/11. The released desktop build includes its runtime. To run the source version, install Python 3.11+ and Node.js 20+.
 
 ```powershell
-npm.cmd run build:data
-npm.cmd run build:diagnostics
-npm.cmd run build:diagnostic-benchmarks
-npm.cmd run build:archetype-expansion
-npm.cmd run build:a-share
-npm.cmd run build:global-universe
-npm.cmd run build:models
+git clone https://github.com/Pumatlarge/ValueGrid.git
+cd ValueGrid
+.\启动ValueGrid.cmd
 ```
 
-常用验收命令：
+The app opens in your default browser and binds only to `127.0.0.1`. It selects an available port in the 4173–4299 range. To run checks or regenerate model workbooks, use `npm.cmd` in PowerShell; see the development section below.
+
+### Local data and privacy
+
+Research workspace data, evidence attachments, and company-specific model copies are kept locally. The repository excludes user workspace files, attachments, generated company models, caches, build outputs, and dependency folders. Back up your local research data separately before changing machines or removing the application.
+
+### Development
+
+Requirements: Node.js 20+, Python 3.11+, and Microsoft Excel for native recalculation checks. From PowerShell:
 
 ```powershell
+npm.cmd install
 npm.cmd run verify:i18n
 npm.cmd run verify:diagnostics
 npm.cmd run verify:diagnostic-benchmarks
@@ -118,22 +66,120 @@ npm.cmd run verify:global-universe
 npm.cmd run verify
 ```
 
-`verify` 会检查三地公司库、40 类估值原型与行业映射、40 套 Excel 模型的重开与结构差异、诊断题库和本地启动器。
-
-## Windows 发布
-
-构建 v2.2.3 安装版和便携版：
+Build model templates with `npm.cmd run build:models`. Build the Windows installer and portable archive with:
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File packaging\build-release.ps1 -Version 2.2.3
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File packaging\build-release.ps1
 ```
 
-发布产物：
+Some data-import and full workbook-validation scripts require additional Python packages or Windows desktop Excel; inspect each script and `packaging/` instructions before running those workflows.
 
-- `../Release/ValueGrid-v2.2.3-Setup.exe`
-- `../Release/ValueGrid-v2.2.3-portable.zip`
-- `../Release/SHA256SUMS.txt`
+### Project layout
 
-## 使用提示
+| Path | Purpose |
+| --- | --- |
+| `src/` | Bilingual web interface and industry imagery |
+| `data/` | Industry taxonomy, company universe, diagnostics, playbooks, and model manifest |
+| `scripts/` | Local server, data builders, model engine, and verification scripts |
+| `scripts/model-v3/` | Declarative model definitions and shared workbook engine |
+| `workbooks/models/` | 40 teaching templates |
+| `archive/v2.2.3-models/` | Read-only prior model templates and manifests |
+| `archive/v0.1-course-first/` | Archived course-first version |
+| `packaging/` | Windows installer and portable-build configuration |
 
-ValueGrid 是学习与研究辅助工具，不构成投资建议。在将结果用于真实公司研究前，请使用最新公司披露、可比公司数据和交易日参数替换示例内容，并保留完整的来源、日期、假设和判断记录。
+### Contributing
+
+Bug reports and pull requests are welcome. For model changes, include the affected archetype, the economic reason for the formula, units and source expectations, and a reproducible check showing how key drivers flow into forecast and valuation outputs. Do not include personal research workspaces, confidential company materials, or private attachments in issues or pull requests.
+
+### License
+
+ValueGrid is distributed under the MIT License. See [LICENSE](LICENSE). Third-party imagery, taxonomy snapshots, and external-source-derived datasets may have separate terms; consult the notices bundled with the relevant assets and data before redistributing them.
+
+---
+
+## 简体中文
+
+### 项目简介
+
+ValueGrid 不会把行业名称直接等同于估值方法。它结合商业模式、生命周期、资本投入和业务分部，推荐估值方法，并说明所需假设、失效条件和证据要求。
+
+`识别行业或公司 → 判断经营特征 → 匹配估值原型 → 选择主方法与交叉验证 → 建立 Excel 模型 → 复核证据`
+
+### 主要功能
+
+- 提供带版本快照的 GICS 分类和申万研究行业映射。
+- 支持搜索 A 股、港股和美股上市证券教学库。
+- 覆盖 40 类估值原型，包含行业专属问题组和边界判断题。
+- 估值作战卡说明方法逻辑、失效条件、经营驱动、数据要求、情景和交叉验证。
+- 提供 40 套经营结构各异的 Excel 模板，包含稳定项目 ID、ModelMap 依赖索引以及教学示例/公司模式。
+- 提供本地研究工作区，维护公司画像、业务分部、证据、估值案例和模型副本。
+- 网页支持中英文切换；本地服务只绑定 `127.0.0.1`。
+- 不依赖付费数据接口，也不自动抓取实时财务数据。
+
+### 模型状态与数据边界
+
+40 套模板标记为 `validated-template`，表示其结构和公式依赖已复核，完成了 120 个驱动冲击案例，并在桌面版 Excel 中重算、关闭和重开。模板中的示例数字是教学占位数据，不代表公司最新事实。公司模型只有填入真实历史数据、登记来源并完成手工勾稽后，才适合标记为 `research-grade`。
+
+公司库用于识别与教学；自动行业映射是候选结果，不代表每家公司都经过逐一人工研究。ValueGrid 输出估值框架和证据边界，不提供投资建议。
+
+### 下载 Windows 版本
+
+前往 [GitHub Releases](https://github.com/Pumatlarge/ValueGrid/releases) 下载便携 ZIP 或 Windows 安装包。便携版解压后运行 `ValueGrid.exe`；安装版会添加 Windows 应用入口。研究数据保存在本地，应用不会将其上传。
+
+### Windows 源码启动
+
+要求：Windows 10/11。发布版已包含运行环境。若从源码启动，请安装 Python 3.11+ 和 Node.js 20+。
+
+```powershell
+git clone https://github.com/Pumatlarge/ValueGrid.git
+cd ValueGrid
+.\启动ValueGrid.cmd
+```
+
+程序会在默认浏览器打开，服务仅监听 `127.0.0.1`，并在 4173–4299 范围内选择可用端口。在 PowerShell 中运行检查或重新生成模型时，请使用 `npm.cmd`；更多说明见下方开发章节。
+
+### 本地数据与隐私
+
+研究工作区、证据附件和公司专属模型副本保存在本机。仓库忽略用户工作区文件、附件、生成的公司模型、缓存、构建产物和依赖目录。更换电脑或卸载应用前，请另行备份本地研究资料。
+
+### 开发
+
+要求：Node.js 20+、Python 3.11+；原生 Excel 重算检查需要安装 Microsoft Excel。在 PowerShell 中执行：
+
+```powershell
+npm.cmd install
+npm.cmd run verify:i18n
+npm.cmd run verify:diagnostics
+npm.cmd run verify:diagnostic-benchmarks
+npm.cmd run verify:global-universe
+npm.cmd run verify
+```
+
+运行 `npm.cmd run build:models` 可生成模型模板。构建 Windows 安装包和便携包：
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File packaging\build-release.ps1
+```
+
+部分数据导入和完整工作簿验收脚本需要额外 Python 依赖或 Windows 桌面版 Excel；运行前请查看对应脚本和 `packaging/` 说明。
+
+### 项目目录
+
+| 路径 | 用途 |
+| --- | --- |
+| `src/` | 双语网页界面和行业图片 |
+| `data/` | 行业分类、公司库、诊断、方法论和模型清单 |
+| `scripts/` | 本地服务、数据构建、模型引擎和验证脚本 |
+| `scripts/model-v3/` | 声明式模型定义和通用工作簿引擎 |
+| `workbooks/models/` | 40 套教学模型模板 |
+| `archive/v2.2.3-models/` | 旧版模型模板和清单的只读归档 |
+| `archive/v0.1-course-first/` | 旧版课程优先系统归档 |
+| `packaging/` | Windows 安装包和便携版构建配置 |
+
+### 参与贡献
+
+欢迎提交问题和 Pull Request。涉及模型逻辑时，请说明对应原型、公式背后的经济逻辑、单位和数据来源要求，并提供可复现的检查，展示关键驱动如何进入预测和估值结果。请勿在 Issue 或 Pull Request 中上传个人研究工作区、保密公司材料或私人附件。
+
+### 许可证
+
+ValueGrid 使用 MIT License，详见 [LICENSE](LICENSE)。第三方图片、行业分类快照和基于外部来源整理的数据可能适用各自的许可条款；重新分发前请查看相关素材和数据附带的声明。

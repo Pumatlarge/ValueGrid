@@ -1,4 +1,4 @@
-# ValueGrid / 估值矩阵 v2.2.1
+# ValueGrid / 估值矩阵 v3.0.1
 
 ## 启动 / Launch
 
@@ -23,10 +23,10 @@ Company dossiers, attachments, and company-specific models are stored under `%LO
 
 ## 故障排查 / Troubleshooting
 
-若浏览器没有自动打开，请再次双击启动图标。程序会在 `4173-4183` 中自动选择本地端口。
+若浏览器没有自动打开，请再次双击启动图标。程序会在 `4173-4299` 中自动选择本地端口；不同版本不会互相复用旧服务。
 
 若程序启动失败，会显示错误提示，并将日志保存到 `%LOCALAPPDATA%\ValueGrid\logs\startup-error.log`。
 
-If the browser does not open automatically, launch ValueGrid again. It selects an available local port from `4173-4183`.
+If the browser does not open automatically, launch ValueGrid again. It selects an available local port from `4173-4299`; a newer build will not reuse an older running service.
 
 If startup fails, ValueGrid shows an error and writes `%LOCALAPPDATA%\ValueGrid\logs\startup-error.log`.
