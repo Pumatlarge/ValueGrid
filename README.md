@@ -8,6 +8,25 @@
 
 [English](#english) · [简体中文](#简体中文) · [Releases / 下载](https://github.com/Pumatlarge/ValueGrid/releases) · [License / 许可证](LICENSE)
 
+## Screenshots / 界面预览
+
+Captured from the local ValueGrid v0.1.0 app at 1440 × 1000. The research workspace image uses a clean, empty profile; no personal research records are shown.
+
+<table>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/home.png"><img src="docs/screenshots/home.png" alt="ValueGrid home screen" width="100%"></a><br><sub>首页 · Home</sub></td>
+    <td width="50%"><a href="docs/screenshots/industry-map.png"><img src="docs/screenshots/industry-map.png" alt="Industry map with distinct child-industry cards" width="100%"></a><br><sub>行业地图 · Industry map</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/valuation-archetypes.png"><img src="docs/screenshots/valuation-archetypes.png" alt="Valuation archetype card library" width="100%"></a><br><sub>估值原型 · Valuation archetypes</sub></td>
+    <td width="50%"><a href="docs/screenshots/mature-pharma-playbook.png"><img src="docs/screenshots/mature-pharma-playbook.png" alt="Mature pharma valuation playbook" width="100%"></a><br><sub>成熟制药估值作战卡 · Mature pharma playbook</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="docs/screenshots/model-library.png"><img src="docs/screenshots/model-library.png" alt="40-model Excel template library" width="100%"></a><br><sub>40 套 Excel 模型库 · Model library</sub></td>
+    <td width="50%"><a href="docs/screenshots/research-workspace-empty.png"><img src="docs/screenshots/research-workspace-empty.png" alt="Empty local research workspace" width="100%"></a><br><sub>本地研究工作台 · Local research workspace</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## English
